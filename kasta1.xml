@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 09:26">
+<yml_catalog date="2026-11-28 19:02">
 <shop>
 <name>Kasta feed</name>
 <company>Kasta feed</company>
@@ -219137,7 +219137,7 @@ _x000D_
 <description_ua>Шапка чоловіча M-Tac Watch Cap Elite фліс (320г/м2) з липучкою Olive — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: XL. Матеріал: поліестер + фліс.</description_ua>
 <quantity_in_stock>50</quantity_in_stock>
 </offer>
-<offer id="40030002-S" available="true">
+<offer id="40030002-S" available="false">
 <price>554</price>
 <currencyId>UAH</currencyId>
 <categoryId>1418</categoryId>
@@ -219147,7 +219147,7 @@ _x000D_
 <name_ua>Шапка чоловіча M-Tac Watch Cap Polartec Cold Weather Black (40030002-S) розмір S</name_ua>
 <name_ru>Шапка мужская M-Tac Watch Cap Polartec Cold Weather Black (40030002-S) размер S</name_ru>
 <description_ua>Шапка чоловіча M-Tac Watch Cap Polartec Cold Weather Black — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: S. Матеріал: поліестер. низькопрофільна конструкція. плоскі шви.</description_ua>
-<quantity_in_stock>50</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="40030002-M" available="false">
 <price>554</price>
@@ -219161,7 +219161,7 @@ _x000D_
 <description_ua>Шапка чоловіча M-Tac Watch Cap Polartec Cold Weather Black — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: M. Матеріал: поліестер. низькопрофільна конструкція. плоскі шви.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="40030002-L" available="true">
+<offer id="40030002-L" available="false">
 <price>554</price>
 <currencyId>UAH</currencyId>
 <categoryId>1418</categoryId>
@@ -219171,9 +219171,9 @@ _x000D_
 <name_ua>Шапка чоловіча M-Tac Watch Cap Polartec Cold Weather Black (40030002-L) розмір L</name_ua>
 <name_ru>Шапка мужская M-Tac Watch Cap Polartec Cold Weather Black (40030002-L) размер L</name_ru>
 <description_ua>Шапка чоловіча M-Tac Watch Cap Polartec Cold Weather Black — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: L. Матеріал: поліестер. низькопрофільна конструкція. плоскі шви.</description_ua>
-<quantity_in_stock>50</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="40030002-XL" available="true">
+<offer id="40030002-XL" available="false">
 <price>554</price>
 <currencyId>UAH</currencyId>
 <categoryId>1418</categoryId>
@@ -219183,7 +219183,7 @@ _x000D_
 <name_ua>Шапка чоловіча M-Tac Watch Cap Polartec Cold Weather Black (40030002-XL) розмір XL</name_ua>
 <name_ru>Шапка мужская M-Tac Watch Cap Polartec Cold Weather Black (40030002-XL) размер XL</name_ru>
 <description_ua>Шапка чоловіча M-Tac Watch Cap Polartec Cold Weather Black — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: XL. Матеріал: поліестер. низькопрофільна конструкція. плоскі шви.</description_ua>
-<quantity_in_stock>50</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="40592048-S" available="true">
 <price>532</price>
