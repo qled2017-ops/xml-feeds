@@ -157697,7 +157697,7 @@ USB-кабель.</param>
 <param name="Колір проводу">Прозорий</param>
 <param name="Колір">Теплий білий</param>
 </offer>
-<offer id="EA04026" available="false">
+<offer id="EA04026" available="true">
 <price>336</price>
 <currencyId>UAH</currencyId>
 <categoryId>1188</categoryId>

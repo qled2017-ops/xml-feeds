@@ -19849,7 +19849,7 @@
 <description_ua>Набір ялинкових куль 6 см, 24 шт.; колір - шампань, перламутр, глітер, матовий по 8 шт.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="SA001353" available="false">
+<offer id="SA001353" available="true">
 <price>318</price>
 <currencyId>UAH</currencyId>
 <categoryId>1134</categoryId>
