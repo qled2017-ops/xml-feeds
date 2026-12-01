@@ -105748,7 +105748,7 @@ _x000D_
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="1558/grey" available="false">
-<price>1136</price>
+<price>874</price>
 <currencyId>UAH</currencyId>
 <categoryId>1056</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/1989_1.jpg</picture>
@@ -118222,7 +118222,7 @@ _x000D_
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="5634/grey" available="false">
-<price>309</price>
+<price>238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1089</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/1241_1.jpg</picture>
@@ -183021,7 +183021,7 @@ _x000D_
 <description_ua>Джутові чохли на ялинку - абсолютний хіт майбутніх свят! Виготовлені з натурального матеріалу і оброблені декоративною обробкою, вони повністю змінять зовнішній вигляд вашої ялинки! Завдяки чохлу, ви приховаєте непривабливу підставку або квітковий горщик, а також подовжувальні кабелі і кабелі, які живлять вогні різдвяної ялинки, що псують весь ефект. У разі живих новорічних ялинок ви також захистите підлогу від бруду і хвої. На тлі джутової оболонки подарунки під ялинкою виглядатимуть дійсно чудово!</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13647" available="true">
+<offer id="RE13647" available="false">
 <price>192</price>
 <currencyId>UAH</currencyId>
 <categoryId>1154</categoryId>
@@ -183031,7 +183031,7 @@ _x000D_
 <name_ua>Стрічка новорічна декоративна Flora  2.5 см. х 2.7 м. 43326</name_ua>
 <name_ru>Лента новогодняя декоративная Flora 2.5 см. х 2.7 м. 43326</name_ru>
 <description_ua>Стрічка новорічна чудово підійде для виготовлення декоративних елементів. Зі стрічки Ви легко зробите браслет, бант, топіарій, прикрасите шпильку або обруч та інші цікаві вироби. А також із цієї стрічки вийде розкішний бант, щоб оформити Ваш подарунок.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RE13668" available="true">
 <price>772</price>
@@ -214644,7 +214644,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="35940" available="true">
-<price>1039</price>
+<price>1169</price>
 <currencyId>UAH</currencyId>
 <categoryId>1073</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i83029391-1bc417526f6659ae3258ce7d2081eba4-1715203357379.jpg</picture>
@@ -344411,7 +344411,7 @@ _x000D_
 <description_ua>Кожної полиці своя фігурка. В новорічні свята, коли ми декорируем дім, маленькі статуетки – це непомітні деталі, однозначно придающие хороше настрій. Таку фігурку можна поставити на робочий або обідній стіл, книжкову полицю і підвіконня.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE02806" available="true">
+<offer id="RE02806" available="false">
 <price>519</price>
 <currencyId>UAH</currencyId>
 <categoryId>1026</categoryId>
@@ -344420,7 +344420,7 @@ _x000D_
 <vendorCode>RE02806</vendorCode>
 <name_ua>Фигурка-копилка BonaDi Снеговичок (834-189)</name_ua>
 <description_ua>Кожної полиці своя фігурка. В новорічні свята, коли ми декорируем дім, маленькі статуетки – це непомітні деталі, однозначно придающие хороше настрій. Таку фігурку можна поставити на робочий або обідній стіл, книжкову полицю і підвіконня.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RE02804" available="true">
 <price>363</price>
