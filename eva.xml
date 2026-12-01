@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 18:26">
+<yml_catalog date="2026-12-01 09:15">
 <shop>
 <name>EVA feed</name>
 <company>EVA feed</company>
@@ -107061,7 +107061,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="PB1036" available="true">
-<price>2791</price>
+<price>2147</price>
 <currencyId>UAH</currencyId>
 <categoryId>1056</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/1036_1.jpg</picture>
@@ -107717,7 +107717,7 @@ _x000D_
 <description_ua>Сушарка розсувна для білизни Пріманова 4,2 м — компактна сушарка, яка економить місце та дозволяє сушити білизну вдома або на балконі. Сушарка розсувна для білизни Пріманова, кріпиться на одну стіну, а на протилежну зачіпка. Для використання необхідно розтягнути і зачепити на протилежному боці планку з мотузками, потім зафіксувати інерційний барабан. Сушка має 5 мотузок, які можуть розсуватися до 4,2 метра. Міцна конструкція витримує вагу мокрої білизни, перекладини не залишають заломів на тканині. Сушарка легко монтується та не заважає вільному простору, коли не використовується. Покриття захищене від корозії. Країна виробництва: Туреччина Торгова марка: Primanova У комплекті кріплення; перед встановленням перевірте, що основа надійно тримає навантаження.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="PB2063" available="true">
+<offer id="PB2063" available="false">
 <price>1330</price>
 <currencyId>UAH</currencyId>
 <categoryId>1059</categoryId>
@@ -107769,7 +107769,7 @@ _x000D_
 <description_ua>Сушарка для білизни настінна Milton 160 cм — компактна сушарка, яка економить місце та дозволяє сушити білизну вдома або на балконі. Сушарка настінна "Milton" висувна. Може застосовуватися на балконі, під вікном, у ванній кімнаті то що. Ця сушарка компактна у зібраному стані й має достатньо велику корисну довжину у розгорнутому. Трубки металеві, покриті порошковою фарбою. Міцна конструкція витримує вагу мокрої білизни, перекладини не залишають заломів на тканині. Сушарка легко монтується та не заважає вільному простору, коли не використовується. Покриття захищене від корозії. Матеріал: метал Країна виробництва: Україна У комплекті кріплення; перед встановленням перевірте, що основа надійно тримає навантаження.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="PB2061" available="true">
+<offer id="PB2061" available="false">
 <price>1300</price>
 <currencyId>UAH</currencyId>
 <categoryId>1059</categoryId>
@@ -115987,7 +115987,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="wella 105-180 см" available="true">
-<price>1615</price>
+<price>1242</price>
 <currencyId>UAH</currencyId>
 <categoryId>1085</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/910_1.jpg</picture>
@@ -116003,7 +116003,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="wella 125-220 см" available="true">
-<price>1625</price>
+<price>1250</price>
 <currencyId>UAH</currencyId>
 <categoryId>1085</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/524_1.jpg</picture>
@@ -116017,7 +116017,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="wella 140-250 см" available="true">
-<price>1927</price>
+<price>1482</price>
 <currencyId>UAH</currencyId>
 <categoryId>1085</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/525_1.jpg</picture>
@@ -118072,7 +118072,7 @@ _x000D_
 <description_ua>Запасна насадка з мікрофібри для швабри гладка арт. X9010/blue — зручний інструмент для швидкого та якісного прибирання без зайвих зусиль. Насадка з якісної мікрофібри. Має щільніу підкладку, що сприяє довгому використанню. Чудово впорується с забрудненнями не залишаючи розводів. Розмір 40*10 см Насадка ефективно збирає пил, бруд і волосся, а міцна ручка зручно лежить у руці й не прогинається під навантаженням. Підходить для плитки, ламінату, паркету та лінолеуму. Після прибирання насадку легко зняти, промити та висушити. Колір: синій Артикул: 010/blue Рекомендовано споліскувати насадку теплою водою після кожного використання та повністю висушувати перед зберіганням.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="010/grey" available="true">
+<offer id="010/grey" available="false">
 <price>178</price>
 <currencyId>UAH</currencyId>
 <categoryId>1089</categoryId>
@@ -118084,7 +118084,7 @@ _x000D_
 <name_ua>Запасна насадка з мікрофібри для швабри гладка арт. X9010/grey</name_ua>
 <name_ru>Запасная насадка из микрофибры для швабры гладкая арт. X9010/grey</name_ru>
 <description_ua>Запасна насадка з мікрофібри для швабри гладка арт. X9010/grey — зручний інструмент для швидкого та якісного прибирання без зайвих зусиль. Насадка з якісної мікрофібри. Має щільніу підкладку, що сприяє довгому використанню. Чудово впорується с забрудненнями не залишаючи розводів. Розмір 40*10 см Насадка ефективно збирає пил, бруд і волосся, а міцна ручка зручно лежить у руці й не прогинається під навантаженням. Підходить для плитки, ламінату, паркету та лінолеуму. Після прибирання насадку легко зняти, промити та висушити. Колір: сірий Артикул: 010/grey Рекомендовано споліскувати насадку теплою водою після кожного використання та повністю висушувати перед зберіганням.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="PB1496" available="true">
 <price>465</price>
@@ -118235,7 +118235,7 @@ _x000D_
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="5634/violet" available="true">
-<price>309</price>
+<price>238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1089</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/1941_1.jpg</picture>
@@ -118301,7 +118301,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="8928/violet" available="true">
-<price>202</price>
+<price>155</price>
 <currencyId>UAH</currencyId>
 <categoryId>1089</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/1661_1.jpg</picture>
