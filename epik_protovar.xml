@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 15:51">
+<yml_catalog date="2026-12-02 07:16">
   <offers>
     <offer id="MR05014" available="false">
       <price>2457</price>
@@ -27609,7 +27609,7 @@
     <offer id="MR27566" available="false">
       <price>343</price>
     </offer>
-    <offer id="MR27567" available="true">
+    <offer id="MR27567" available="false">
       <price>343</price>
     </offer>
     <offer id="MR27568" available="false">
@@ -27816,7 +27816,7 @@
     <offer id="MR27660" available="false">
       <price>1918</price>
     </offer>
-    <offer id="MR27661" available="true">
+    <offer id="MR27661" available="false">
       <price>1918</price>
     </offer>
     <offer id="MR27662" available="false">
@@ -29086,7 +29086,7 @@
     <offer id="MR28727" available="false">
       <price>688</price>
     </offer>
-    <offer id="MR28728" available="true">
+    <offer id="MR28728" available="false">
       <price>15599</price>
     </offer>
     <offer id="MR28729" available="false">
@@ -29149,7 +29149,7 @@
     <offer id="MR28750" available="true">
       <price>23399</price>
     </offer>
-    <offer id="MR28751" available="true">
+    <offer id="MR28751" available="false">
       <price>15599</price>
     </offer>
     <offer id="MR28752" available="false">
@@ -30635,7 +30635,7 @@
     <offer id="MR29437" available="false">
       <price>365</price>
     </offer>
-    <offer id="MR29438" available="true">
+    <offer id="MR29438" available="false">
       <price>365</price>
     </offer>
     <offer id="MR29440" available="true">
@@ -30713,7 +30713,7 @@
     <offer id="MR29471" available="false">
       <price>599</price>
     </offer>
-    <offer id="MR29472" available="true">
+    <offer id="MR29472" available="false">
       <price>191</price>
     </offer>
     <offer id="MR29473" available="false">
@@ -30977,7 +30977,7 @@
     <offer id="MR29570" available="false">
       <price>558</price>
     </offer>
-    <offer id="MR29573" available="true">
+    <offer id="MR29573" available="false">
       <price>563</price>
     </offer>
     <offer id="MR29574" available="true">
@@ -37222,7 +37222,7 @@
     <offer id="MR32597" available="false">
       <price>3644</price>
     </offer>
-    <offer id="MR32595" available="true">
+    <offer id="MR32595" available="false">
       <price>3319</price>
     </offer>
     <offer id="MR32598" available="false">
@@ -37309,7 +37309,7 @@
     <offer id="MR32628" available="false">
       <price>4766</price>
     </offer>
-    <offer id="MR32629" available="true">
+    <offer id="MR32629" available="false">
       <price>23517</price>
     </offer>
     <offer id="MR32630" available="false">
@@ -89953,7 +89953,7 @@
     <offer id="DR005820" available="false">
       <price>378</price>
     </offer>
-    <offer id="DR005821" available="true">
+    <offer id="DR005821" available="false">
       <price>393</price>
     </offer>
     <offer id="MR53422" available="true">
@@ -120269,7 +120269,7 @@
     <offer id="MR63369" available="false">
       <price>1656</price>
     </offer>
-    <offer id="MR63371" available="true">
+    <offer id="MR63371" available="false">
       <price>1121</price>
     </offer>
     <offer id="MR63373" available="false">
@@ -127917,7 +127917,7 @@
     <offer id="MR65886" available="true">
       <price>252</price>
     </offer>
-    <offer id="MR65888" available="true">
+    <offer id="MR65888" available="false">
       <price>264</price>
     </offer>
     <offer id="MR65889" available="false">
@@ -158728,13 +158728,13 @@
     <offer id="MR066847" available="true">
       <price>2321</price>
     </offer>
-    <offer id="MR066852" available="false">
+    <offer id="MR066852" available="true">
       <price>780</price>
     </offer>
-    <offer id="MR066853" available="false">
+    <offer id="MR066853" available="true">
       <price>780</price>
     </offer>
-    <offer id="MR066854" available="false">
+    <offer id="MR066854" available="true">
       <price>780</price>
     </offer>
     <offer id="MR066855" available="false">
@@ -159046,7 +159046,7 @@
     <offer id="MR066982" available="true">
       <price>254</price>
     </offer>
-    <offer id="MR066985" available="true">
+    <offer id="MR066985" available="false">
       <price>293</price>
     </offer>
     <offer id="MR066986" available="true">
@@ -189396,7 +189396,7 @@
     <offer id="AM0005627" available="true">
       <price>254</price>
     </offer>
-    <offer id="AM0005631" available="true">
+    <offer id="AM0005631" available="false">
       <price>336</price>
     </offer>
     <offer id="AM0005632" available="false">
@@ -213696,7 +213696,7 @@
     <offer id="RI0001940" available="true">
       <price>569</price>
     </offer>
-    <offer id="RI0001941" available="true">
+    <offer id="RI0001941" available="false">
       <price>707</price>
     </offer>
     <offer id="RI0001942" available="true">
@@ -213750,7 +213750,7 @@
     <offer id="RI0001958" available="true">
       <price>1065</price>
     </offer>
-    <offer id="RI0001959" available="true">
+    <offer id="RI0001959" available="false">
       <price>1065</price>
     </offer>
     <offer id="RI0001960" available="true">
@@ -213759,7 +213759,7 @@
     <offer id="RI0001961" available="true">
       <price>1065</price>
     </offer>
-    <offer id="RI0001962" available="true">
+    <offer id="RI0001962" available="false">
       <price>1141</price>
     </offer>
     <offer id="RI0001963" available="false">
@@ -213942,7 +213942,7 @@
     <offer id="RI0001997" available="true">
       <price>1187</price>
     </offer>
-    <offer id="RI0001999" available="true">
+    <offer id="RI0001999" available="false">
       <price>1187</price>
     </offer>
     <offer id="RI0002000" available="false">
@@ -213966,7 +213966,7 @@
     <offer id="RI0002006" available="true">
       <price>1278</price>
     </offer>
-    <offer id="RI0002007" available="true">
+    <offer id="RI0002007" available="false">
       <price>1278</price>
     </offer>
     <offer id="RI0002008" available="true">
@@ -214212,7 +214212,7 @@
     <offer id="RI0002021" available="true">
       <price>1156</price>
     </offer>
-    <offer id="RI0002022" available="true">
+    <offer id="RI0002022" available="false">
       <price>1156</price>
     </offer>
     <offer id="RI0002023" available="true">
@@ -215193,7 +215193,7 @@
     <offer id="AM0014370" available="true">
       <price>2239</price>
     </offer>
-    <offer id="AM0014371" available="true">
+    <offer id="AM0014371" available="false">
       <price>2239</price>
     </offer>
     <offer id="AM0014372" available="false">
@@ -215571,7 +215571,7 @@
     <offer id="AN0137264" available="false">
       <price>845</price>
     </offer>
-    <offer id="AN0137265" available="true">
+    <offer id="AN0137265" available="false">
       <price>2170</price>
     </offer>
     <offer id="AM0014477" available="true">
@@ -215697,7 +215697,7 @@
     <offer id="AN0137279" available="true">
       <price>1977</price>
     </offer>
-    <offer id="AN0137280" available="true">
+    <offer id="AN0137280" available="false">
       <price>1430</price>
     </offer>
     <offer id="AN0137281" available="true">
@@ -216735,7 +216735,7 @@
     <offer id="RI0002209" available="false">
       <price>2129</price>
     </offer>
-    <offer id="RI0002210" available="true">
+    <offer id="RI0002210" available="false">
       <price>1836</price>
     </offer>
     <offer id="RI0002211" available="true">
@@ -218740,13 +218740,13 @@
     <offer id="RI0002302" available="true">
       <price>659</price>
     </offer>
-    <offer id="AN0137516" available="false">
+    <offer id="AN0137516" available="true">
       <price>355</price>
     </offer>
     <offer id="RI0002303" available="true">
       <price>671</price>
     </offer>
-    <offer id="AN0137517" available="false">
+    <offer id="AN0137517" available="true">
       <price>355</price>
     </offer>
     <offer id="AN0137518" available="true">
@@ -220126,7 +220126,7 @@
     <offer id="AM0015710" available="true">
       <price>406</price>
     </offer>
-    <offer id="AN0137602" available="false">
+    <offer id="AN0137602" available="true">
       <price>432</price>
     </offer>
     <offer id="AN0137603" available="false">
@@ -220273,7 +220273,7 @@
     <offer id="AM0015741" available="true">
       <price>839</price>
     </offer>
-    <offer id="RI0002397" available="true">
+    <offer id="RI0002397" available="false">
       <price>515</price>
     </offer>
     <offer id="RI0002398" available="true">
