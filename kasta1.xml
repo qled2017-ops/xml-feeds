@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 09:10">
+<yml_catalog date="2026-12-03 19:16">
 <shop>
 <name>Kasta feed</name>
 <company>Kasta feed</company>
@@ -19011,7 +19011,7 @@ ABS-технологія гарантує довговічність та вис
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="DE13090" available="false">
+<offer id="DE13090" available="true">
 <price>2224</price>
 <currencyId>UAH</currencyId>
 <categoryId>1039</categoryId>
@@ -19027,7 +19027,7 @@ ABS-технологія гарантує довговічність та вис
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="DE13091" available="false">
+<offer id="DE13091" available="true">
 <price>2224</price>
 <currencyId>UAH</currencyId>
 <categoryId>1039</categoryId>
@@ -19043,7 +19043,7 @@ ABS-технологія гарантує довговічність та вис
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="DE13092" available="false">
+<offer id="DE13092" available="true">
 <price>2224</price>
 <currencyId>UAH</currencyId>
 <categoryId>1039</categoryId>
@@ -19075,7 +19075,7 @@ ABS-технологія гарантує довговічність та вис
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="DE13094" available="false">
+<offer id="DE13094" available="true">
 <price>2224</price>
 <currencyId>UAH</currencyId>
 <categoryId>1039</categoryId>
