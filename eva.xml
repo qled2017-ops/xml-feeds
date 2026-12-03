@@ -995,7 +995,7 @@
 <param name="Тип поставки">Один предмет</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="EA03806" available="true">
+<offer id="EA03806" available="false">
 <price>779</price>
 <currencyId>UAH</currencyId>
 <categoryId>114002.0</categoryId>
