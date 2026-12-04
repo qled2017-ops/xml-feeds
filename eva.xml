@@ -345460,7 +345460,7 @@ _x000D_
 <description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE04171" available="true">
+<offer id="RE04171" available="false">
 <price>298</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -345470,7 +345470,7 @@ _x000D_
 <name_ua>Декоративна підвіска Горіх 4,5 см (707-019)</name_ua>
 <name_ru>Декоративная подвеска Орех 4,5 см (707-019)</name_ru>
 <description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="AO/743-303" available="true">
 <price>1351</price>

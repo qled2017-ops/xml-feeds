@@ -76798,7 +76798,7 @@ SL1.5 / SL2.0 / SL2.5 / SL3.0 / H1.5 / H2.0
 <param name="Колір">Жовтий;Блакитний</param>
 <param name="Ширина в упаковці (см)">10</param>
 </offer>
-<offer id="AE000117" available="true" in_stock="true">
+<offer id="AE000117" available="false" in_stock="true">
 <price>519</price>
 <currencyId>UAH</currencyId>
 <categoryId>1239</categoryId>
@@ -76810,7 +76810,7 @@ SL1.5 / SL2.0 / SL2.5 / SL3.0 / H1.5 / H2.0
 <name_ru>Подростковые флисовые перчатки Teddy W-7-3 Бежевый</name_ru>
 <description>Теплі та стильні підліткові рукавички – ідеальний варіант для холодного сезону. Завдяки м'якій внутрішній обробці та підкладці вони забезпечують комфорт та тепло протягом усього дня.</description>
 <description_ua>Теплі та стильні підліткові рукавички – ідеальний варіант для холодного сезону. Завдяки м'якій внутрішній обробці та підкладці вони забезпечують комфорт та тепло протягом усього дня.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 <param name="Залишки">100.0</param>
 <param name="Мінімальна кількість при замовленні">1.0</param>
 <param name="Максимальна кількість при замовленні">0.0</param>
@@ -97046,7 +97046,7 @@ USB Type-C
 <param name="Колір">Блакитний</param>
 <param name="Ширина в упаковці (см)">12</param>
 </offer>
-<offer id="RE04171" available="true" in_stock="true">
+<offer id="RE04171" available="false" in_stock="true">
 <price>298</price>
 <currencyId>UAH</currencyId>
 <categoryId>1030</categoryId>
@@ -97058,7 +97058,7 @@ USB Type-C
 <name_ru>Декоративная подвеска Орех 4,5 см (707-019)</name_ru>
 <description>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.</description>
 <description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 <param name="Залишки">100.0</param>
 <param name="Мінімальна кількість при замовленні">1.0</param>
 <param name="Максимальна кількість при замовленні">0.0</param>
