@@ -11929,7 +11929,7 @@
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="RE01816" available="true">
-<price>919</price>
+<price>1039</price>
 <currencyId>UAH</currencyId>
 <categoryId>1082</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70343154-49d18a58e633ecb7c4822b37d2fff5f8.jpg</picture>
@@ -53465,7 +53465,7 @@
 <description_ua>Керамічне блюдо Забавні Гномики 25.5 см. Сервірування новорічного столу – важливий елемент свята. Від того, наскільки грамотно і успішно вона буде виконана, буде залежати загальний настрій і атмосфера свята. Тарілки новорічні – головна прикраса декорування столу.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13110" available="true">
+<offer id="RE13110" available="false">
 <price>493</price>
 <currencyId>UAH</currencyId>
 <categoryId>1021</categoryId>
@@ -53475,7 +53475,7 @@
 <name_ua>Чашка керамічна Гноми 0,5 л. 31631</name_ua>
 <name_ru>Чашка керамическая Гномы 0,5 л. 31631</name_ru>
 <description_ua>Стильний, красивий кухоль у стилі нового року. Ідеальний подарунок на Новий рік під ялинку та Різдвяні свята для друзів та близьких.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RZ00768" available="true">
 <price>1689</price>
@@ -69827,7 +69827,7 @@
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="RI0034091" available="true">
-<price>101</price>
+<price>109</price>
 <currencyId>UAH</currencyId>
 <categoryId>1068</categoryId>
 <picture>https://protovar.com.ua/img/RI0034575.webp</picture>
