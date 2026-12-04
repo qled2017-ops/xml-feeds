@@ -19559,7 +19559,7 @@
 <description_ua>Верхівка пластикова на ялинку 25 см, колір червоний з гліттером. Верхівка на ялинку у вигляді зірки. Різноманітні новорічні фігури - це чудовий варіант оформлення до Нового Року та будь-якої іншої урочистості, а також відмінне доповнення інтер'єру. Сьогодні такі фігури досить активно використовуються як оформлення різних кафе, торгових центрів, магазинів та нічних клубів, так само як і для створення новорічного оформлення в будинку, офісі, і навіть на вулиці.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE01706" available="true">
+<offer id="RE01706" available="false">
 <price>211</price>
 <currencyId>UAH</currencyId>
 <categoryId>1224</categoryId>
@@ -19569,7 +19569,7 @@
 <name_ua>Верхівка пластикова на ялинку H-25 см (11855)</name_ua>
 <name_ru>Верхушка пластиковая на елку H-25 см (11855)</name_ru>
 <description_ua>Верхівка на ялинку 25 см, колір червоний, глянець з малюнком.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RE01708" available="true">
 <price>764</price>
