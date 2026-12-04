@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 08:29">
+<yml_catalog date="2026-12-04 18:40">
 <shop>
 <name>EVA feed</name>
 <company>EVA feed</company>
@@ -5520,7 +5520,7 @@
 <param name="Колір">Білий</param>
 <param name="Ширина в упаковці (см)">20</param>
 </offer>
-<offer id="29524) 21974" available="false">
+<offer id="29524) 21974" available="true">
 <price>363</price>
 <currencyId>UAH</currencyId>
 <categoryId>113808.0</categoryId>
@@ -49337,7 +49337,7 @@ _x000D_
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="RE02447" available="true">
+<offer id="RE02447" available="false">
 <price>125</price>
 <currencyId>UAH</currencyId>
 <categoryId>112260.0</categoryId>
@@ -49769,7 +49769,7 @@ _x000D_
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="RE02666" available="false">
+<offer id="RE02666" available="true">
 <price>844</price>
 <currencyId>UAH</currencyId>
 <categoryId>112260.0</categoryId>
@@ -50035,7 +50035,7 @@ _x000D_
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="RE02684" available="false">
+<offer id="RE02684" available="true">
 <price>341</price>
 <currencyId>UAH</currencyId>
 <categoryId>112260.0</categoryId>
@@ -103756,7 +103756,7 @@ _x000D_
 <description_ua>Матеріал: 100% бавовна. Розміри: 110 х 50 см. Вага: 268 г. Особливості: - Рушник з швидковисихаючої м'якої бавовни.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OK00795" available="false">
+<offer id="OK00795" available="true">
 <price>301</price>
 <currencyId>UAH</currencyId>
 <categoryId>1012</categoryId>
@@ -135316,7 +135316,7 @@ _x000D_
 <description_ua>Високий режим: Яскравість: 1000 люмен; Середній режим: Яскравість: 325 люмен; Низький режим: Яскравість: 70 люмен. Радіус дії: 300 м (у високому режимі). Тип лампи: Luminus SST-40. Акумулятор: літієва батарея 18650. Живлення: 2000 мАг. Батарейки: 3 x AAA. Розміри: 13,4 х 3,2 (голова) см Вага: 153 г (з акумулятором). Корпус: 100% поліестер. Особливості: - Міцний, надяскравий світлодіод Luminus; - Може працювати від акумулятора або звичайних батарей; - Порт USB-C для зарядки вбудований прямо в акумулятор; - Термін служби батареї: приблизно 1000 циклів зарядки; - 4 режими - High - Mid - Ultra Low - Stroboscopic Flash; - Адаптер для роботи від звичайних батарейок; - Функція масштабування однією рукою.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OK00711" available="true">
+<offer id="OK00711" available="false">
 <price>2008</price>
 <currencyId>UAH</currencyId>
 <categoryId>1112</categoryId>
@@ -139718,7 +139718,7 @@ _x000D_
 <description_ua>UNIQUE UN-5302 виготовлений з високоякісної нержавіючої сталі, яка одночасно дуже легка та міцна у використанні. З внутрішньої сторони чайник має покриття з нержавіючої сталі, яке полегшує догляд за чайником та безпечне для здоров'я. Зручна ручка виготовлена з нейлону, а її конструкція розроблена так, що вона не нагрівається навіть після тривалого кип'ятіння води. Чайник оснащений спеціальним свистком, який повідомить про те, що вода закипіла. На ручці цієї моделі є спеціальний важіль, за допомогою якого легко і просто можна відкривати та закривати свисток. Також цей чайник підходить для всіх типів плит. А щоб чайник UNIQUE UN-5302 прослужив вам довго, необхідно перед першим використанням промити чайник у теплій воді з миючим засобом за допомогою м'якої губки. Щоб уникнути пошкоджень поверхні, не використовуйте для миття металеві губки, абразивні, їдкі матеріали, а також хлор- і кислотно-очищувачі. Матеріал ручки Нейлонова Наявність свистка Є Об'єм (л)2.5 Особливості Гучний свисток; Капсульне дно; Не нагріта нейлонова ручка Покриття Нержавіюча сталь Сумісність із джерелами тепла Усі види плит</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RU02161" available="true">
+<offer id="RU02161" available="false">
 <price>940</price>
 <currencyId>UAH</currencyId>
 <categoryId>1126</categoryId>
@@ -141789,7 +141789,7 @@ _x000D_
 <description_ua>Віночок зі скребком Матеріал: функціональної частини: нержавіюча сталь із силіконовим покриттям Матеріал ручки: пластик Розмір: 27х6, 5х6, 5 см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RU02597" available="false">
+<offer id="RU02597" available="true">
 <price>265</price>
 <currencyId>UAH</currencyId>
 <categoryId>1131</categoryId>
@@ -141801,7 +141801,7 @@ _x000D_
 <description_ua>Зручність у використанні Довгий термін служби Матеріал функціональної частини: нейлон Матеріал ручки: силікон Розмір: 31х10,5 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RU02598" available="false">
+<offer id="RU02598" available="true">
 <price>265</price>
 <currencyId>UAH</currencyId>
 <categoryId>1131</categoryId>
@@ -141813,7 +141813,7 @@ _x000D_
 <description_ua>Зручність у використанні Довгий термін служби Матеріал функціональної частини: нейлон Матеріал ручки: силікон Розмір: 31х10,5 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RU02599" available="false">
+<offer id="RU02599" available="true">
 <price>265</price>
 <currencyId>UAH</currencyId>
 <categoryId>1131</categoryId>
@@ -159622,7 +159622,7 @@ _x000D_
 <description_ua>Горщик Ага кольору фуксія має класичну форму та ідеально підійде для декорування приміщень. Горщик доступний у різних розмірах та укомплектований підставкою.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE11116" available="false">
+<offer id="RE11116" available="true">
 <price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
@@ -159670,7 +159670,7 @@ _x000D_
 <description_ua>Горщик Ага кольору фуксія має класичну форму та ідеально підійде для декорування приміщень. Горщик доступний у різних розмірах та укомплектований підставкою.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE11119" available="false">
+<offer id="RE11119" available="true">
 <price>265</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
@@ -171624,7 +171624,7 @@ _x000D_
 <description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.&amp;nbsp;</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE02424" available="false">
+<offer id="RE02424" available="true">
 <price>200</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -196080,7 +196080,7 @@ _x000D_
 <description_ua>Чохол-сидушка M-Tac призначений для перенесення складаного BW каремата (бундес-каремат). Ви можете використовувати чохол як сидушку. Для фіксації на системі MOLLE та поясних ременях передбачені стропи з велкро. Основне відділення закривається блискавкою. Також по боках обладнано поясне кріплення, яке застібається на фастекс.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OK00720" available="false">
+<offer id="OK00720" available="true">
 <price>768</price>
 <currencyId>UAH</currencyId>
 <categoryId>1112</categoryId>
@@ -205935,7 +205935,7 @@ _x000D_
 <description_ua>Набір кухлів порцелянових Pets Песик 1 450 мл 4 шт. білий</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE14679" available="false">
+<offer id="RE14679" available="true">
 <price>601</price>
 <currencyId>UAH</currencyId>
 <categoryId>1066</categoryId>
@@ -212725,7 +212725,7 @@ _x000D_
 <description_ua>Стильний, красивий кухоль у стилі нового року. Ідеальний подарунок на Новий рік під ялинку та Різдвяні свята для друзів та близьких.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE11647" available="true">
+<offer id="RE11647" available="false">
 <price>582</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -241638,7 +241638,7 @@ _x000D_
 <description_ua>Серветка ПВХ для сервірування — це практичний і стильний аксесуар для кухні та столу, виготовлений із полівінілхлориду (ПВХ). Вона використовується як захисний елемент під посуд, прибори чи декоративні елементи, а також додає акуратний вигляд сервіровці. Переваги серветки ПВХ для сервірування: легка у догляді: поверхню просто протирати вологою серветкою водостійка: не вбирає рідину і не просочується захищає стіл: запобігає появі плям, подряпин та слідів від посуду стійка до бруду: легко очищується навіть після використання естетична: доповнює стиль сервірування столу довговічна: не зношується швидко Для чого використовувати: сервірувати стіл під тарілки, прибори, склянки захищати поверхню столу від гарячих посудин і плям підкладати під сервірувальні набори або декор використовувати під час прийому гостей, святкових обідів і вечерь створювати тематичні композиції на святковому столі</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="NN001337" available="false">
+<offer id="NN001337" available="true">
 <price>634</price>
 <currencyId>UAH</currencyId>
 <categoryId>1057</categoryId>
@@ -241650,7 +241650,7 @@ _x000D_
 <description_ua>Серветка ПВХ для сервірування — це практичний і стильний аксесуар для кухні та столу, виготовлений із полівінілхлориду (ПВХ). Вона використовується як захисний елемент під посуд, прибори чи декоративні елементи, а також додає акуратний вигляд сервіровці. Переваги серветки ПВХ для сервірування: легка у догляді: поверхню просто протирати вологою серветкою водостійка: не вбирає рідину і не просочується захищає стіл: запобігає появі плям, подряпин та слідів від посуду стійка до бруду: легко очищується навіть після використання естетична: доповнює стиль сервірування столу довговічна: не зношується швидко Для чого використовувати: сервірувати стіл під тарілки, прибори, склянки захищати поверхню столу від гарячих посудин і плям підкладати під сервірувальні набори або декор використовувати під час прийому гостей, святкових обідів і вечерь створювати тематичні композиції на святковому столі</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="NN001338" available="false">
+<offer id="NN001338" available="true">
 <price>634</price>
 <currencyId>UAH</currencyId>
 <categoryId>1057</categoryId>
@@ -241771,7 +241771,7 @@ _x000D_
 <description_ua>Рушник-чалма для сушіння волосся 23*63см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RS07044" available="true">
+<offer id="RS07044" available="false">
 <price>6601</price>
 <currencyId>UAH</currencyId>
 <categoryId>1058</categoryId>
@@ -241781,9 +241781,9 @@ _x000D_
 <name_ua>Дошка прасувальна Eurogold 120*38см 6.9кг ?20/29мм (сітка/електро) EG-1000408</name_ua>
 <name_ru>Доска гладильная Eurogold 120*38см 6.9кг ?20/29мм (сетка/электро) EG-1000408</name_ru>
 <description_ua>Дошка прасувальна Eurogold 120*38см 6.9кг ?20/29мм (сітка/електро)</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RS07046" available="true">
+<offer id="RS07046" available="false">
 <price>5314</price>
 <currencyId>UAH</currencyId>
 <categoryId>1058</categoryId>
@@ -241793,7 +241793,7 @@ _x000D_
 <name_ua>Дошка прасувальна Eurogold 120*38см 4.5кг EG-1000406</name_ua>
 <name_ru>Доска гладильная Eurogold 120*38см 4.5кг EG-1000406</name_ru>
 <description_ua>Дошка прасувальна Eurogold 120*38см 4.5кг</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RS07048" available="false">
 <price>3999</price>
@@ -241951,7 +241951,7 @@ _x000D_
 <description_ua>Розмір тканини: 140х50см+-2см, товщина 0,2см. Розмір на етикетці: 140х50см. Завдяки м'якому поролону з вивороту, пара рівномірно розподіляється, а виріб ретельно прогладжується. Краї чохла обшиті нетканим матеріалом, по всій довжині якого протягнутий шнур, за допомогою нього тканина стягується по краю і проводиться посадка на дошку для прасування. Упаковка 22х56х2см: пакет із пластиковим гачком, картонна етикетка.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RS07043" available="true">
+<offer id="RS07043" available="false">
 <price>7095</price>
 <currencyId>UAH</currencyId>
 <categoryId>1059</categoryId>
@@ -241961,7 +241961,7 @@ _x000D_
 <name_ua>Сушарка для білизни складана 190*55*90см 4.7кг d18/9.6мм EG-1000251</name_ua>
 <name_ru>Сушилка для белья складная 190*55*90см 4.7кг d18/9.6мм EG-1000251</name_ru>
 <description_ua>Сушарка для білизни складана 190*55*90см 4.7кг d18/9.6мм</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RS07066" available="false">
 <price>2254</price>
@@ -243123,7 +243123,7 @@ _x000D_
 <description_ua>Ганчірка для миття та полірування авто 40*50см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RS07271" available="true">
+<offer id="RS07271" available="false">
 <price>121</price>
 <currencyId>UAH</currencyId>
 <categoryId>1151</categoryId>
@@ -243133,9 +243133,9 @@ _x000D_
 <name_ua>Рушник універсальний для рук/прибирання/полірування 30*40см R89725</name_ua>
 <name_ru>Полотенце универсальное для рук/уборки/полировки 30*40см R89725</name_ru>
 <description_ua>Рушник універсальний для рук/прибирання/полірування 30*40см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RS07272" available="true">
+<offer id="RS07272" available="false">
 <price>121</price>
 <currencyId>UAH</currencyId>
 <categoryId>1151</categoryId>
@@ -243145,9 +243145,9 @@ _x000D_
 <name_ua>Рушник універсальний для рук/прибирання/полірування 30*40см рожевий R89725</name_ua>
 <name_ru>Полотенце универсальное для рук/уборки/полировки 30*40см розовый R89725</name_ru>
 <description_ua>Рушник універсальний для рук/прибирання/полірування 30*40см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RS07273" available="true">
+<offer id="RS07273" available="false">
 <price>121</price>
 <currencyId>UAH</currencyId>
 <categoryId>1151</categoryId>
@@ -243157,9 +243157,9 @@ _x000D_
 <name_ua>Рушник універсальний для рук/прибирання/полірування 30*40см синій R89725</name_ua>
 <name_ru>Полотенце универсальное для рук/уборки/полировки 30*40см синий R89725</name_ru>
 <description_ua>Рушник універсальний для рук/прибирання/полірування 30*40см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RS07274" available="true">
+<offer id="RS07274" available="false">
 <price>121</price>
 <currencyId>UAH</currencyId>
 <categoryId>1151</categoryId>
@@ -243169,7 +243169,7 @@ _x000D_
 <name_ua>Рушник універсальний для рук/прибирання/полірування 30*40см зелений R89725</name_ua>
 <name_ru>Полотенце универсальное для рук/уборки/полировки 30*40см зеленый R89725</name_ru>
 <description_ua>Рушник універсальний для рук/прибирання/полірування 30*40см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RS07275" available="true">
 <price>113</price>
@@ -251440,7 +251440,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;алюміній, скло, бакеліт Об'єм (Розміри):&amp;nbsp;3.0л (26*7.5см) Упаковка: кольоровий вкладиш</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01700" available="true">
+<offer id="OS01700" available="false">
 <price>1472</price>
 <currencyId>UAH</currencyId>
 <categoryId>1121</categoryId>
@@ -251452,9 +251452,9 @@ _x000D_
 <name_ua>Пательня-гриль лита "Granite" інд. дно (10379-26)</name_ua>
 <name_ru>Сковорода-гриль литая "Granite" инд. дно (10379-26)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;алюміній, бакеліт Розміри:&amp;nbsp;26*4см Упаковка: кольоровий вкладиш</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS01701" available="true">
+<offer id="OS01701" available="false">
 <price>1810</price>
 <currencyId>UAH</currencyId>
 <categoryId>1121</categoryId>
@@ -251465,7 +251465,7 @@ _x000D_
 <name_ua>Пательня лита "Granite" інд. дно з кришкою (10375-26)</name_ua>
 <name_ru>Сковорода литая "Granite" инд. дно с крышкой (10375-26)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;алюміній, скло, бакеліт Розміри:&amp;nbsp;26*7см Упаковка: кольоровий вкладиш</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01704" available="true">
 <price>1724</price>
@@ -251481,7 +251481,7 @@ _x000D_
 <description_ua>Матеріал: алюміній, скло, бакеліт Розміри: d28*5.5см Упаковка: кольоровий вкладиш</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01706" available="true">
+<offer id="OS01706" available="false">
 <price>1656</price>
 <currencyId>UAH</currencyId>
 <categoryId>1121</categoryId>
@@ -251492,7 +251492,7 @@ _x000D_
 <name_ua>Пательня лита "Granite" інд. дно з кришкою (10375-24)</name_ua>
 <name_ru>Сковорода литая "Granite" инд. дно с крышкой (10375-24)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;алюміній, скло, бакеліт Розміри:&amp;nbsp;24*6.5см Упаковка: кольоровий вкладиш</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01707" available="true">
 <price>1407</price>
@@ -251520,7 +251520,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;алюміній, скло, бакеліт Об'єм&amp;nbsp;(Розміри):&amp;nbsp;1.3л (16*8см) Упаковка: кольоровий вкладиш</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01716" available="true">
+<offer id="OS01716" available="false">
 <price>1448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1121</categoryId>
@@ -251532,7 +251532,7 @@ _x000D_
 <name_ua>Пательня лита антипригар "Brand-Cheff" інд. дно (10359-26)</name_ua>
 <name_ru>Сковорода литая антипригар "Brand-Cheff" инд. дно (10359-26)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;алюміній, нержавіюча сталь Розміри:&amp;nbsp;d26*5.2см Упаковка: кольоровий вкладиш,&amp;nbsp;пакет</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01717" available="true">
 <price>1357</price>
@@ -251576,7 +251576,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;алюміній, скло, бакеліт Об'єм&amp;nbsp;(Розміри):&amp;nbsp;2.3л (20*9см) Упаковка: кольоровий вкладиш</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01732" available="true">
+<offer id="OS01732" available="false">
 <price>1245</price>
 <currencyId>UAH</currencyId>
 <categoryId>1121</categoryId>
@@ -251586,7 +251586,7 @@ _x000D_
 <name_ua>Пательня лита кераміка "Meteorite" інд. дно (10374-26S)</name_ua>
 <name_ru>Сковорода литая керамика "Meteorite" инд. дно (10374-26S)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;алюміній, бакеліт Розміри:&amp;nbsp;26*5.8см Упаковка: кольоровий вкладиш</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01733" available="true">
 <price>1076</price>
@@ -251896,7 +251896,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;алюміній, бакеліт Розміри:&amp;nbsp;d28см Упаковка:&amp;nbsp;пакет</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01829" available="true">
+<offer id="OS01829" available="false">
 <price>1258</price>
 <currencyId>UAH</currencyId>
 <categoryId>1121</categoryId>
@@ -251908,9 +251908,9 @@ _x000D_
 <name_ua>Пательня лита покриття "Stone" інд. дно з кришкою (10217-L)</name_ua>
 <name_ru>Сковорода литая покрытие "Stone" инд. дно с крышкой (10217-L)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;алюміній, бакеліт Розміри:&amp;nbsp;d24*5см Упаковка:&amp;nbsp;плівка ПВХ</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS01885" available="true">
+<offer id="OS01885" available="false">
 <price>1121</price>
 <currencyId>UAH</currencyId>
 <categoryId>1121</categoryId>
@@ -251921,7 +251921,7 @@ _x000D_
 <vendorCode>OS01885</vendorCode>
 <name_ua>Сковорода литая антипригарная "Su-Chef" инд. дно (10358-20)</name_ua>
 <description_ua>Матеріал:&amp;nbsp;алюміній, бакеліт Розміри:&amp;nbsp;20*4см Упаковка: кольоровий вкладиш,&amp;nbsp;пакет</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01887" available="true">
 <price>988</price>
@@ -252201,7 +252201,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;силікон Упаковка:&amp;nbsp;пакет Розміри:&amp;nbsp;18/10/6.5см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS03231" available="true">
+<offer id="OS03231" available="false">
 <price>183</price>
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
@@ -252213,7 +252213,7 @@ _x000D_
 <name_ua>Кришка для мікрохвильової печі (PT-83207)</name_ua>
 <name_ru>Крышка для микроволновки (PT-83207)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;без інд.пакування Розміри:&amp;nbsp;27см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS03420" available="true">
 <price>195</price>
@@ -253107,7 +253107,7 @@ _x000D_
 <description_ua>Матеріал: скло, бамбук Упаковка: плівка ПВХ Розміри/Об'єм:&amp;nbsp;14.5*10.5*5см/370мл</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02473" available="false">
+<offer id="OS02473" available="true">
 <price>471</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -253132,7 +253132,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;без інд.пакування Об'єм/Розміри:&amp;nbsp;7л/20.4*28.5*20см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02525" available="false">
+<offer id="OS02525" available="true">
 <price>432</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -253249,7 +253249,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;без інд.пакування Об'єми/Розміри:&amp;nbsp;1л/1.5л/d12.5*15.5см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS02768" available="false">
+<offer id="OS02768" available="true">
 <price>286</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -253314,7 +253314,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;без інд.пакування Об'єм/Розміри:&amp;nbsp;1.15л/26*10*6.5см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS03205" available="false">
+<offer id="OS03205" available="true">
 <price>221</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -253327,7 +253327,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;без інд.пакування Об'єм/Розміри:&amp;nbsp;2.5л/17.8*25см*9см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS03206" available="false">
+<offer id="OS03206" available="true">
 <price>211</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -253430,7 +253430,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;без інд.пакування Об'єм/Розміри:&amp;nbsp;1.2л/17*14.7*7.6см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS03289" available="false">
+<offer id="OS03289" available="true">
 <price>156</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -253442,7 +253442,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;без інд.пакування Об'єм/Розміри:&amp;nbsp;1л/d14*10см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS03290" available="false">
+<offer id="OS03290" available="true">
 <price>156</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -253491,7 +253491,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;пластик Упаковка:&amp;nbsp;плівка ПВХ Об'єм:&amp;nbsp;150мл</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS03297" available="false">
+<offer id="OS03297" available="true">
 <price>148</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -255155,7 +255155,7 @@ _x000D_
 <description_ua>Матеріал: скло Об'єм:&amp;nbsp;370мл Упаковка:&amp;nbsp;кольорова коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01806" available="true">
+<offer id="OS01806" available="false">
 <price>1160</price>
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
@@ -255166,7 +255166,7 @@ _x000D_
 <name_ua>Келих для коктейлю 6шт/наб (R93388)</name_ua>
 <name_ru>Бокал для коктейля 6шт/наб (R93388)</name_ru>
 <description_ua>Матеріал: скло Об'єм:&amp;nbsp;300мл Упаковка:&amp;nbsp;кольорова коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01924" available="true">
 <price>1082</price>
@@ -255980,7 +255980,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;кераміка Упаковка: без інд.пакування Об'єм:&amp;nbsp;340мл</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS03147" available="true">
+<offer id="OS03147" available="false">
 <price>855</price>
 <currencyId>UAH</currencyId>
 <categoryId>1066</categoryId>
@@ -255990,7 +255990,7 @@ _x000D_
 <name_ua>Набір чашок "White glaze" 4шт/уп (R89035)</name_ua>
 <name_ru>Набор чашек "White glaze" 4шт/уп (R89035)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;без інд.пакування Об'єм:&amp;nbsp;360мл</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS03151" available="true">
 <price>676</price>
@@ -256417,7 +256417,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;скло Розміри:&amp;nbsp;21см Упаковка:&amp;nbsp;технічна картонна упаковка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01819" available="true">
+<offer id="OS01819" available="false">
 <price>1043</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -256428,7 +256428,7 @@ _x000D_
 <name_ua>Блюдо порцелянове на бамбуковій підставці "Лілія" 7" (MC3850-7)</name_ua>
 <name_ru>Блюдо фарфоровое на бамбуковой подставке "Лилия" 7" (MC3850-7)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна, бамбук Розміри:&amp;nbsp;7" (18см) Упаковка:&amp;nbsp;кольорова коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01820" available="true">
 <price>1227</price>
@@ -256443,7 +256443,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна, бамбук Розміри:&amp;nbsp;8.25" (21см) Упаковка:&amp;nbsp;кольорова коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01821" available="true">
+<offer id="OS01821" available="false">
 <price>1190</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -256538,7 +256538,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;12" (31*21*12см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01899" available="true">
+<offer id="OS01899" available="false">
 <price>942</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -256548,7 +256548,7 @@ _x000D_
 <name_ua>Набір салатників скляних 6шт/наб (R10620)</name_ua>
 <name_ru>Набор стеклянных салатников 6шт/наб (R10620)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;скло Розміри:&amp;nbsp;d12см Упаковка:&amp;nbsp;кольорова коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01900" available="true">
 <price>1079</price>
@@ -256753,7 +256753,7 @@ _x000D_
 <description_ua>Матеріал: порцеляна Розміри: 14" (35.5см) Упаковка: біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01962" available="true">
+<offer id="OS01962" available="false">
 <price>3185</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -256763,7 +256763,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Beauty wave" 5шт (MC5593-16)</name_ua>
 <name_ru>Набор блюд фарфоровых "Beauty wave" 5шт (MC5593-16)</name_ru>
 <description_ua>Матеріал: порцеляна Розміри:&amp;nbsp;16" (40см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01964" available="true">
 <price>2601</price>
@@ -256958,7 +256958,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;скло Розміри:&amp;nbsp;20см Упаковка:&amp;nbsp;технічна картонна упаковка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02037" available="true">
+<offer id="OS02037" available="false">
 <price>2523</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -256968,7 +256968,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Priority" 4шт (MC5596-12)</name_ua>
 <name_ru>Набор блюд фарфоровых "Priority" 4шт (MC5596-12)</name_ru>
 <description_ua>Матеріал: порцеляна Розміри:&amp;nbsp;12" (30.5см) Упаковка: біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02039" available="true">
 <price>2317</price>
@@ -257109,7 +257109,7 @@ _x000D_
 <description_ua>Матеріал: порцеляна Розміри:&amp;nbsp;13" (34*22.5*3см) Упаковка:&amp;nbsp;технічна картонна упаковка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02053" available="true">
+<offer id="OS02053" available="false">
 <price>3514</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -257119,7 +257119,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Scandi" 6шт (MC5372)</name_ua>
 <name_ru>Набор фарфоровых блюд "Scandi" 6шт (MC5372)</name_ru>
 <description_ua>Матеріал: порцеляна Розміри:&amp;nbsp;12" Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02054" available="true">
 <price>2954</price>
@@ -257249,7 +257249,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;біла коробка Розміри:&amp;nbsp;14" (36*16см)</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02129" available="true">
+<offer id="OS02129" available="false">
 <price>1736</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -257260,7 +257260,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Middle" 4шт (MC4921-11)</name_ua>
 <name_ru>Набор фарфоровых блюд "Middle" 4шт (MC4921-11)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;біла коробка Розміри:&amp;nbsp;11" (28*28*3см)</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02131" available="true">
 <price>2059</price>
@@ -257884,7 +257884,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;6" (15.2см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02521" available="true">
+<offer id="OS02521" available="false">
 <price>1594</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -257894,9 +257894,9 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Сердечки" 6шт/уп (MC3244-7)</name_ua>
 <name_ru>Набор фарфоровых блюд "Сердечки" 6шт/уп (MC3244-7)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;7" (17.5*17.5*5.5см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS02522" available="true">
+<offer id="OS02522" available="false">
 <price>2389</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -257907,7 +257907,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Рибка" 10шт/уп (MC3244-7)</name_ua>
 <name_ru>Набор фарфоровых блюд "Рибка" 10шт/уп (MC3244-7)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;12" (30.5*14.5см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02594" available="true">
 <price>1390</price>
@@ -257999,7 +257999,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;8" (20.5см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02641" available="true">
+<offer id="OS02641" available="false">
 <price>2023</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -258010,7 +258010,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Соната" 9шт/уп (MC3227-8)</name_ua>
 <name_ru>Набор блюд фарфоровых "Соната" 9шт/уп (MC3227-8)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;біла коробка Розміри:&amp;nbsp;8" (20*20*2см)</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02671" available="true">
 <price>1282</price>
@@ -258174,7 +258174,7 @@ _x000D_
 <description_ua>Матеріал: скло Розміри:&amp;nbsp;20см Упаковка:&amp;nbsp;технічна картонна упаковка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS03536" available="true">
+<offer id="OS03536" available="false">
 <price>1149</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -258185,7 +258185,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Grass" 3шт (MC4891-8.5)</name_ua>
 <name_ru>Набор блюд фарфоровых "Grass" 3шт (MC4891-8.5)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;біла коробка Розміри:&amp;nbsp;8.5" (22*22*3.5см)</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS03537" available="true">
 <price>1206</price>
@@ -258367,7 +258367,7 @@ _x000D_
 <description_ua>Матеріал: метал, пластик Упаковка: кольорова підкладка Розміри:&amp;nbsp;16.5см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02716" available="true">
+<offer id="OS02716" available="false">
 <price>237</price>
 <currencyId>UAH</currencyId>
 <categoryId>1131</categoryId>
@@ -258377,7 +258377,7 @@ _x000D_
 <name_ua>Щипці кухонні SS 2пр/наб (R92722)</name_ua>
 <name_ru>Щипцы кухонные SS 2пр/наб (R92722)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;нержавіюча сталь Упаковка:&amp;nbsp;кольорова підкладка Розміри:&amp;nbsp;18/23см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02717" available="true">
 <price>237</price>
@@ -258792,7 +258792,7 @@ _x000D_
 <description_ua>Полиця настінна на липучках 4г 27*11*10см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RS07456" available="true">
+<offer id="RS07456" available="false">
 <price>185</price>
 <currencyId>UAH</currencyId>
 <categoryId>1069</categoryId>
@@ -258802,7 +258802,7 @@ _x000D_
 <name_ua>Полиця-вішалка з гачками для парасольок настінна липучках 26*10*13.5см M50221</name_ua>
 <name_ru>Полка-вешалка с крючками для зонтов настенная липучках 26*10*13.5см M50221</name_ru>
 <description_ua>Полиця-вішалка з гачками для парасольок настінна липучках 26*10*13.5см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RS07457" available="true">
 <price>273</price>
@@ -259243,7 +259243,7 @@ _x000D_
 <description_ua>Матеріал: кераміка Розміри: 19*15см Упаковка: кольорова коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01722" available="true">
+<offer id="OS01722" available="false">
 <price>1609</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -259253,7 +259253,7 @@ _x000D_
 <name_ua>Цукерниця великодня "Easter" (R40675)</name_ua>
 <name_ru>Сахарница пасхальная "Easter" (R40675)</name_ru>
 <description_ua>Матеріал: кераміка Розміри:&amp;nbsp;15*17см Упаковка: кольорова коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01726" available="true">
 <price>1505</price>
@@ -259529,7 +259529,7 @@ _x000D_
 <description_ua>Матеріал: скло Об'єм/Розміри:&amp;nbsp;185мл/10*8см Упаковка:&amp;nbsp;кольорова коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02006" available="true">
+<offer id="OS02006" available="false">
 <price>2859</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -259581,7 +259581,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;15"(38*23.5см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02010" available="true">
+<offer id="OS02010" available="false">
 <price>1278</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -259592,7 +259592,7 @@ _x000D_
 <name_ua>Набір менажниць порцелянових "Лист" 2шт (MC3280-12)</name_ua>
 <name_ru>Набор меновщиц фарфоровых "Лист" 2шт (MC3280-12)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;12" (30*23.5*4см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02011" available="true">
 <price>1781</price>
@@ -259757,7 +259757,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;11" (28*16*2см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS02288" available="true">
+<offer id="OS02288" available="false">
 <price>1173</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -259768,7 +259768,7 @@ _x000D_
 <name_ua>Набір менажниць порцелянових "Simply" 3шт (MC4281)</name_ua>
 <name_ru>Набор фарфоровых менажниц "Simply" 3шт (MC4281)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;11" (28*13см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02305" available="true">
 <price>491</price>
@@ -260173,7 +260173,7 @@ _x000D_
 <description_ua>Матеріал: порцеляна Розміри: 13"(33*20см) Упаковка: біла коробка</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OS03542" available="true">
+<offer id="OS03542" available="false">
 <price>1135</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -260184,7 +260184,7 @@ _x000D_
 <name_ua>Набір менажниць порцелянових 3шт (MC2615-8)</name_ua>
 <name_ru>Набор фарфоровых менажниц 3шт (MC2615-8)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;8" (20.5*20.5*2.5см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RE02531" available="true">
 <price>363</price>
@@ -260279,7 +260279,7 @@ _x000D_
 <description_ua>Матеріал: скло Об’єм (штоф, склянки): 750мл/300мл Упаковка: кольорова коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01604" available="true">
+<offer id="OS01604" available="false">
 <price>2627</price>
 <currencyId>UAH</currencyId>
 <categoryId>1137</categoryId>
@@ -260292,7 +260292,7 @@ _x000D_
 <name_ua>Набір для віскі 7пр/наб штоф, склянки (R32821)</name_ua>
 <name_ru>Набор для виски 7пр/наб штоф, стаканы (R32821)</name_ru>
 <description_ua>Матеріал: скло Об’єм (штоф, склянки): 750мл/300мл Упаковка: кольорова коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01632" available="true">
 <price>1381</price>
@@ -260583,7 +260583,7 @@ _x000D_
 <description_ua>Матеріал: скло,&amp;nbsp;нержавіюча сталь Упаковка:&amp;nbsp;кольорова коробка Об'єм:&amp;nbsp;1.8л</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01982" available="true">
+<offer id="OS01982" available="false">
 <price>803</price>
 <currencyId>UAH</currencyId>
 <categoryId>1137</categoryId>
@@ -260595,7 +260595,7 @@ _x000D_
 <name_ua>Графін скляний з кришкою (R92919)</name_ua>
 <name_ru>Графин стеклянный с крышкой (R92919)</name_ru>
 <description_ua>Матеріал: скло,&amp;nbsp;нержавіюча сталь Упаковка:&amp;nbsp;біла коробка Об'єм:&amp;nbsp;1.2л</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02308" available="true">
 <price>448</price>
@@ -263278,7 +263278,7 @@ _x000D_
 <description_ua>Іграшка-підвіска новорічна — стильний та яскравий декор, що створює особливу атмосферу свята у вашому домі. Вона легко кріпиться на ялинку, гірлянду чи інші елементи інтер’єру, додаючи тепла й затишку зимовим святам. Переваги: Універсальність — підходить для ялинки, інтер’єру, подарункового оформлення. Естетичність — красивий дизайн, що гармонійно доповнить святкове оздоблення. Легка вага — не обтяжує гілки ялинки. Якісні матеріали — довговічні, безпечні для дітей та домашніх тварин. Атмосферність — створює відчуття свята та теплих сімейних моментів.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="NN001075" available="true">
+<offer id="NN001075" available="false">
 <price>2181</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -263288,7 +263288,7 @@ _x000D_
 <name_ua>Ялинкові кульки 6см "Блискітки" 100шт/уп, 9192G-6</name_ua>
 <name_ru>Елочные шарики 6см "Блестки" 100шт/уп, 9192G-6</name_ru>
 <description_ua>Іграшка-підвіска новорічна — стильний та яскравий декор, що створює особливу атмосферу свята у вашому домі. Вона легко кріпиться на ялинку, гірлянду чи інші елементи інтер’єру, додаючи тепла й затишку зимовим святам. Переваги: Універсальність — підходить для ялинки, інтер’єру, подарункового оформлення. Естетичність — красивий дизайн, що гармонійно доповнить святкове оздоблення. Легка вага — не обтяжує гілки ялинки. Якісні матеріали — довговічні, безпечні для дітей та домашніх тварин. Атмосферність — створює відчуття свята та теплих сімейних моментів.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="NN001076" available="true">
 <price>2071</price>
@@ -267484,7 +267484,7 @@ _x000D_
 <description_ua>Коробка складана для зберігання речей L 50*40*33см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RS06686" available="true">
+<offer id="RS06686" available="false">
 <price>692</price>
 <currencyId>UAH</currencyId>
 <categoryId>1086</categoryId>
@@ -267494,7 +267494,7 @@ _x000D_
 <name_ua>Коробка-органайзер для зберігання білизни Home 32*32*10/32*15*10/28*15*10см R89337</name_ua>
 <name_ru>Коробка-органайзер для хранения белья Home 32*32*10/32*15*10/28*15*10см R89337</name_ru>
 <description_ua>Коробка-органайзер для зберігання білизни Home 32*32*10/32*15*10/28*15*10см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RS06687" available="true">
 <price>676</price>
@@ -285859,7 +285859,7 @@ _x000D_
 <description_ua>Маска Target із високим ультрам'яким силіконовим обтюратором, що закриває чутливу зону навколо очей. Ідеально підходить для тривалих рівномірних тренувань у басейні та пляжного відпочинку. Окуляри-маска забезпечують максимальний кут огляду без спотворення і комфорт при використанні М'яка перенісся підлаштовується під будь-яке обличчя. блискавки, що забезпечує зручне зберігання та транспортування. Переваги: Високий обтюратор забезпечує максимальний комфорт і надійність навіть при тривалому використанні. Перенісся моноблок – м'яка та комфортна посадка. Сітчастий чохол – захист від пошкодження при зіткненні з іншими речами. Захист UV – надійний захист від ультрафіолету. Антифог – надійний захист від запотівання.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="SEALS 118-Rose" available="false">
+<offer id="SEALS 118-Rose" available="true">
 <price>324</price>
 <currencyId>UAH</currencyId>
 <categoryId>1018</categoryId>
@@ -291830,7 +291830,7 @@ _x000D_
 <description_ua>Контейнер харчовий з різьбленням 500 мл d11*8 см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II00907" available="true">
+<offer id="II00907" available="false">
 <price>117</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -291890,7 +291890,7 @@ _x000D_
 <description_ua>Контейнер харчовий з різьбленням 700 мл d12.5*9 см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II00912" available="false">
+<offer id="II00912" available="true">
 <price>148</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -291926,7 +291926,7 @@ _x000D_
 <description_ua>Контейнер харчовий з різьбленням 1.0 л d11*13.5 см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II00921" available="false">
+<offer id="II00921" available="true">
 <price>156</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -291938,7 +291938,7 @@ _x000D_
 <description_ua>Контейнер харчовий з різьбленням 1.0 л d14*10 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="II00922" available="false">
+<offer id="II00922" available="true">
 <price>156</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -292023,7 +292023,7 @@ _x000D_
 <description_ua>Контейнер харчовий з ручками 1.6 л 14.6*22*9 см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II00941" available="false">
+<offer id="II00941" available="true">
 <price>211</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -292119,7 +292119,7 @@ _x000D_
 <description_ua>Контейнер харчовий 2.5 л</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II00979" available="false">
+<offer id="II00979" available="true">
 <price>488</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -292131,7 +292131,7 @@ _x000D_
 <description_ua>Набір контейнерів харчових з ручками 3 шт. 0.55/1.2/2.5 л 18*25*9 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="II00984" available="false">
+<offer id="II00984" available="true">
 <price>478</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -292155,7 +292155,7 @@ _x000D_
 <description_ua>Контейнери харчові з різьбленням 5 шт. 0.2/0.3/0.5/0.7/1.0л d14*10 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="II00986" available="false">
+<offer id="II00986" available="true">
 <price>478</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -292191,7 +292191,7 @@ _x000D_
 <description_ua>Набір контейнерів харчових з ручками 3 шт. 1.15/2/3.5 л 18*25*12.4 см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II00997" available="false">
+<offer id="II00997" available="true">
 <price>439</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -292340,7 +292340,7 @@ _x000D_
 <description_ua>Об'єм: 2,8 л Сучасний дизайн Високоякісна нержавіюча сталь Можливе використання на всіх типах плит Пластикова ручка, що не нагрівається.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RU02171" available="false">
+<offer id="RU02171" available="true">
 <price>1500</price>
 <currencyId>UAH</currencyId>
 <categoryId>1126</categoryId>
@@ -292362,7 +292362,7 @@ _x000D_
 <description_ua>Об'єм: 2.8 л Сучасний дизайн Високоякісна нержавіюча сталь Можливе використання на всіх типах плит Не нагрівається пластикова ручка</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RU02178" available="true">
+<offer id="RU02178" available="false">
 <price>1116</price>
 <currencyId>UAH</currencyId>
 <categoryId>1126</categoryId>
@@ -293080,7 +293080,7 @@ _x000D_
 <description_ua>Набір блюд порцелянових "Троянда" 22*22*3 см 5 шт.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II01102" available="true">
+<offer id="II01102" available="false">
 <price>1838</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -293090,7 +293090,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Grass" 22*22*3.5 см 6 шт. MC4891-8.5</name_ua>
 <name_ru>Набор фарфоровых блюд "Grass" 22*22*3.5 см 6 шт. MC4891-8.5</name_ru>
 <description_ua>Набір блюд порцелянових "Grass" 22*22*3.5 см 6 шт.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="II01106" available="true">
 <price>1930</price>
@@ -294247,7 +294247,7 @@ _x000D_
 <description_ua>Кухонна телескопічна полиця на раковину 37*18 см синій Кухонна телескопічна полиця на раковину 37* 18 см синя R94771 CTJ – ідеальний органайзер для кухні! Виготовлена з міцного пластику, підходить для раковин різного розміру завдяки телескопічній конструкції. Розмір 37* 18 см забезпечує компактність і зручність зберігання губок, миючих засобів та аксесуарів. Проста в установці, стійка до вологи, колір синій додасть стилю вашому інтер’єру. Купуйте на Rozetka за вигідною ціною з швидкою доставкою!</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II00570" available="true">
+<offer id="II00570" available="false">
 <price>179</price>
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
@@ -294257,9 +294257,9 @@ _x000D_
 <name_ua>Кухонна телескопічна полиця на раковину 37*18 см салатовий R94771</name_ua>
 <name_ru>Кухонная телескопическая полка на раковину 37*18 см салатовый R94771</name_ru>
 <description_ua>Кухонна телескопічна полиця на раковину 37*18 см&amp;nbsp;</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="II00571" available="true">
+<offer id="II00571" available="false">
 <price>179</price>
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
@@ -294269,7 +294269,7 @@ _x000D_
 <name_ua>Кухонна телескопічна полиця на раковину 37*18 см сірий R94771</name_ua>
 <name_ru>Кухонная телескопическая полка на раковину 37*18 см серый R94771</name_ru>
 <description_ua>Кухонна телескопічна полиця на раковину 37*18 см&amp;nbsp;</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="II00574" available="true">
 <price>309</price>
@@ -294783,7 +294783,7 @@ _x000D_
 <description_ua>Набір мінажниць порцелянових "Пелюстка" 13"(33*20 см) 4 шт.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II01168" available="true">
+<offer id="II01168" available="false">
 <price>2002</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -294793,7 +294793,7 @@ _x000D_
 <name_ua>Набір мінажниць порцелянових 25*25*3.5 см 4 шт.  MC2615-10</name_ua>
 <name_ru>Набор минажниц фарфоровых 25*25*3.5 см 4 шт. MC2615-10</name_ru>
 <description_ua>Набір мінажниць порцелянових 25*25*3.5 см 4 шт.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="II01169" available="true">
 <price>2606</price>
@@ -294917,7 +294917,7 @@ _x000D_
 <description_ua>Набір менажниц порцелянових "Heart" 4в1 30.5*30.5*3 см 5 шт.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II01253" available="true">
+<offer id="II01253" available="false">
 <price>2859</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -295002,7 +295002,7 @@ _x000D_
 <description_ua>Фруктівниця порцеляна "Розкіш" 26.5*17*7.5 см</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II01268" available="true">
+<offer id="II01268" available="false">
 <price>1196</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -295012,9 +295012,9 @@ _x000D_
 <name_ua>Фруктівниця порцеляна "Розкіш" 31*21*9 см MC3241-12</name_ua>
 <name_ru>Фруктовница фарфоровая "Роскошь" 31*21*9 см MC3241-12</name_ru>
 <description_ua>Фруктівниця порцеляна "Розкіш"&amp;nbsp;31*21*9 см&amp;nbsp;</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="II01269" available="true">
+<offer id="II01269" available="false">
 <price>1656</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -295024,7 +295024,7 @@ _x000D_
 <name_ua>Фруктівниця порцеляна "Розкіш" 38.5*23*9.5 см MC3241-14</name_ua>
 <name_ru>Фруктовница фарфоровая "Роскошь" 38.5*23*9.5 см MC3241-14</name_ru>
 <description_ua>Фруктівниця порцеляна "Розкіш"&amp;nbsp;38.5*23*9.5 см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="II01271" available="true">
 <price>1425</price>
@@ -295051,7 +295051,7 @@ _x000D_
 <description_ua>Фруктівниця фарфорова на бамбуковій підставці "White Classic" 12" (31*17*12 см)</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II01273" available="true">
+<offer id="II01273" available="false">
 <price>1552</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -295061,7 +295061,7 @@ _x000D_
 <name_ua>Фруктівниця фарфорова на бамбуковій підставці "White Classic" 14" (35*19*17 см) MC3652-14</name_ua>
 <name_ru>Фруктовница фарфоровая на бамбуковой подставке "White Classic" 14" (35*19*17 см) MC3652-14</name_ru>
 <description_ua>Фруктівниця фарфорова на бамбуковій підставці "White Classic" 14" (35*19*17 см)</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="II01481" available="true">
 <price>364</price>
@@ -297723,7 +297723,7 @@ _x000D_
 <description_ua>Пляшка-поїлка "Gym" 800мл чорно-фіолетового кольору, пластикова.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="KA000913" available="true">
+<offer id="KA000913" available="false">
 <price>214</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
@@ -297734,9 +297734,9 @@ _x000D_
 <name_ua>Пляшка-поїлка дитяча з трубочкою  "Мадагаскар" 380мл R90078 жовта з рожевим.</name_ua>
 <name_ru>Бутылка-поилка детская с трубочкой "Мадагаскар" 380мл R90078 жолтая с розовым.</name_ru>
 <description_ua>Пляшка-поїлка дитяча з трубочкою&amp;nbsp;"Мадагаскар" 380мл&amp;nbsp;виготовлена з пластику.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="KA000914" available="true">
+<offer id="KA000914" available="false">
 <price>214</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
@@ -297746,9 +297746,9 @@ _x000D_
 <name_ua>Пляшка-поїлка дитяча з трубочкою  "Мадагаскар" 380мл R90078 рожева.</name_ua>
 <name_ru>Бутылка-поилка детская с трубочкой "Мадагаскар" 380мл R90078 розовая.</name_ru>
 <description_ua>Пляшка-поїлка дитяча з трубочкою&amp;nbsp;"Мадагаскар" 380мл&amp;nbsp;виготовлена з пластику.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="KA000915" available="true">
+<offer id="KA000915" available="false">
 <price>214</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
@@ -297758,9 +297758,9 @@ _x000D_
 <name_ua>Пляшка-поїлка дитяча з трубочкою  "Мадагаскар" 380мл R90078 фіолетоваз салатовим.</name_ua>
 <name_ru>Бутылка-поилка детская с трубочкой "Мадагаскар" 380мл R90078 фиолетовая с салатовым.</name_ru>
 <description_ua>Пляшка-поїлка дитяча з трубочкою&amp;nbsp;"Мадагаскар" 380мл&amp;nbsp;виготовлена з пластику.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="KA000916" available="true">
+<offer id="KA000916" available="false">
 <price>214</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
@@ -297770,7 +297770,7 @@ _x000D_
 <name_ua>Пляшка-поїлка дитяча з трубочкою  "Мадагаскар" 380мл R90078 синя з салатовим.</name_ua>
 <name_ru>Бутылка-поилка детская с трубочкой "Мадагаскар" 380мл R90078 синяя с салатовым.</name_ru>
 <description_ua>Пляшка-поїлка дитяча з трубочкою&amp;nbsp;"Мадагаскар" 380мл&amp;nbsp;виготовлена з пластику.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="KA000952" available="true">
 <price>332</price>
@@ -303725,7 +303725,7 @@ _x000D_
 <description_ua>Ручний ліхтарик з відлякувачем WS-928 SDF Bailong WS-928 SDF – це універсальний ліхтар-відлякувач нового покоління, розроблений для ефективної самооборони та освітлення. Він ідеально підійде як для особистого користування в місті, так і для туристів, охоронців, кур'єрів та всіх, хто часто пересувається у темну пору доби. Переваги Висока потужність – до 12000 кВ для ефективної зупинки агресора Яскраве LED-світло 5730 потужністю 1W - чудовий огляд у темний час доби Вбудований акумулятор, зарядка від мережі – зручно та практично Міцний корпус з алюмінієвого сплаву – стійкий до ударів та вологи (ступінь захисту IP44) Компактні розміри: 165×46×30 мм — легко поміщається в кишеню, сумку чи барсетку Наявність запобіжника для захисту від випадкового включення Характеристики Параметр Значення Тип Ліхтар-відлякувач Виробник Bailong Модель WS-928 SDF Потужність відлякувача до 12000 кВ Світлодіод LED 5730, 1W Режим освітлення 1 режим Джерело живлення Вбудований Li-Ion акумулятор Зарядка 220 В (кабель у комплекті) Матеріал корпусу Алюмінієвий сплав Габарити 165×46×30 мм Вага Близько 180 г Ступінь захисту IP44 (вологозахист) Додатково Запобіжник від випадкового включення</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OK00642" available="false">
+<offer id="OK00642" available="true">
 <price>3930</price>
 <currencyId>UAH</currencyId>
 <categoryId>1050</categoryId>
@@ -303739,7 +303739,7 @@ _x000D_
 <description_ua>Зовнішній матеріал: 100% поліестер з поліуретановим покриттям. Підкладка: 65% поліестер, 35% бавовна. Наповнювач: 100% поліестер. Сумка для транспортування: 100% поліестер. Розміри: 225 х 80 х 50 см Розмір упаковки: 45 х 45 х 68 см Особливості: - 2-шаровий спальний мішок; - Вбудований капюшон і термокомір зі шнурком; - Двостороння блискавка; - Захист на блискавці (липучці); - Термокомір на блискавці. - сумка для транспортування</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OK00647" available="false">
+<offer id="OK00647" available="true">
 <price>1798</price>
 <currencyId>UAH</currencyId>
 <categoryId>1050</categoryId>
@@ -343698,7 +343698,7 @@ _x000D_
 <description_ua>Матеріал: порцеляна Розміри:&amp;nbsp;11" (26.9см) Упаковка: біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02051" available="true">
+<offer id="OS02051" available="false">
 <price>2675</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -343708,7 +343708,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Beauty wave" 5шт (MC5593-14)</name_ua>
 <name_ru>Набор фарфоровых блюд "Beauty wave" 5шт (MC5593-14)</name_ru>
 <description_ua>Матеріал: порцеляна Розміри:&amp;nbsp;14'' (35.5см) Упаковка: біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02059" available="true">
 <price>3268</price>
@@ -343746,7 +343746,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;біла коробка Розміри:&amp;nbsp;12" (31*20.5*1.5см)</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02126" available="true">
+<offer id="OS02126" available="false">
 <price>3081</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -343758,7 +343758,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Easter Bunny" 6шт (MC6033-9.5)</name_ua>
 <name_ru>Набор фарфоровых блюд "Easter Bunny" 6шт (MC6033-9.5)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;біла коробка Розміри:&amp;nbsp;9.5" (24см)</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02128" available="true">
 <price>2577</price>
@@ -343802,7 +343802,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;10" (25.4см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02350" available="true">
+<offer id="OS02350" available="false">
 <price>1231</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -343813,7 +343813,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Хвиля" 3шт (MC2618-12)</name_ua>
 <name_ru>Набор блюд фарфоровых "Волна" 3шт (MC2618-12)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Упаковка:&amp;nbsp;біла коробка Розміри:&amp;nbsp;12" (30.5*18.5*2см)</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02353" available="true">
 <price>1176</price>
@@ -343880,7 +343880,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;8" (20см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02513" available="true">
+<offer id="OS02513" available="false">
 <price>2201</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -343890,7 +343890,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Grainy" 8шт/уп (MC6049-8)</name_ua>
 <name_ru>Набор блюд фарфоровых "Grainy" 8шт/уп (MC6049-8)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;8" (20см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02681" available="true">
 <price>1850</price>
@@ -344168,7 +344168,7 @@ _x000D_
 <description_ua>Матеріал: порцеляна,&amp;nbsp;метал Розміри:&amp;nbsp;6"/8"/10" (15/20/25см) Упаковка:&amp;nbsp;кольорова коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS01639" available="true">
+<offer id="OS01639" available="false">
 <price>1303</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -344178,7 +344178,7 @@ _x000D_
 <name_ua>Фруктівниця порцелянова 3яр "White lace" (MC3664)</name_ua>
 <name_ru>Фруктовница фарфоровая 3яр "White lace" (MC3664)</name_ru>
 <description_ua>Матеріал: порцеляна,&amp;nbsp;метал Розміри:&amp;nbsp;6"/8"/10" (15/20/25.5см) Упаковка:&amp;nbsp;кольорова коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS01817" available="true">
 <price>1404</price>
@@ -344230,7 +344230,7 @@ _x000D_
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;12" (30.5*17*3см) Упаковка:&amp;nbsp;біла коробка</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OS02289" available="true">
+<offer id="OS02289" available="false">
 <price>1313</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -344241,7 +344241,7 @@ _x000D_
 <name_ua>Набір менажниць порцелянових "Ялинка" 3шт (MC4290-9)</name_ua>
 <name_ru>Набор фарфоровых меновниц "Елка" 3шт (MC4290-9)</name_ru>
 <description_ua>Матеріал:&amp;nbsp;порцеляна Розміри:&amp;nbsp;9" (23*17.5*3см) Упаковка:&amp;nbsp;біла коробка</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OS02390" available="true">
 <price>1639</price>
@@ -375559,7 +375559,7 @@ _x000D_
 <description_ua>Рушник лазневий 70*140 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OK00794" available="false">
+<offer id="OK00794" available="true">
 <price>544</price>
 <currencyId>UAH</currencyId>
 <categoryId>1012</categoryId>
@@ -382104,7 +382104,7 @@ _x000D_
 <description_ua>Набір контейнерів харчових з різьбленням 2 шт. 1 л/1.5 л d12.5*15.5 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="II00967" available="false">
+<offer id="II00967" available="true">
 <price>273</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
@@ -386726,7 +386726,7 @@ _x000D_
 <description_ua>Набір блюд 36*36*4 см 3 шт.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="II01236" available="true">
+<offer id="II01236" available="false">
 <price>3251</price>
 <currencyId>UAH</currencyId>
 <categoryId>1067</categoryId>
@@ -386736,7 +386736,7 @@ _x000D_
 <name_ua>Набір блюд порцелянових "Хвиля" 36*22.5*3 см 5 шт.  MC2618-14</name_ua>
 <name_ru>Набор фарфоровых блюд "Волна" 36*22.5*3 см 5 шт. MC2618-14</name_ru>
 <description_ua>Набір блюд порцелянових "Хвиля" 36*22.5*3 см 5 шт.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="II01238" available="true">
 <price>3048</price>
@@ -387064,7 +387064,7 @@ _x000D_
 <description_ua>Вінчик 30.5 см</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="II00790" available="true">
+<offer id="II00790" available="false">
 <price>448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1131</categoryId>
@@ -387074,7 +387074,7 @@ _x000D_
 <name_ua>Картоплем'ялка SS 25 см R88920</name_ua>
 <name_ru>Картоплемянка SS 25 см R88920</name_ru>
 <description_ua>Картоплем'ялка SS 25 см</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="II00706" available="true">
 <price>133</price>
@@ -394983,7 +394983,7 @@ _x000D_
 <description_ua>Призначення Гімнастичні кільця – один з основних снарядів у спортивній гімнастиці, який знайшов широке застосування в інших видах спорту, зокрема у кросфіті. Також їх активно використовують під час загальнофізичних тренувань. При виконанні вправ на кільцях, навіть таких елементарних як підтягування, атлету доводиться як докладати фізичні зусилля, а й намагатися стабілізувати тіло, що сприяє як зміцненню мускулатури, і розвитку вестибулярного апарату. Займатися на них можна як у приміщенні, так і на вулиці, при цьому вони рекомендовані атлетам із різним рівнем фізичної підготовленості. Опис Кільця снаряда виготовлені з високоякісної букової фанери (ABS-пластика) і мають поверхню з хорошим зчепленням, що забезпечує атлету надійний хват. Стропи (стрічки) виготовлені із міцного, стійкого до зносу нейлону. Вони оснащені пряжками з надійними кулачковими застібками, що дозволяють швидко повісити/зняти кільця або відрегулювати їх довжину відповідно до вправ або зростання спортсмена. Також за рахунок такої конструкції їх можна використовувати в будь-якому місці, де є досить висока точка кріплення (балка, поперечина, гілка дерева), яка здатна безпечно витримати вагу користувача під час тренувань. Переваги: Висока якість матеріалів та простота конструкції гарантують їм тривалий термін служби. Можуть використовуватися в спортзалах або парках, а, за наявності просторого приміщення, і в домашніх умовах. Ідеально підходять для кругових або функціональних тренувань як новачків, так і досвідчених спортсменів. Гімнастичні кільця для кросфіту допоможуть вам підняти ефективність тренувань на абсолютно новий рівень та забезпечать гармонійний розвиток вашого тіла. Замовляйте, і вам їх доставлять до будь-якої точки України!</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OK00645" available="false">
+<offer id="OK00645" available="true">
 <price>1800</price>
 <currencyId>UAH</currencyId>
 <categoryId>1050</categoryId>
@@ -394998,7 +394998,7 @@ _x000D_
 <description_ua>Матеріал: 100% поліестер (фліс, 320 г/кв. м). Сумка для транспортування: 100% поліестер. Габаритні розміри: Довжина - 200 см Ширина - 150 см Вага - 1 кг Особливості: - Пухнаста ковдра з м'якого флісу; - У комплект входить чохол-сумка для транспортування. - У складеному вигляді займає мало місця. - Швидкосохнучий матеріал дозволяє вільно використовувати ковдру в польових умовах.&amp;nbsp; -Дуже легка та тонка ковдра. Також може використовуватись для відпочинку, наприклад, у гамаку або в кріслі-качалці. Підійде для тижневих вилазок на природу, вечорів біля саду, літнього кемпінгу. - За зовнішнім виглядом та тактильним відчуттям фліс нагадує вовну. Так само і зігріває. Але він зовсім не колеться. Тіло під цією ковдрою не буде чухатись, бо фліс — це м'яка, ніжна, пухнаста тканина. Вона не шкідлива для здоров'я та гіпоалергенна.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OK00646" available="false">
+<offer id="OK00646" available="true">
 <price>2205</price>
 <currencyId>UAH</currencyId>
 <categoryId>1050</categoryId>
@@ -404886,7 +404886,7 @@ _x000D_
 <description_ua>Корпус пляшки виготовлений литтям під тиском, що дозволило надати йому форму барила з боковою рукояттю. Завдяки цьому вона дуже зручна у транспортуванні. Кришка з різьбленням та силіконовим ущільнювачем забезпечує відмінну герметичність і не дає воді протікати. За допомогою нейлонового ремінця вона прикріплена до шийки пляшки, тому її неможливо втратити. Для виготовлення аксесуара використовується харчовий полікарбонат. Це міцний синтетичний матеріал, який не впливаєна смак води, абсолютно безпечний для здоров'я та стійкій до механічних пошкоджень. Переваги: Виготовлена із високоякісних безпечних для здоров'я матеріалів. Забезпечить достатньою кількістю води на виснажливому тренуванні. Завдяки ручці її зручно нести, при цьому вона досить компактна і за потреби поміститься в рюкзак середніх розмірів.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OK02759" available="false">
+<offer id="OK02759" available="true">
 <price>1104</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
@@ -404903,7 +404903,7 @@ _x000D_
 <description_ua>Матеріал: Пляшка: 100% поліуретан; Чохол: 100% поліестер; Пояс-кріплення: 100% поліестер. Особливості: - Не можливо втрати кришку, завдяки додатковій петлі-кріпленню на пляшці; - Футляр із застібкою та маленькою кишенею; - Плечовий ремінь.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="OK02763" available="false">
+<offer id="OK02763" available="true">
 <price>720</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
@@ -408144,7 +408144,7 @@ _x000D_
 <description_ua>Кавовий фарфоровий набір Butterflies, 6 чашок 110мл, 6 блюдець — посуд для сервірування столу. Матеріал — порцеляна. Колір — різнобарвний. Розмір: 110мл, блюдце D14.7*1.4см. У комплекті 12 шт. Підходить для щоденного використання та святкового сервірування, а також як подарунок. Рекомендуємо зберігати у сухому місці та обережно поводитися з виробом.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RI0033447" available="true">
+<offer id="RI0033447" available="false">
 <price>2562</price>
 <currencyId>UAH</currencyId>
 <categoryId>1064</categoryId>
@@ -408154,7 +408154,7 @@ _x000D_
 <name_ua>Кавовий порцеляновий набір Ажур Флорал, 6 чашок 90 мл, 6 блюдець 999-089</name_ua>
 <name_ru>Кофейный фарфоровый набор Ажур Флорал, 6 чашек 90 мл, 6 блюдец 999-089</name_ru>
 <description_ua>Кавовий порцеляновий набір Ажур Флорал, 6 чашок 90 мл, 6 блюдець — посуд для сервірування столу. Матеріал — порцеляна. Колір — різнобарвний. Розмір: 90мл, блюдце D12*1.2см. У комплекті 12 шт. Підходить для щоденного використання та святкового сервірування, а також як подарунок. Рекомендуємо зберігати у сухому місці та обережно поводитися з виробом.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="RI0033448" available="true">
 <price>1292</price>
