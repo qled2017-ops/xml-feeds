@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 07:08">
+<yml_catalog date="2026-12-04 10:21">
   <offers>
     <offer id="MR05014" available="false">
       <price>2457</price>
@@ -5499,10 +5499,10 @@
     <offer id="MR07776" available="true">
       <price>907</price>
     </offer>
-    <offer id="MR07777" available="true">
+    <offer id="MR07777" available="false">
       <price>1339</price>
     </offer>
-    <offer id="MR07778" available="true">
+    <offer id="MR07778" available="false">
       <price>1442</price>
     </offer>
     <offer id="MR07779" available="true">
@@ -215991,7 +215991,7 @@
     <offer id="AM0014567" available="false">
       <price>86</price>
     </offer>
-    <offer id="AM0014568" available="true">
+    <offer id="AM0014568" available="false">
       <price>137</price>
     </offer>
     <offer id="AM0014569" available="true">
