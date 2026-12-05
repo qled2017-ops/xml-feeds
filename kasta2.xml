@@ -52240,7 +52240,7 @@
 <description_ua>Новорічний бант червоного кольору чудово підійде для оформлення подарунків та іншого святкового декору.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE02270" available="true">
+<offer id="RE02270" available="false">
 <price>1144</price>
 <currencyId>UAH</currencyId>
 <categoryId>1175</categoryId>
@@ -52251,7 +52251,7 @@
 <vendorCode>RE02270</vendorCode>
 <name_ua>Подсвечник металлический 39,5 см Серебряный (37805)</name_ua>
 <description_ua>Ексклюзивний підсвічник для внутрішнього оздоблення з можливістю спалювання натуральних свічок. Підсвічник виконаний з металу в поєднанні зі склом, він ідеально вписується в прикраси для дому. Висота (см) - 39.5 Діаметр (см) - 11.5</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="OK03452" available="true">
 <price>944</price>
