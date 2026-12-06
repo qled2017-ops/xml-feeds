@@ -1948,7 +1948,7 @@
 <param name="Тип поставки">Один предмет</param>
 <param name="Форма">Кругла</param>
 </offer>
-<offer id="MN000002461" available="false">
+<offer id="MN000002461" available="true">
 <price>263</price>
 <currencyId>UAH</currencyId>
 <categoryId>101149.0</categoryId>
@@ -94256,7 +94256,7 @@ _x000D_
 <param name="Кількість вантажних місць">1</param>
 </offer>
 <offer id="RI007959" available="true">
-<price>585</price>
+<price>584</price>
 <currencyId>UAH</currencyId>
 <categoryId>100943.0</categoryId>
 <picture>https://bonadi.com.ua/img/goods/dishes_collection/filtermugs/331_732.jpg</picture>
