@@ -151792,7 +151792,7 @@ USB-кабель.</param>
 <param name="Форма">Конус</param>
 <param name="Колір">Бордовий</param>
 </offer>
-<offer id="DZ0000701" available="false" in_stock="true">
+<offer id="DZ0000701" available="true" in_stock="true">
 <price>675</price>
 <currencyId>UAH</currencyId>
 <categoryId>1119</categoryId>
