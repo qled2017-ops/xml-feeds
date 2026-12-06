@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 10:05">
+<yml_catalog date="2026-12-06 11:03">
   <offers>
     <offer id="AM0016591" available="true">
       <price>1018</price>
@@ -24382,7 +24382,7 @@
     <offer id="M004336" available="false">
       <price>266</price>
     </offer>
-    <offer id="M004337" available="true">
+    <offer id="M004337" available="false">
       <price>266</price>
     </offer>
     <offer id="M004338" available="false">
@@ -43102,7 +43102,7 @@
     <offer id="LI000237" available="true">
       <price>195</price>
     </offer>
-    <offer id="LI000238" available="false">
+    <offer id="LI000238" available="true">
       <price>195</price>
     </offer>
     <offer id="LI000239" available="false">
@@ -46186,7 +46186,7 @@
     <offer id="AS00375" available="true">
       <price>304</price>
     </offer>
-    <offer id="AS00376" available="false">
+    <offer id="AS00376" available="true">
       <price>254</price>
     </offer>
     <offer id="AS00377" available="true">
@@ -49716,10 +49716,10 @@
     <offer id="AS00561" available="true">
       <price>1804</price>
     </offer>
-    <offer id="AS00562" available="false">
+    <offer id="AS00562" available="true">
       <price>2586</price>
     </offer>
-    <offer id="AS00563" available="false">
+    <offer id="AS00563" available="true">
       <price>2586</price>
     </offer>
     <offer id="AS00564" available="false">
@@ -49749,7 +49749,7 @@
     <offer id="AS00572" available="false">
       <price>1804</price>
     </offer>
-    <offer id="AS00573" available="false">
+    <offer id="AS00573" available="true">
       <price>1804</price>
     </offer>
     <offer id="AS00574" available="false">
@@ -54490,7 +54490,7 @@
     <offer id="RO02138" available="true">
       <price>1297</price>
     </offer>
-    <offer id="RO02139" available="true">
+    <offer id="RO02139" available="false">
       <price>972</price>
     </offer>
     <offer id="RO02140" available="true">
@@ -56569,7 +56569,7 @@
     <offer id="RO02586" available="true">
       <price>1427</price>
     </offer>
-    <offer id="RO02587" available="true">
+    <offer id="RO02587" available="false">
       <price>1647</price>
     </offer>
     <offer id="RO02588" available="false">
@@ -59362,7 +59362,7 @@
     <offer id="RO03349" available="true">
       <price>1273</price>
     </offer>
-    <offer id="RO03350" available="true">
+    <offer id="RO03350" available="false">
       <price>1799</price>
     </offer>
     <offer id="RO03351" available="false">
@@ -82963,7 +82963,7 @@
     <offer id="FFR00036" available="true">
       <price>779</price>
     </offer>
-    <offer id="FFR00121" available="true">
+    <offer id="FFR00121" available="false">
       <price>818</price>
     </offer>
     <offer id="FFR00037" available="true">
@@ -83431,7 +83431,7 @@
     <offer id="ST01278" available="true">
       <price>2700</price>
     </offer>
-    <offer id="FFR00136" available="false">
+    <offer id="FFR00136" available="true">
       <price>324</price>
     </offer>
     <offer id="FFR00138" available="true">
@@ -83598,10 +83598,10 @@
       <price>298</price>
       <price_old>390</price_old>
     </offer>
-    <offer id="FFM000096" available="false">
+    <offer id="FFM000096" available="true">
       <price>324</price>
     </offer>
-    <offer id="FFM000097" available="false">
+    <offer id="FFM000097" available="true">
       <price>389</price>
     </offer>
     <offer id="FFM000098" available="true">
@@ -83637,10 +83637,10 @@
     <offer id="FFR00186" available="true">
       <price>519</price>
     </offer>
-    <offer id="FFR00188" available="true">
+    <offer id="FFR00188" available="false">
       <price>899</price>
     </offer>
-    <offer id="FFR00189" available="false">
+    <offer id="FFR00189" available="true">
       <price>363</price>
     </offer>
     <offer id="FFR00190" available="true">
@@ -83727,7 +83727,7 @@
     <offer id="FFR00222" available="true">
       <price>389</price>
     </offer>
-    <offer id="FFR00224" available="true">
+    <offer id="FFR00224" available="false">
       <price>1175</price>
     </offer>
     <offer id="FFR00225" available="true">
@@ -83876,7 +83876,7 @@
     <offer id="FFS00018" available="true">
       <price>2406</price>
     </offer>
-    <offer id="FFR00251" available="true">
+    <offer id="FFR00251" available="false">
       <price>2799</price>
     </offer>
     <offer id="FFR00252" available="true">
@@ -84041,7 +84041,7 @@
     <offer id="FFM0000113" available="true">
       <price>779</price>
     </offer>
-    <offer id="FFR00278" available="false">
+    <offer id="FFR00278" available="true">
       <price>590</price>
     </offer>
     <offer id="FFR00280" available="false">
@@ -84104,7 +84104,7 @@
     <offer id="FFR00297" available="true">
       <price>1368</price>
     </offer>
-    <offer id="FFR00301" available="false">
+    <offer id="FFR00301" available="true">
       <price>1520</price>
     </offer>
     <offer id="FFM0000115" available="true">
@@ -84125,13 +84125,13 @@
     <offer id="FFR00305" available="false">
       <price>363</price>
     </offer>
-    <offer id="FFR00306" available="false">
+    <offer id="FFR00306" available="true">
       <price>298</price>
     </offer>
     <offer id="FFR00307" available="true">
       <price>2469</price>
     </offer>
-    <offer id="FFR00308" available="false">
+    <offer id="FFR00308" available="true">
       <price>714</price>
     </offer>
     <offer id="FFR00309" available="false">
@@ -84271,7 +84271,7 @@
     <offer id="FFS00042" available="false">
       <price>389</price>
     </offer>
-    <offer id="FFS00043" available="false">
+    <offer id="FFS00043" available="true">
       <price>1689</price>
       <price_old>1950</price_old>
     </offer>
@@ -84567,7 +84567,7 @@
     <offer id="FFR00400" available="true">
       <price>899</price>
     </offer>
-    <offer id="FFR00401" available="true">
+    <offer id="FFR00401" available="false">
       <price>974</price>
     </offer>
     <offer id="FFR00402" available="true">
@@ -84729,7 +84729,7 @@
     <offer id="FFR00441" available="false">
       <price>899</price>
     </offer>
-    <offer id="FFR00444" available="true">
+    <offer id="FFR00444" available="false">
       <price>1049</price>
     </offer>
     <offer id="FFR00445" available="false">
@@ -85231,7 +85231,7 @@
     <offer id="FFR00563" available="true">
       <price>1364</price>
     </offer>
-    <offer id="FFR00564" available="true">
+    <offer id="FFR00564" available="false">
       <price>2223</price>
     </offer>
     <offer id="FFR00565" available="false">
@@ -86011,7 +86011,7 @@
     <offer id="FFR00646" available="true">
       <price>519</price>
     </offer>
-    <offer id="FFR00647" available="true">
+    <offer id="FFR00647" available="false">
       <price>674</price>
     </offer>
     <offer id="FFR00658" available="true">
@@ -86068,7 +86068,7 @@
     <offer id="FFM0000238" available="false">
       <price>324</price>
     </offer>
-    <offer id="FFM0000239" available="false">
+    <offer id="FFM0000239" available="true">
       <price>324</price>
     </offer>
     <offer id="ST01405" available="true">
@@ -86949,7 +86949,7 @@
     <offer id="FFR00775" available="true">
       <price>558</price>
     </offer>
-    <offer id="FFR00776" available="true">
+    <offer id="FFR00776" available="false">
       <price>558</price>
     </offer>
     <offer id="FFR00777" available="true">
@@ -87416,7 +87416,7 @@
     <offer id="FFS00081" available="true">
       <price>649</price>
     </offer>
-    <offer id="FFS00082" available="true">
+    <offer id="FFS00082" available="false">
       <price>1539</price>
     </offer>
     <offer id="FFS00083" available="true">
@@ -87689,7 +87689,7 @@
     <offer id="FFR00845" available="true">
       <price>363</price>
     </offer>
-    <offer id="FFR00844" available="false">
+    <offer id="FFR00844" available="true">
       <price>298</price>
     </offer>
     <offer id="FFM0000381" available="true">
@@ -87973,7 +87973,7 @@
     <offer id="FFR00908" available="true">
       <price>194</price>
     </offer>
-    <offer id="FFR00909" available="false">
+    <offer id="FFR00909" available="true">
       <price>330</price>
     </offer>
     <offer id="FFR00910" available="true">
@@ -88186,7 +88186,7 @@
     <offer id="FFM0000402" available="false">
       <price>519</price>
     </offer>
-    <offer id="FFM0000403" available="false">
+    <offer id="FFM0000403" available="true">
       <price>454</price>
     </offer>
     <offer id="FFM0000404" available="true">
@@ -88324,7 +88324,7 @@
     <offer id="FFR00984" available="false">
       <price>1234</price>
     </offer>
-    <offer id="FFR00985" available="true">
+    <offer id="FFR00985" available="false">
       <price>419</price>
     </offer>
     <offer id="FFR00986" available="true">
@@ -88384,7 +88384,7 @@
     <offer id="FFR01005" available="false">
       <price>929</price>
     </offer>
-    <offer id="FFR01006" available="true">
+    <offer id="FFR01006" available="false">
       <price>944</price>
     </offer>
     <offer id="FFR01007" available="false">
@@ -89148,7 +89148,7 @@
     <offer id="FFM0000476" available="true">
       <price>718</price>
     </offer>
-    <offer id="FFJ00018" available="false">
+    <offer id="FFJ00018" available="true">
       <price>1143</price>
     </offer>
     <offer id="FFR01149" available="true">
@@ -89245,7 +89245,7 @@
       <price>1104</price>
       <price_old>1560</price_old>
     </offer>
-    <offer id="FFM0000485" available="false">
+    <offer id="FFM0000485" available="true">
       <price>454</price>
     </offer>
     <offer id="FFM0000486" available="true">
@@ -89261,7 +89261,7 @@
     <offer id="FFM0000488" available="true">
       <price>454</price>
     </offer>
-    <offer id="FFM0000489" available="false">
+    <offer id="FFM0000489" available="true">
       <price>324</price>
     </offer>
     <offer id="FFM0000490" available="false">
@@ -89393,7 +89393,7 @@
     <offer id="FFS00164" available="true">
       <price>948</price>
     </offer>
-    <offer id="FFM0000501" available="false">
+    <offer id="FFM0000501" available="true">
       <price>714</price>
     </offer>
     <offer id="FFM0000502" available="true">
@@ -89929,7 +89929,7 @@
     <offer id="FFU00120" available="false">
       <price>344</price>
     </offer>
-    <offer id="FFU00121" available="true">
+    <offer id="FFU00121" available="false">
       <price>344</price>
     </offer>
     <offer id="FFU00122" available="true">
@@ -90261,13 +90261,13 @@
     <offer id="FFM0000573" available="false">
       <price>1694</price>
     </offer>
-    <offer id="FFM0000574" available="true">
+    <offer id="FFM0000574" available="false">
       <price>1724</price>
     </offer>
     <offer id="AS03148" available="true">
       <price>689</price>
     </offer>
-    <offer id="FFM0000575" available="true">
+    <offer id="FFM0000575" available="false">
       <price>1724</price>
     </offer>
     <offer id="AS03151" available="true">
@@ -90414,7 +90414,7 @@
       <price>415</price>
       <price_old>650</price_old>
     </offer>
-    <offer id="FFG000019" available="false">
+    <offer id="FFG000019" available="true">
       <price>389</price>
       <price_old>520</price_old>
     </offer>
@@ -90618,7 +90618,7 @@
     <offer id="FFR01264" available="true">
       <price>2519</price>
     </offer>
-    <offer id="FFR01265" available="true">
+    <offer id="FFR01265" available="false">
       <price>2474</price>
     </offer>
     <offer id="FFR01266" available="true">
@@ -90885,7 +90885,7 @@
     <offer id="FFL00045" available="true">
       <price>2703</price>
     </offer>
-    <offer id="FFU00174" available="false">
+    <offer id="FFU00174" available="true">
       <price>519</price>
     </offer>
     <offer id="FFL00046" available="true">
@@ -91813,7 +91813,7 @@
     <offer id="FFJ00071" available="true">
       <price>674</price>
     </offer>
-    <offer id="FFJ00072" available="false">
+    <offer id="FFJ00072" available="true">
       <price>1819</price>
     </offer>
     <offer id="FFU00220" available="true">
@@ -91943,7 +91943,7 @@
     <offer id="FFS00237" available="false">
       <price>649</price>
     </offer>
-    <offer id="FFS00238" available="false">
+    <offer id="FFS00238" available="true">
       <price>746</price>
     </offer>
     <offer id="FFS00239" available="false">
@@ -92548,7 +92548,7 @@
       <price>298</price>
       <price_old>390</price_old>
     </offer>
-    <offer id="FFS00242" available="true">
+    <offer id="FFS00242" available="false">
       <price>5999</price>
     </offer>
     <offer id="FFS00243" available="true">
@@ -92812,13 +92812,13 @@
     <offer id="AS03244" available="true">
       <price>971</price>
     </offer>
-    <offer id="FFM0000657" available="false">
+    <offer id="FFM0000657" available="true">
       <price>363</price>
     </offer>
     <offer id="FFM0000660" available="true">
       <price>1349</price>
     </offer>
-    <offer id="FFM0000661" available="true">
+    <offer id="FFM0000661" available="false">
       <price>1274</price>
     </offer>
     <offer id="FFM0000662" available="true">
@@ -92830,7 +92830,7 @@
     <offer id="FFJ00103" available="true">
       <price>6845</price>
     </offer>
-    <offer id="FFM0000664" available="true">
+    <offer id="FFM0000664" available="false">
       <price>1124</price>
     </offer>
     <offer id="FFJ00104" available="true">
@@ -92854,7 +92854,7 @@
     <offer id="FFM0000669" available="true">
       <price>298</price>
     </offer>
-    <offer id="FFM0000672" available="false">
+    <offer id="FFM0000672" available="true">
       <price>533</price>
     </offer>
     <offer id="FFM0000673" available="true">
@@ -93075,7 +93075,7 @@
     <offer id="FFM0000695" available="true">
       <price>669</price>
     </offer>
-    <offer id="FFM0000696" available="false">
+    <offer id="FFM0000696" available="true">
       <price>558</price>
     </offer>
     <offer id="FFM0000697" available="true">
