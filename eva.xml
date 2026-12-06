@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 11:40">
+<yml_catalog date="2026-12-06 18:32">
 <shop>
 <name>EVA feed</name>
 <company>EVA feed</company>
@@ -106988,7 +106988,7 @@ _x000D_
 <description_ua>Килимок гумовий сота К38 50x100 — м’який і практичний килимок, який робить підлогу комфортнішою та безпечнішою. Килимок гумовий сота К38 50x100 або "пористий". Це надійна модель, на ній зроблені рифлення, для кращого очищення бруду з взуття. Хороший тим, що бруд прокидається і для її прибирання досить підняти килимок і підмести. Найкраще підходить для зовнішнього застосування. Даний вид зручно збирати по кілька штук будь-якими зажимами для збільшення розміру. Ворс приємний для ніг, добре вбирає вологу та швидко сохне. Основа не ковзає по плитці й ламінату, тому килимок залишається на місці навіть на мокрій підлозі. Охайний дизайн пасує як до сучасного, так і до класичного інтер’єру. Розмір: 50×100 см Матеріал: льон Країна виробництва: Україна Артикул: 00 Догляд: дозволено прання за температури до 30° у делікатному режимі, сушити в розправленому вигляді, не прасувати.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="PB1509" available="true">
+<offer id="PB1509" available="false">
 <price>3524</price>
 <currencyId>UAH</currencyId>
 <categoryId>1056</categoryId>
@@ -162681,7 +162681,7 @@ _x000D_
 <description_ua>Декоративна прозора пластмасова опора помаранчевого кольору, висотою 61 см. Для підтримки орхідей і фаленопсісів.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="MN000003282" available="false">
+<offer id="MN000003282" available="true">
 <price>144</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
@@ -163309,7 +163309,7 @@ _x000D_
 <description_ua>Стильна масляна МВМ MY HOME у мінімалістичному дизайні – відмінний вибір для подачі олії на стіл та зберігання в холодильнику. Виготовлена із якісного порцеляни. Можна використовувати в посудомийній машині, мікрохвильовій печі та морозильній камері. Ця гарна судина забезпечить захист від проникнення повітря, що допоможе зберегти свіжість олії на тривалий час.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="EA00189" available="false">
+<offer id="EA00189" available="true">
 <price>620</price>
 <currencyId>UAH</currencyId>
 <categoryId>1098</categoryId>
@@ -169039,7 +169039,7 @@ _x000D_
 <description_ua>Засніжена ялинка новорічна 35 см, маленька настільна ялинка ідеально підійде для встановлення на стіл, полицю або підвіконня. Декоративні рослини широко використовуються в прикрашанні приміщень та прибудинкових територій. Завдяки розвитку технологій стало можливим детальне відтворення кольору. Використання якісних матеріалів та сучасних технологій робить квіти ідентичними живим. Повторюються навіть найдрібніші деталі. Структура пелюсток, рельєфність стебла та листя. Фактично неможливо відрізнити сучасні декоративні рослини від живих. Це дозволяє використовувати їх як для декорації під час урочистих та святкових подій, так і як постійні прикраси.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="49588" available="false">
+<offer id="49588" available="true">
 <price>468</price>
 <currencyId>UAH</currencyId>
 <categoryId>1074</categoryId>
@@ -169341,7 +169341,7 @@ _x000D_
 <description_ua>Ялинка декоративна 6х15 см. на дерев'яній підставці, колір зелений з білим. Матеріал – пластик, дерево.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12395" available="false">
+<offer id="RE12395" available="true">
 <price>1011</price>
 <currencyId>UAH</currencyId>
 <categoryId>1074</categoryId>
@@ -169872,7 +169872,7 @@ _x000D_
 <description_ua>Новорічна красуня висотою&amp;nbsp;230&amp;nbsp;см прикрасить будь-яке приміщення, і стане для Вас найкращим атрибутом зимових свят.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12449" available="false">
+<offer id="RE12449" available="true">
 <price>9543</price>
 <currencyId>UAH</currencyId>
 <categoryId>1074</categoryId>
@@ -170064,7 +170064,7 @@ _x000D_
 <description_ua>Декоративна ялинка з LED підсвічуванням та декором з паєток 20 см зелений</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12878" available="false">
+<offer id="RE12878" available="true">
 <price>793</price>
 <currencyId>UAH</currencyId>
 <categoryId>1074</categoryId>
@@ -170112,7 +170112,7 @@ _x000D_
 <description_ua>Чудовий помічник для створення святкового настрою, незалежно від приводу.&amp;nbsp;</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE01886" available="false">
+<offer id="RE01886" available="true">
 <price>919</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -170148,7 +170148,7 @@ _x000D_
 <description_ua>Ялинкові кулі немов створені для того, щоб новорічний настрій оселився у вашому домі. Кульки на ялинку зі скла завжди будуть класичним рішенням у святковому декорі - вони гарні не лише для ялинки, а й у складі оригінальних зимових букетів та дизайнерських композицій. Ще ними можна декорувати хвойну гірлянду або різдвяний вінок - варіантів застосування існує безліч.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE01897" available="false">
+<offer id="RE01897" available="true">
 <price>983</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -170376,7 +170376,7 @@ _x000D_
 <description_ua>Ялинкові кулі немов створені для того, щоб новорічний настрій оселився у вашому будинку. Кульки на ялинку зі скла завжди будуть класичним рішенням у святковому декорі – вони гарні не лише для ялинки, а й у складі оригінальних зимових букетів та дизайнерських композицій. Ще ними можна прикрашати хвойну гірлянду або різдвяний вінок - варіантів застосування існує безліч. Набір з 12 яскравих новорічних кульок для прикраси ялинки або декорування інтер'єру допоможе швидко, просто і зі смаком нарядити Вашу ялинку, а також послужить чудовим новорічним подарунком родичам, друзям, колегам. Ялинкові прикраси виконані в одній кольоровій гамі та текстурі, завдяки чому кулі будуть чудово виглядати на Вашій лісовій красуні, поблискуючи у світлі новорічної гірлянди. Іграшки на ялинку чудово поєднуються з будь-якими ялинковими прикрасами та допомагають наповнити будинок атмосферою затишку та свята. Кулі для ялинки підходять для новорічної ялинки; інтер'єру; хвойних композицій; вінків і просто як шикарний подарунок. Бажаємо щасливого Нового року та Різдва.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE02035" available="false">
+<offer id="RE02035" available="true">
 <price>840</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -170388,7 +170388,7 @@ _x000D_
 <description_ua>Ялинкові кулі немов створені для того, щоб новорічний настрій оселився у вашому домі. Кульки на ялинку зі скла завжди будуть класичним рішенням у святковому декорі - вони гарні не лише для ялинки, а й у складі оригінальних зимових букетів та дизайнерських композицій. Ще ними можна декорувати хвойну гірлянду або різдвяний вінок - варіантів застосування існує безліч.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RE02069" available="false">
+<offer id="RE02069" available="true">
 <price>1461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -171003,7 +171003,7 @@ _x000D_
 <description_ua>Новий рік — довгоочікуване зимове свято, оточене приємними клопотами та відчуттям казки. Кожна, навіть найнезначніша деталь є невід'ємною частиною майбутнього торжества. Порадуйте друзів, колег, рідних та близьких, подарувавши їм шматочок зимового чарівництва. Наповніть новорічний інтер'єр легкістю та чарівництвом! Новорічні кулі створять святковий настрій. Вони перетворять ялинку або стануть чудовим окремим декором.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE02179" available="false">
+<offer id="RE02179" available="true">
 <price>255</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -171854,7 +171854,7 @@ _x000D_
 <description_ua>Ялинкові кулі немов створені для того, щоб новорічний настрій оселився у вашому будинку. Кульки на ялинку зі скла завжди будуть класичним рішенням у святковому декорі – вони гарні не лише для ялинки, а й у складі оригінальних зимових букетів та дизайнерських композицій. Ще ними можна прикрашати хвойну гірлянду або різдвяний вінок - варіантів застосування існує безліч. Набір з 3 яскравих новорічних іграшок для прикраси ялинки або декорування інтер'єру допоможе швидко, просто і зі смаком одягнути Вашу ялинку, а також послужить чудовим новорічним подарунком родичам, друзям, колегам. Ялинкові прикраси виконані в одній кольоровій гамі та текстурі, завдяки чому кулі будуть чудово виглядати на Вашій лісовій красуні, поблискуючи у світлі новорічної гірлянди. Іграшки на ялинку чудово поєднуються з будь-якими ялинковими прикрасами та допомагають наповнити будинок атмосферою затишку та свята. Кулі для ялинки підходять для новорічної ялинки; інтер'єру; хвойних композицій; вінків і просто як шикарний подарунок. Бажаємо щасливого Нового року та Різдва.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RE02572" available="false">
+<offer id="RE02572" available="true">
 <price>601</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -172010,7 +172010,7 @@ _x000D_
 <description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.&amp;nbsp;</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE02716" available="false">
+<offer id="RE02716" available="true">
 <price>1461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -172373,7 +172373,7 @@ _x000D_
 <description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE11627" available="false">
+<offer id="RE11627" available="true">
 <price>255</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -172541,7 +172541,7 @@ _x000D_
 <description_ua>Новорічна декоративна підвіска з глітером Пряниковий кухар, 12 см. Матеріал - гума. Новий рік - довгоочікуване зимове свято, оточене приємними клопотами і відчуттям казки. Кожна, навіть найнезначніша деталь є невід'ємною частиною майбутнього торжества. Порадуйте друзів, колег, рідних і близьких, подарувавши їм шматочок зимового чарівництва. Наповніть новорічний інтер'єр легкістю і чарами! Новорічна підвіска, ідеальний аксесуар для створення святкової атмосфери на Новий рік</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE11618" available="false">
+<offer id="RE11618" available="true">
 <price>237</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -172553,7 +172553,7 @@ _x000D_
 <description_ua>Новий рік - довгоочікуване зимове свято, оточене приємними клопотами і відчуттям казки. Кожна, навіть найнезначніша деталь є невід'ємною частиною майбутнього торжества. Порадуйте друзів, колег, рідних і близьких, подарувавши їм шматочок зимового чарівництва. Наповніть новорічний інтер'єр легкістю і чарами! Новорічна підвіска Карамельний Сніговик створить святковий настрій. Перетворить ялинку або стане прекрасним окремим декором. Новорічна підвіска Карамельний Сніговик, ідеальний аксесуар для створення святкової атмосфери на Новий рік.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RE11631" available="false">
+<offer id="RE11631" available="true">
 <price>218</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -174673,7 +174673,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13227" available="false">
+<offer id="RE13227" available="true">
 <price>109</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -174829,7 +174829,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13230" available="false">
+<offer id="RE13230" available="true">
 <price>91</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -175367,7 +175367,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13292" available="false">
+<offer id="RE13292" available="true">
 <price>237</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -175439,7 +175439,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13280" available="false">
+<offer id="RE13280" available="true">
 <price>2337</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -175571,7 +175571,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13304" available="false">
+<offer id="RE13304" available="true">
 <price>127</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -175619,7 +175619,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13311" available="false">
+<offer id="RE13311" available="true">
 <price>127</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -175739,7 +175739,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13319" available="false">
+<offer id="RE13319" available="true">
 <price>164</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -175943,7 +175943,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13387" available="false">
+<offer id="RE13387" available="true">
 <price>127</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -176051,7 +176051,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13334" available="false">
+<offer id="RE13334" available="true">
 <price>325</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -176159,7 +176159,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13332" available="false">
+<offer id="RE13332" available="true">
 <price>344</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -176183,7 +176183,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13373" available="false">
+<offer id="RE13373" available="true">
 <price>182</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -176255,7 +176255,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13333" available="false">
+<offer id="RE13333" available="true">
 <price>344</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -177661,7 +177661,7 @@ _x000D_
 <description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE14184" available="false">
+<offer id="RE14184" available="true">
 <price>82</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
@@ -178480,7 +178480,7 @@ _x000D_
 <description_ua>Верхівка пластикова на ялинку 33 см, колір - синій матовий з декором. Верхівка на ялинку - це справжнє втілення новорічного декору. Ви можете бути впевнені, що ці іграшка прослужить Вам довгі роки, радуючи око кожного разу, коли ви прикрасите ними свою ялинку. Новорічні верхівки на ялинку також є прекрасним подарунком для колег або друзів. Вони можуть стати чудовим і оригінальним сюрпризом для святкового обміну подарунками. Крім того, вони відмінно впишуться в будь-який інтер'єр і стануть справжньою окрасою вашого будинку.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12481" available="false">
+<offer id="RE12481" available="true">
 <price>1037</price>
 <currencyId>UAH</currencyId>
 <categoryId>1076</categoryId>
@@ -179142,7 +179142,7 @@ _x000D_
 <description_ua>Ялинкові намисто - ще один неодмінний атрибут Нового року. Намиста стануть яскравою прикрасою для новорічної ялинки та інтер'єру будинку.&amp;nbsp;</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12844" available="false">
+<offer id="RE12844" available="true">
 <price>200</price>
 <currencyId>UAH</currencyId>
 <categoryId>1153</categoryId>
@@ -179935,7 +179935,7 @@ _x000D_
 <description_ua>Новорічний віночок із штучної зеленої хвої діаметром 25 см.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12668" available="false">
+<offer id="RE12668" available="true">
 <price>1022</price>
 <currencyId>UAH</currencyId>
 <categoryId>1077</categoryId>
@@ -180358,7 +180358,7 @@ _x000D_
 <description_ua>У передчутті різдвяних свят усі готуються до особливого святкування новорічного дива, насамперед це приготування стосується декоративного оформлення інтер'єру дому та робочого місця. Декоративні ялинкові прикраси допоможуть наповнити ваш дім відчуттям затишку та створити святковий новорічний настрій Вам та Вашим близьким.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RE13535" available="false">
+<offer id="RE13535" available="true">
 <price>1262</price>
 <currencyId>UAH</currencyId>
 <categoryId>1106</categoryId>
@@ -180466,7 +180466,7 @@ _x000D_
 <description_ua>Новорічні декоративні гілочки - це стильна і яскрава прикраса для вашого будинку в зимовий період. Гілочки виконані зі штучних матеріалів, що ретельно імітують природні елементи. Вони чудово підходять для прикрашання різдвяних вінків, гірлянд, столів, а також можуть використовуватися для створення святкових композицій в інтер'єрі. Ці гілочки додадуть яскраві акценти у ваш новорічний декор, привносячи атмосферу зимової казки та затишку.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13580" available="false">
+<offer id="RE13580" available="true">
 <price>677</price>
 <currencyId>UAH</currencyId>
 <categoryId>1106</categoryId>
@@ -181630,7 +181630,7 @@ _x000D_
 <description_ua>Красива декоративна гілка використовується для створення інтер'єрних композицій. Комбінуйте з різними видами гілок, створюючи чарівну та витончену прикрасу Вашого будинку чи офісу.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13849" available="false">
+<offer id="RE13849" available="true">
 <price>186</price>
 <currencyId>UAH</currencyId>
 <categoryId>1106</categoryId>
@@ -181738,7 +181738,7 @@ _x000D_
 <description_ua>Красива декоративна гілка використовується для створення інтер'єрних композицій. Комбінуйте з різними видами гілок, створюючи чарівну та витончену прикрасу Вашого будинку чи офісу.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13856" available="false">
+<offer id="RE13856" available="true">
 <price>151</price>
 <currencyId>UAH</currencyId>
 <categoryId>1106</categoryId>
@@ -183719,7 +183719,7 @@ _x000D_
 <description_ua>Цей різдвяний вертеп є символом народження Ісуса Христа і створює атмосферу затишку та благодаті у вашому домі. Виготовлений із якісного полістоуну, він точно передає кожну деталь, роблячи композицію реалістичною та вражаючою. Завдяки своїм компактним розмірам цей вертеп легко розміститься у будь-якому куточку вашого будинку чи офісу. Ідеальний подарунок для Різдва для близьких або друзів.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12346" available="false">
+<offer id="RE12346" available="true">
 <price>1424</price>
 <currencyId>UAH</currencyId>
 <categoryId>1078</categoryId>
@@ -183779,7 +183779,7 @@ _x000D_
 <description_ua>Новорічна декорація Санта з подарунками, 60 см. колір – білий зі сріблом. Матеріал: тканина, пластик. Тематична фігурка Санти використовується для декору і створення відповідного настрою. Різдво і Новий рік асоціюється з теплою домашньою атмосферою, запашними гілками хвої, соковитими мандаринами, приглушеним світлом і Сантою. Створити атмосферу цього доброго свята досить легко, підібравши оригінальні фігури. Фігура статична і красива, підійде як для декору будинку, магазину, офісу, фотозони, так і для подарунка колегам, рідним.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12364" available="false">
+<offer id="RE12364" available="true">
 <price>16338</price>
 <currencyId>UAH</currencyId>
 <categoryId>1078</categoryId>
@@ -183803,7 +183803,7 @@ _x000D_
 <description_ua>Новорічна декорація Санта червоного кольору висотою 41 см. Матеріал: пластик, тканина. Тематична фігурка Санти використовується для декору і створення відповідного настрою. Різдво і Новий рік асоціюється з теплою домашньою атмосферою, запашними гілками хвої, соковитими мандаринами, приглушеним світлом і Сантою. Створити атмосферу цього доброго свята досить легко, підібравши оригінальні фігури. Фігура статична і красива, підійде як для декору будинку, магазину, офісу, фотозони, так і для подарунка колегам, рідним.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12341" available="false">
+<offer id="RE12341" available="true">
 <price>1455</price>
 <currencyId>UAH</currencyId>
 <categoryId>1078</categoryId>
@@ -184079,7 +184079,7 @@ _x000D_
 <description_ua>Метелик на прищепці пластиковий кольору шампань.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12707" available="false">
+<offer id="RE12707" available="true">
 <price>950</price>
 <currencyId>UAH</currencyId>
 <categoryId>1078</categoryId>
@@ -184775,7 +184775,7 @@ _x000D_
 <description_ua>Декорація дерев'яна Табличка з Санта Клаусом на прищепці.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12853" available="false">
+<offer id="RE12853" available="true">
 <price>317</price>
 <currencyId>UAH</currencyId>
 <categoryId>1078</categoryId>
@@ -185880,7 +185880,7 @@ _x000D_
 <description_ua>Новорічні фігурки - невід'ємна частина зимових свят. Вони супроводжують всю низку новорічних та різдвяних святкувань, роблять будь-який інтер'єр більш затишним, а відчуття свята - повнішим.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE14099" available="false">
+<offer id="RE14099" available="true">
 <price>710</price>
 <currencyId>UAH</currencyId>
 <categoryId>1078</categoryId>
@@ -188386,7 +188386,7 @@ _x000D_
 <description_ua>Сучасний плетений ліхтар натурального кольору LUCIE NATURAL, виготовлений з лози. Усередині ажурної конструкції знаходиться скляний свічник розміром 12х12 см, в який можна поставити свічку. Ліхтар відмінно підійде як для саду, так і для декору балкона чи будь-якого інтер'єру.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OK04114" available="false">
+<offer id="OK04114" available="true">
 <price>1386</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -188522,7 +188522,7 @@ _x000D_
 <description_ua>Декоративний пластиковий ліхтар чорного кольору 28.5 см. зі свічкою з LED підсвіткою (тепле світло) на батарейках (3хААА - не входять до комплекту).</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12893" available="false">
+<offer id="RE12893" available="true">
 <price>725</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -188601,7 +188601,7 @@ _x000D_
 <description_ua>Ліхтар металевий Зірка золотого кольору з LED гірляндою всередині додасть різдвяному сезону краси і сяйва. Працює від 3-х батарейок типу АА (не входять до комплекту).</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12882" available="false">
+<offer id="RE12882" available="true">
 <price>434</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -188652,7 +188652,7 @@ _x000D_
 <description_ua>Декоративний пластиковий ліхтар чорно-мідного кольору 22 см. зі свічкою з LED підсвіткою (тепле світло) на батарейках (3хААА - не входять до комплекту).</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12888" available="false">
+<offer id="RE12888" available="true">
 <price>434</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -188843,7 +188843,7 @@ _x000D_
 <description_ua>Набір декоративних подарунків (3 шт.) з підсвіткою (2 режими - з функцією миготіння і без), 15 см, 20 см, 25 см, колір - шампань з золотом.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12946" available="false">
+<offer id="RE12946" available="true">
 <price>2812</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -189081,7 +189081,7 @@ _x000D_
 <description_ua>Дерев'яна декорація ліхтар з ЛЕД підсвічуванням.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RE12908" available="false">
+<offer id="RE12908" available="true">
 <price>636</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -189616,7 +189616,7 @@ _x000D_
 <description_ua>Що може бути затишнішим за м'яке і тепле світло свічки? І що може бути дивовижнішим, ніж повернувшись із морозу, влаштуватися з ароматним чаєм в улюбленому кріслі й милуватися ласкавими вогниками, які весело танцюють за квадратними віконцями будиночка - свічника.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13468" available="true">
+<offer id="RE13468" available="false">
 <price>637</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -190388,7 +190388,7 @@ _x000D_
 <description_ua>Немає на 1 стороні 1 скла !&amp;nbsp; Ліхтар виготовлений з високоякісного металу та скла. Він створить затишну атмосферу та додасть кімнаті стиль та сучасність. Висота 31 см Ідеальний вибір для прикраси вашого будинку чи двору – інтер'єрний та вуличний свічник ліхтар. Зроблений з металевого матеріалу та прикрашений склом, цей свічник стане ідеальним акцентом у будь-якому інтер'єрі. Ви можете використовувати металевий свічник як вуличний світильник, щоб надати вашому двору затишок та тепло, або як інтер'єрний свічник, щоб створити романтичну та загадкову атмосферу у вашому будинку. Свічки, які можна помістити у ліхтар, створять яскраве та тепле світло на вечірках або це можуть бути просто романтичні вечори будинку. Насолоджуйтесь красою та затишком у вашому будинку з цим унікальним виробом. Ліхтар для свічки оснащений скляними дверцятами. Підійде для свічки з максимальною висотою 20 см та діаметром 6 см. Виготовлений зі сталі, дверцята виконані зі скла та металу. Висота ліхтарика 31 см.</description_ua>
 <quantity_in_stock>1</quantity_in_stock>
 </offer>
-<offer id="RE15318" available="false">
+<offer id="RE15318" available="true">
 <price>913</price>
 <currencyId>UAH</currencyId>
 <categoryId>1081</categoryId>
@@ -190595,7 +190595,7 @@ _x000D_
 <description_ua>Штучна новорічна квітка пуансетія для декору і флористики рожевого кольору.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE12980" available="false">
+<offer id="RE12980" available="true">
 <price>296</price>
 <currencyId>UAH</currencyId>
 <categoryId>1082</categoryId>
@@ -194676,7 +194676,7 @@ _x000D_
 <description_ua>Плетений кошик – стильний та функціональний аксесуар для будинку, який допоможе створити затишок та тримати дрібні речі на своїх місцях. Виготовлений із високоякісного екологічного матеріалу, міцний та довговічний. Має стильний сучасний дизайн та компактні розміри, що дозволяють розмістити його на столі, полиці чи підставці. Оснащений зручною петелькою, завдяки якій його за необхідності можна підвісити на гачок та заощадити місце. Кошик відмінно підійде для зберігання косметики, фурнітури, прикрас, канцелярії, дитячих іграшок та чогось іншого.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="MN000003294" available="false">
+<offer id="MN000003294" available="true">
 <price>1020</price>
 <currencyId>UAH</currencyId>
 <categoryId>1087</categoryId>
@@ -197719,7 +197719,7 @@ _x000D_
 <description_ua>Опора-спіраль використовується для підтримки садових і кімнатних рослин. Завдяки своїй спіралеподібній формі опора забезпечує підтримку без підв'язування рослини.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13949" available="false">
+<offer id="RE13949" available="true">
 <price>1409</price>
 <currencyId>UAH</currencyId>
 <categoryId>1165</categoryId>
@@ -197895,7 +197895,7 @@ _x000D_
 <description_ua>Подарункові пакети з ручками радують своїм дизайном і тримають інтригу в момент вручення подарунка, а потім їх можна використовувати в повсякденному житті, скласти в них різні дрібнички. В упаковці 12 пакетів.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13964" available="false">
+<offer id="RE13964" available="true">
 <price>1860</price>
 <currencyId>UAH</currencyId>
 <categoryId>1165</categoryId>
@@ -198088,7 +198088,7 @@ _x000D_
 <description_ua>Подарункові пакети з ручками радують своїм дизайном і тримають інтригу в момент вручення подарунка, а потім їх можна використовувати в повсякденному житті, скласти в них різні дрібнички. В упаковці 12 пакетів.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE13980" available="false">
+<offer id="RE13980" available="true">
 <price>1660</price>
 <currencyId>UAH</currencyId>
 <categoryId>1165</categoryId>
@@ -204366,7 +204366,7 @@ _x000D_
 <description_ua>Плетений кошик з тканинним вкладенням чудово підходить для походів на природу і акуратного перенесення тендітних речей.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="EE00678" available="false">
+<offer id="EE00678" available="true">
 <price>878</price>
 <currencyId>UAH</currencyId>
 <categoryId>1087</categoryId>
@@ -207504,7 +207504,7 @@ _x000D_
 <description_ua>Одноярусна металева поличка чорного кольору для ванної кімнати із серії CARL BLACK. Установка без свердління на три присоски, що входять до комплекту.&amp;nbsp;</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE11058" available="false">
+<offer id="RE11058" available="true">
 <price>1253</price>
 <currencyId>UAH</currencyId>
 <categoryId>1083</categoryId>
@@ -212773,7 +212773,7 @@ _x000D_
 <description_ua>Блюдо фарфорове у формі зірки "Святковий флер" 17.5 см.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RE13098" available="false">
+<offer id="RE13098" available="true">
 <price>746</price>
 <currencyId>UAH</currencyId>
 <categoryId>1071</categoryId>
@@ -214887,7 +214887,7 @@ _x000D_
 <description_ua>Тепле та огортаюче полум'я свічок здатне викликати відчуття комфорту навіть після особливо важкого дня.&amp;nbsp; Свічки Bispol (Біспол) виготовляються з високоякісного харчового парафіну, основними якостями якого є відсутність характерного неприємного запаху нафти та білий колір. На виробництві використовуються німецькі ґноти та барвники. Ароматизатори французькі та німецькі. Барвники та ароматизатори розроблені спеціально для виробництва свічок, тому вони не містять токсичних речовин, що виділяються при горінні, та абсолютно нешкідливі для здоров'я. Якісні барвники забезпечують продукції широку колірну гаму. Бавовняні ґноти забезпечують оптимальний рівень полум'я та чистоту горіння. Свічки не стікають та не коптять.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RE02278" available="false">
+<offer id="RE02278" available="true">
 <price>1019</price>
 <currencyId>UAH</currencyId>
 <categoryId>1079</categoryId>
@@ -332524,7 +332524,7 @@ _x000D_
 <description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.&amp;nbsp;</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="MN000001213" available="false">
+<offer id="MN000001213" available="true">
 <price>2915</price>
 <currencyId>UAH</currencyId>
 <categoryId>1073</categoryId>
@@ -414283,7 +414283,7 @@ _x000D_
 <description_ua>Листя брокат новорічні для декору і флористики синього кольору.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RI0033637" available="false">
+<offer id="RI0033637" available="true">
 <price>309</price>
 <currencyId>UAH</currencyId>
 <categoryId>1154</categoryId>
@@ -416333,7 +416333,7 @@ _x000D_
 <description_ua>Штучна новорічна квітка магнолія для декору і флористики пудрового кольору.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="RI0034290" available="false">
+<offer id="RI0034290" available="true">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>1082</categoryId>
@@ -424826,7 +424826,7 @@ _x000D_
 <description_ua>Призначення : Призначення для тренувань. Матеріал : Поліестер, лайкра Досі не знаєте, що одягти на тренування? Ми вирішили цю проблему. Компресійний спортивний набір! Якість тканин на найвищому рівні, добре переносить більше 50 прань. Ідеальне рішення для тренувань!</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="IT01138" available="false">
+<offer id="IT01138" available="true">
 <price>364</price>
 <currencyId>UAH</currencyId>
 <categoryId>1069</categoryId>
@@ -424864,7 +424864,7 @@ _x000D_
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
 <offer id="DZ0000513" available="false">
-<price>149</price>
+<price>109</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
 <picture>https://decorize.com.ua/image/catalog/FABRYKA_DECORIZE/12.2025/4168_9.jpeg</picture>
