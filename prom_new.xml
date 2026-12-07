@@ -23,7 +23,7 @@
 <category id="1015">Рукавиці</category>
 <category id="1016">Кінезіо тейпи</category>
 <category id="1017">Чоловічі черевики</category>
-<category id="1019">Тактические панамы</category>
+<category id="1019">Панамы</category>
 <category id="1020">Аксесуари до дитячого транспорту</category>
 <category id="1021">Рюкзаки</category>
 <category id="1022">Моторукавиці</category>
@@ -189,7 +189,7 @@
 <category id="1186">Мультиінструмент</category>
 <category id="1187">Чоловічі штани</category>
 <category id="1188">Світлодіодні гірлянди</category>
-<category id="1189">Тактичні панами</category>
+<category id="1189">Панами</category>
 <category id="1190">Велорукавички</category>
 <category id="1191">Проектори</category>
 <category id="1192">Аксесуари для басейнів</category>
@@ -200,7 +200,7 @@
 <category id="1200">Спальні мішки</category>
 <category id="1201">Шарфи</category>
 <category id="1202">Посуд для відпочинку та туризму</category>
-<category id="1203">Тактичний інструмент</category>
+<category id="1203">Інструмент</category>
 <category id="1204">Настільні ігри</category>
 <category id="1205">Сумки господарські</category>
 <category id="1206">Плавки для хлопчиків</category>
@@ -340,7 +340,7 @@
 <category id="1348">Чоловічі майки</category>
 <category id="1349">Жіночі лосини</category>
 <category id="1350">Аксесуари та супутні товари для зварювального устаткування</category>
-<category id="1351">Тактичні рукавички</category>
+<category id="1351">Рукавички для активного відпочинку</category>
 <category id="1352">Скарбнички</category>
 <category id="1353">Боді</category>
 <category id="1354">Палиці</category>
@@ -390,7 +390,7 @@
 <category id="1399">Підставки та планки для ножів</category>
 <category id="1400">Підшоломники</category>
 <category id="1401">Кабелі та адаптери</category>
-<category id="1402">Тактичні шорти</category>
+<category id="1402">Шорти</category>
 <category id="1403">Мотоштани</category>
 <category id="1404">Автомобільні лійки</category>
 <category id="1405">Набори для покеру</category>
@@ -153639,7 +153639,7 @@ USB-кабель.</param>
 <keywords>святкові декорації, набір 3 шт, купити святкові декорації, святкові декорації недорого, святкові декорації Україна, святкові декорації білий</keywords>
 </offer>
 <offer id="RI007959" available="false">
-<price>674</price>
+<price>675</price>
 <currencyId>UAH</currencyId>
 <categoryId>1033</categoryId>
 <picture>https://bonadi.com.ua/img/goods/dishes_collection/filtermugs/331_732.jpg</picture>
