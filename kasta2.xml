@@ -16943,7 +16943,7 @@
 <description_ua>Підвісні ялинкові іграшки – унікальний декор для незабутніх зимових свят. Виберіть те, що вам до смаку, оновіть свою власну колекцію прикрашений для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам нагадує ваш внутрішній дизайнер, створюйте свій власний новорічний настрій.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RE13244" available="false">
+<offer id="RE13244" available="true">
 <price>120</price>
 <currencyId>UAH</currencyId>
 <categoryId>1066</categoryId>
