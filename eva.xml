@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 18:31">
+<yml_catalog date="2026-12-09 19:23">
 <shop>
 <name>EVA feed</name>
 <company>EVA feed</company>
@@ -345172,7 +345172,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="RE02384" available="false">
-<price>1071</price>
+<price>756</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i71192336-0a93ef25f5171cbf450e5e1986d7a429.jpg</picture>
