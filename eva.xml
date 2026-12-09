@@ -206308,7 +206308,7 @@ _x000D_
 <description_ua>Набір кухлів порцелянових 385 мл Face 4 шт.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="RI007642" available="false">
+<offer id="RI007642" available="true">
 <price>1424</price>
 <currencyId>UAH</currencyId>
 <categoryId>1066</categoryId>
