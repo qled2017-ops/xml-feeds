@@ -43201,7 +43201,7 @@ USB-кабель заряджання;
 <param name="Колір">Черный;Чорний</param>
 <param name="Ширина в упаковці (см)">15</param>
 </offer>
-<offer id="А10-balck-XL" available="false" in_stock="true">
+<offer id="А10-balck-XL" available="true" in_stock="true">
 <price>506</price>
 <currencyId>UAH</currencyId>
 <categoryId>1015</categoryId>
@@ -150058,7 +150058,7 @@ USB-кабель.</param>
 <param name="Колір">Бордовий</param>
 </offer>
 <offer id="DZ0001588" available="true" in_stock="true">
-<price>129</price>
+<price>229</price>
 <currencyId>UAH</currencyId>
 <categoryId>1030</categoryId>
 <picture>https://decorize.com.ua/image/catalog/2026/07.2026/_DSC6353.JPG</picture>
@@ -179737,8 +179737,8 @@ USB-кабель.</param>
 <param name="Свято">Великдень</param>
 <param name="Колір">Різнобарвний</param>
 </offer>
-<offer id="MN000002077" available="false" in_stock="true">
-<price>949</price>
+<offer id="MN000002077" available="true" in_stock="true">
+<price>725</price>
 <currencyId>UAH</currencyId>
 <categoryId>1178</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i126355359-0b180351a11c297ad37486f1e831fc56-1770817692080.jpg</picture>
@@ -179889,8 +179889,8 @@ USB-кабель.</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Ширина в упаковці (см)">17</param>
 </offer>
-<offer id="RS07660" available="false" in_stock="true">
-<price>949</price>
+<offer id="RS07660" available="true" in_stock="true">
+<price>725</price>
 <currencyId>UAH</currencyId>
 <categoryId>1178</categoryId>
 <picture>https://elisey.ua/files/products/nbd74aeca064e11f18a2cc91e18de9a31.1560xw.jpeg</picture>
