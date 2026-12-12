@@ -151702,7 +151702,7 @@ USB-кабель.</param>
 
 
 
-<offer id="RI0036431" available="true" in_stock="true">
+<offer id="RI0036431" available="false" in_stock="true">
 <price>1266</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -151733,7 +151733,7 @@ USB-кабель.</param>
 <param name="Тип">Електронні</param>
 <param name="Тип встановлення">У розетку (Внутрішній)</param>
 </offer>
-<offer id="RI0036453" available="true" in_stock="true">
+<offer id="RI0036453" available="false" in_stock="true">
 <price>1375</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -151763,7 +151763,7 @@ USB-кабель.</param>
 <param name="Тип">Електронні</param>
 <param name="Тип встановлення">У розетку (Внутрішній)</param>
 </offer>
-<offer id="RI0036640" available="true" in_stock="true">
+<offer id="RI0036640" available="false" in_stock="true">
 <price>579</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -151793,7 +151793,7 @@ USB-кабель.</param>
 <param name="Розміри">86 х 86 х 23 мм (Д х В х Ш)</param>
 <param name="Тип">Механічні</param>
 </offer>
-<offer id="RI0036641" available="true" in_stock="true">
+<offer id="RI0036641" available="false" in_stock="true">
 <price>1226</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -151821,7 +151821,7 @@ USB-кабель.</param>
 <param name="Тип">Електронні</param>
 <param name="Тип встановлення">Накладний</param>
 </offer>
-<offer id="RI0036759" available="true" in_stock="true">
+<offer id="RI0036759" available="false" in_stock="true">
 <price>792</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -151850,7 +151850,7 @@ USB-кабель.</param>
 <param name="Розміри;RU">125 х 90 х 64 мм (Д х В х Ш)</param>
 <param name="Розміри">125 х 90 х 64 мм (Д х В х Ш)</param>
 </offer>
-<offer id="RI0036681" available="true" in_stock="true">
+<offer id="RI0036681" available="false" in_stock="true">
 <price>8203</price>
 <currencyId>UAH</currencyId>
 <categoryId>1433</categoryId>
