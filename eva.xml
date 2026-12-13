@@ -534,7 +534,7 @@
 <param name="Ширина в упаковці (см)">10</param>
 </offer>
 <offer id="EA03802" available="true">
-<price>778</price>
+<price>1167</price>
 <currencyId>UAH</currencyId>
 <categoryId>104852.0</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i144608069-643ce360379c5f8f513502e777cdda47-1786382410386.jpg</picture>
@@ -2252,7 +2252,7 @@
 <param name="Ширина в упаковці (см)">14.5</param>
 </offer>
 <offer id="MN000001469" available="true">
-<price>498</price>
+<price>747</price>
 <currencyId>UAH</currencyId>
 <categoryId>104309.0</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i124622542-a8a784e53f9d88c442a84c82759fdbd8-1768585558640.jpg</picture>
@@ -2361,7 +2361,7 @@
 <param name="Колір">Прозорий</param>
 </offer>
 <offer id="RE01549" available="true">
-<price>651</price>
+<price>976</price>
 <currencyId>UAH</currencyId>
 <categoryId>121260.0</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i69993310-cc0b0ffc3048531a4134e1839bb91fe1.jpg</picture>
@@ -2787,7 +2787,7 @@
 <param name="Ширина в упаковці (см)">12</param>
 </offer>
 <offer id="EA02092" available="true">
-<price>270</price>
+<price>405</price>
 <currencyId>UAH</currencyId>
 <categoryId>112052.0</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i122869724-41cd83622b9f39ec4a6db56ddb4c4d43-1766152020116.jpg</picture>
@@ -16387,7 +16387,7 @@ _x000D_
 
 
 <offer id="Softmicro/07000" available="true">
-<price>1843</price>
+<price>2764</price>
 <currencyId>UAH</currencyId>
 <categoryId>1056</categoryId>
 <picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/main/images/panbazar/884_1.jpg</picture>
@@ -16603,7 +16603,7 @@ _x000D_
 
 
 <offer id="OK06932" available="true">
-<price>1096</price>
+<price>1644</price>
 <currencyId>UAH</currencyId>
 <categoryId>1060</categoryId>
 <picture>https://setadecor.ua/image/cache/catalog/import/xml/15-722BLK-S(1)-800x800.jpg</picture>
@@ -16626,7 +16626,7 @@ _x000D_
 
 
 <offer id="OK07043" available="true">
-<price>562</price>
+<price>843</price>
 <currencyId>UAH</currencyId>
 <categoryId>1060</categoryId>
 <picture>https://setadecor.ua/image/cache/catalog/import/xml/16-417-800x800.jpg</picture>
@@ -16949,7 +16949,7 @@ _x000D_
 
 
 <offer id="OK07698" available="true">
-<price>1942</price>
+<price>2913</price>
 <currencyId>UAH</currencyId>
 <categoryId>1060</categoryId>
 <picture>https://setadecor.ua/image/cache/catalog/import/xml/24-542BLK-SL-800x800.jpg</picture>
@@ -17600,7 +17600,7 @@ _x000D_
 
 
 <offer id="EE0018" available="true">
-<price>1099</price>
+<price>1648</price>
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/37258/item/original/i98031660-b7dd7a566fb47f75b4e24bb768168c4f-1738335894619.jpg</picture>
@@ -21774,7 +21774,7 @@ _x000D_
 
 
 <offer id="13-609" available="true">
-<price>412</price>
+<price>618</price>
 <currencyId>UAH</currencyId>
 <categoryId>1060</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i72178329-9ef4b0e5be3a47e1d93d428cfd216d5b.jpg</picture>
@@ -21866,7 +21866,7 @@ _x000D_
 
 
 <offer id="OK07566" available="true">
-<price>562</price>
+<price>843</price>
 <currencyId>UAH</currencyId>
 <categoryId>1060</categoryId>
 <picture>https://setadecor.ua/image/cache/catalog/import/xml/18-272-800x800.jpg</picture>
@@ -26920,7 +26920,7 @@ _x000D_
 
 
 <offer id="KD01554" available="true">
-<price>556</price>
+<price>834</price>
 <currencyId>UAH</currencyId>
 <categoryId>1086</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i121659723-adc4bc3e786c24fd4c1f28fba9c5beba-1764756816844.jpg</picture>
@@ -27075,7 +27075,7 @@ _x000D_
 
 
 <offer id="RE01600" available="true">
-<price>190</price>
+<price>285</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70039161-0dad6f4def92af57872d1b239f86546c.jpg</picture>
@@ -27092,7 +27092,7 @@ _x000D_
 
 
 <offer id="RE01596" available="true">
-<price>190</price>
+<price>285</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70039055-129dd6237cf0c7bc69e3a9f833a80502.jpg</picture>
@@ -30119,7 +30119,7 @@ _x000D_
 
 
 <offer id="UU0000493" available="true">
-<price>1699</price>
+<price>2548</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/37258/item/original/i103886494-96e2fcfcf5acb446cd950614b7add352-1744049821534.jpg</picture>
@@ -30203,7 +30203,7 @@ _x000D_
 
 
 <offer id="MN000001368" available="true">
-<price>570</price>
+<price>855</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i124389399-e3c1694867f5cff0036022afb505b2fc-1768229979867.jpg</picture>
@@ -30241,7 +30241,7 @@ _x000D_
 
 
 <offer id="MN000001414" available="true">
-<price>830</price>
+<price>1245</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i124542807-2f7bad3af8d9de199822b29d026d10c1-1768413179384.jpg</picture>
@@ -30647,7 +30647,7 @@ _x000D_
 
 
 <offer id="UU0000173" available="true">
-<price>298</price>
+<price>447</price>
 <currencyId>UAH</currencyId>
 <categoryId>1026</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/37258/item/original/i99273985-e6a7ac709a98432aabe0147ac7162be9-1739473527227.jpg</picture>
@@ -30805,7 +30805,7 @@ _x000D_
 
 
 <offer id="OK01975" available="true">
-<price>899</price>
+<price>1348</price>
 <currencyId>UAH</currencyId>
 <categoryId>1026</categoryId>
 <picture>https://decorize.com.ua/image/catalog/2021/02.2020%20(2)/DSC_3679.JPG</picture>
@@ -30855,7 +30855,7 @@ _x000D_
 
 
 <offer id="EA02099" available="true">
-<price>299</price>
+<price>448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1026</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123333850-0b53ca4feb498fdc74ae24350d4eb41f-1766517848926.jpg</picture>
@@ -30917,7 +30917,7 @@ _x000D_
 
 
 <offer id="RS03541" available="true">
-<price>573</price>
+<price>860</price>
 <currencyId>UAH</currencyId>
 <categoryId>1026</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i124682889-adc989ff488b5768a0b6f47469284d80-1768748276432.jpg</picture>
@@ -30944,7 +30944,7 @@ _x000D_
 
 
 <offer id="MN000001577" available="true">
-<price>550</price>
+<price>825</price>
 <currencyId>UAH</currencyId>
 <categoryId>1137</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i125102749-9bfb3e601f43fe1697d79e1fe57dc5ca-1769019249814.jpg</picture>
@@ -31112,7 +31112,7 @@ _x000D_
 
 
 <offer id="EA02897" available="true">
-<price>499</price>
+<price>748</price>
 <currencyId>UAH</currencyId>
 <categoryId>1106</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i138085248-14f4ee568ac997e5992c654a3ec4bdab-1781890698328.jpg</picture>
@@ -31155,7 +31155,7 @@ _x000D_
 
 
 <offer id="EA02128" available="true">
-<price>279</price>
+<price>418</price>
 <currencyId>UAH</currencyId>
 <categoryId>1139</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123798192-5e8f5d4750f01ad3f2bbd6208f4723fd-1767616749933.jpg</picture>
@@ -31209,7 +31209,7 @@ _x000D_
 
 
 <offer id="MN000001463" available="true">
-<price>649</price>
+<price>974</price>
 <currencyId>UAH</currencyId>
 <categoryId>1087</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i124620063-8078c44a2e941e578eba663620eed45f-1768581548146.jpg</picture>
@@ -31299,7 +31299,7 @@ _x000D_
 
 
 <offer id="8678" available="true">
-<price>1132</price>
+<price>1698</price>
 <currencyId>UAH</currencyId>
 <categoryId>1087</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i131571172-48a0fe4f78b9119c9ac93d4dd1a61e8c-1775894736018.jpg</picture>
@@ -31311,7 +31311,7 @@ _x000D_
 <quantity_in_stock>1</quantity_in_stock>
 </offer>
 <offer id="002-1" available="true">
-<price>822</price>
+<price>1233</price>
 <currencyId>UAH</currencyId>
 <categoryId>1087</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i131571549-b3244c364326355a1f98a36acac063ec-1776929267091.jpg</picture>
@@ -31328,7 +31328,7 @@ _x000D_
 
 
 <offer id="MN000001396" available="true">
-<price>718</price>
+<price>1077</price>
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i124528553-305360cb6b5729f9e1b62d9f3f9521a9-1768388514786.jpg</picture>
@@ -31411,7 +31411,7 @@ _x000D_
 <quantity_in_stock>50</quantity_in_stock>
 </offer>
 <offer id="OK01821" available="true">
-<price>499</price>
+<price>748</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
 <picture>https://decorize.com.ua/image/catalog/2024/03.2024.1/_DSC2119.JPG</picture>
@@ -31423,7 +31423,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="OK01838" available="true">
-<price>165</price>
+<price>248</price>
 <currencyId>UAH</currencyId>
 <categoryId>1061</categoryId>
 <picture>https://decorize.com.ua/image/catalog/2024/02.2024.8/_DSC1592.jpg</picture>
@@ -32767,7 +32767,7 @@ _x000D_
 
 
 <offer id="OK03898" available="true">
-<price>599</price>
+<price>898</price>
 <currencyId>UAH</currencyId>
 <categoryId>1176</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i84093422-6dfdb6d810dd0df5941068b869ddb8cf-1716677827989.jpg</picture>
@@ -32796,7 +32796,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="RS06353" available="true">
-<price>770</price>
+<price>1155</price>
 <currencyId>UAH</currencyId>
 <categoryId>1177</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127218394-5308debc9174aadebaad0f1d753c3eb3-1771885494235.jpg</picture>
@@ -33239,7 +33239,7 @@ _x000D_
 
 
 <offer id="RS06091" available="true">
-<price>127</price>
+<price>190</price>
 <currencyId>UAH</currencyId>
 <categoryId>1117</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127097883-accfaf67ccfb51ad4ddcb29e696f6fd2-1771689528855.jpg</picture>
@@ -33258,7 +33258,7 @@ _x000D_
 
 
 <offer id="RS06104" available="true">
-<price>499</price>
+<price>748</price>
 <currencyId>UAH</currencyId>
 <categoryId>1117</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127098040-5589e4cdccfe6451f0fa49ef81ec4b40-1771691323033.jpg</picture>
@@ -33270,7 +33270,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="RS06105" available="true">
-<price>499</price>
+<price>748</price>
 <currencyId>UAH</currencyId>
 <categoryId>1117</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127098041-fc5c83d82882383a2b69c50353916667-1771691369044.jpg</picture>
@@ -33284,7 +33284,7 @@ _x000D_
 
 
 <offer id="RS06147" available="true">
-<price>380</price>
+<price>570</price>
 <currencyId>UAH</currencyId>
 <categoryId>1117</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127141993-6fd998773cce47270bd4a8cac5b353e4-1771840934085.jpg</picture>
@@ -48314,7 +48314,7 @@ _x000D_
 
 
 <offer id="N0765" available="true">
-<price>886</price>
+<price>1329</price>
 <currencyId>UAH</currencyId>
 <categoryId>1102</categoryId>
 <picture>https://images.prom.ua/3722002255_luminarc-nabor-stakanov.jpg</picture>
