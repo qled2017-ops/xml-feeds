@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 18:28">
+<yml_catalog date="2026-12-13 08:28">
 <shop>
 <name>EVA feed</name>
 <company>EVA feed</company>
@@ -8993,7 +8993,7 @@ _x000D_
 
 
 <offer id="MN00000719" available="true">
-<price>1350</price>
+<price>1755</price>
 <currencyId>UAH</currencyId>
 <categoryId>104309.0</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i122272227-8e01450d91c89654679b29cc233ab19e-1765381559634.jpg</picture>
@@ -24859,7 +24859,18 @@ _x000D_
 
 
 
-
+<offer id="RE13318" available="true">
+<price>183</price>
+<currencyId>UAH</currencyId>
+<categoryId>1075</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i92982048-279675748c24be0f2fe5b04879b615c2-1730474102856.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE13318</vendorCode>
+<name_ua>Новорічна підвіска Flora Сніжинка золота 15 см. 12259</name_ua>
+<name_ru>Новогодняя подвеска Flora Снежинка золотая 15 см. 12259</name_ru>
+<description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -41918,7 +41929,7 @@ _x000D_
 
 
 <offer id="DE08684" available="true">
-<price>344</price>
+<price>350</price>
 <currencyId>UAH</currencyId>
 <categoryId>1022</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i88826227-c56f116f1f3232a460613873c06f8552-1724159258754.jpg</picture>
@@ -46689,7 +46700,20 @@ _x000D_
 
 
 
-
+<offer id="IN000192" available="true">
+<price>1786</price>
+<currencyId>UAH</currencyId>
+<categoryId>1041</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94048718-886194bc1e94129ccb397c251adc3795-1732791930006.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94048718-7e6492a562deaa7998fac4dc9b9867f3-1732791930145.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94048718-750c8b860dbf8934c5dc552837d9585c-1732791930337.jpg</picture>
+<vendor>Zelart</vendor>
+<vendorCode>IN000192</vendorCode>
+<name_ua>Гантель для фітнесу з вініловим покриттям Zelart (TA-2777-3) 1шт 3кг Блакитний</name_ua>
+<name_ru>Гантель для фитнеса с виниловым покрытием Zelart (TA-2777-3) 1шт 3кг Голубой</name_ru>
+<description_ua>Яскраві та зручні шестигранні гантелі для фітнесу Zelart TA-2777-3 популярні серед адептів здорового способу життя, які хочуть підвищити ефективність своїх звичайних тренувань. З ними можна виконувати звичайні вправи або просто бігати - це значно підвищить кількість спалюваних калорій і забезпечить помірне навантаження мускулатурі. Гантелі виготовлені зі сталі промислового класу та покриті високоякісним вінілом. Завдяки такому поєднанню вони захищені від корозії, не створюють дзенькоту під час зіткнення один з одним. До того ж вініл приємний на дотик і практично не ковзає навіть у мокрих руках, відповідно, атлету забезпечений надійний хват. Головки гантелей мають шестигранну форму, що важливо для безпеки - коли спортивні снаряди не катаються по підлозі, шанси спіткнутися об них значно знижуються.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -51254,7 +51278,18 @@ _x000D_
 
 
 
-
+<offer id="RI0033788" available="true">
+<price>885</price>
+<currencyId>UAH</currencyId>
+<categoryId>1106</categoryId>
+<picture>https://protovar.com.ua/img/RI0033788.webp</picture>
+<vendor>Flora</vendor>
+<vendorCode>RI0033788</vendorCode>
+<name_ua>Гілочка з перлами 72 см. 11063</name_ua>
+<name_ru>Веточка с жемчугом 72 см. 11063</name_ru>
+<description_ua>Декоративна гілочка з перлами 72 см, колір: білий. Матеріал - акрил, дріт.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
