@@ -550,7 +550,33 @@
 
 
 
+<offer id="RE04112" available="false">
+<price>399</price>
+<currencyId>UAH</currencyId>
+<categoryId>1035</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i77846670-c814e164bf48e18df7750f227c7b507d-1707762115732.jpg</picture>
+<vendor>DreamStan</vendor>
+<vendorCode>RE04112</vendorCode>
+<name>Жіночі галоші на хутрі ДП-17 хутро бордові Р.40</name>
+<name_ua>Жіночі галоші на хутрі ДП-17 хутро бордові Р.40</name_ua>
+<name_ru>Женские галоши на меху ГП-17 мех бордовые Р.40</name_ru>
+<description>Навіщо вам потрібні калоші? В першу чергу такий вид взуття створений для робіт у городі, саду і загалом по двору, природно багато хто в інших випадках використовують. Галоші Садові сурен чорний – це недорогий варіант чудової якості. Позиція розрахована на літній період, оскільки немає устілки або утеплення, але легко Ви можете додатково використовувати.</description>
+<description_ua>Навіщо вам потрібні калоші? В першу чергу такий вид взуття створений для робіт у городі, саду і загалом по двору, природно багато хто в інших випадках використовують. Галоші Садові сурен чорний – це недорогий варіант чудової якості. Позиція розрахована на літній період, оскільки немає устілки або утеплення, але легко Ви можете додатково використовувати.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Залишки">100.0</param>
+<param name="Мінімальна кількість при замовленні">1.0</param>
+<param name="Максимальна кількість при замовленні">0.0</param>
+<param name="Висота виробу">Низькі</param>
+<param name="Гарантія">14 днів</param>
+<param name="Додаткові характеристики;RU">Материал верха:  ПВХ 
 
+Материал подошвы:  ПВХ</param>
+<param name="Кількість вантажних місць">1</param>
+<param name="Матеріал підкладки">Гума</param>
+<param name="Розмір">40</param>
+<param name="Сезон">Демісезонний</param>
+<param name="Колір">Бордовий</param>
+</offer>
 
 
 
@@ -1516,7 +1542,7 @@
 </offer>
 
 
-<offer id="EA02065" available="false" in_stock="false">
+<offer id="EA02065" available="false">
 <price>418</price>
 <currencyId>UAH</currencyId>
 <categoryId>1030</categoryId>
@@ -2360,7 +2386,7 @@
 
 
 
-<offer id="RE02610" available="false" in_stock="false">
+<offer id="RE02610" available="false">
 <price>974</price>
 <currencyId>UAH</currencyId>
 <categoryId>1030</categoryId>
@@ -3146,7 +3172,7 @@
 
 
 
-<offer id="DE11391" available="false" in_stock="false">
+<offer id="DE11391" available="false">
 <price>2736</price>
 <currencyId>UAH</currencyId>
 <categoryId>1090</categoryId>
@@ -3302,7 +3328,7 @@
 <param name="Колір">Сірий</param>
 <param name="Ширина в упаковці (см)">10</param>
 </offer>
-<offer id="R5003-brown" available="false" in_stock="false">
+<offer id="R5003-brown" available="false">
 <price>448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1239</categoryId>
@@ -3531,7 +3557,7 @@
 
 
 
-<offer id="dm210-XL" available="false" in_stock="false">
+<offer id="dm210-XL" available="false">
 <price>868</price>
 <currencyId>UAH</currencyId>
 <categoryId>1015</categoryId>
@@ -5232,7 +5258,7 @@
 
 
 
-<offer id="1250-07" available="false" in_stock="false">
+<offer id="1250-07" available="false">
 <price>1048</price>
 <currencyId>UAH</currencyId>
 <categoryId>1188</categoryId>
@@ -5622,7 +5648,7 @@
 
 
 
-<offer id="OS00912" available="false" in_stock="false">
+<offer id="OS00912" available="false">
 <price>225</price>
 <currencyId>UAH</currencyId>
 <categoryId>1337</categoryId>
@@ -6190,7 +6216,35 @@
 
 
 
-
+<offer id="ГП-16-43" available="false">
+<price>430</price>
+<currencyId>UAH</currencyId>
+<categoryId>1007</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i135125414-5b8a8b62e7de86455671ffa44aa96a0c-1779195887533.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i135125414-f6751dbafa48434e3a38ad84c0311973-1779196012428.jpg</picture>
+<vendor>DreamStan</vendor>
+<vendorCode>ГП-16-43</vendorCode>
+<name>Чоловічі калоші на хутрі без задника ГП-16 Чорний 43 р</name>
+<name_ua>Чоловічі калоші на хутрі без задника ГП-16 Чорний 43 р</name_ua>
+<name_ru>Мужские галоши на меху без задника ГП-16 Чорний 43 р</name_ru>
+<description>Галоши&amp;nbsp; хутро виготовлені з пінки ЕВА, Взуття з матеріалу ЕВА забезпечує ногам сухість і комфорт, вирізняється підвищеною міцністю та має чудовий вигляд. Крім водонепроникності, моделі цієї серії мають невелику вагу та вирізняються різноманітністю варіантів виготовлення, а отже, підходять до всіх випадків життя. Взуття EVA призначене для сирої холодної погоди та може використовуватися як у зимову пору, так і у весняно-осінній період.</description>
+<description_ua>Галоши&amp;nbsp; хутро виготовлені з пінки ЕВА, Взуття з матеріалу ЕВА забезпечує ногам сухість і комфорт, вирізняється підвищеною міцністю та має чудовий вигляд. Крім водонепроникності, моделі цієї серії мають невелику вагу та вирізняються різноманітністю варіантів виготовлення, а отже, підходять до всіх випадків життя. Взуття EVA призначене для сирої холодної погоди та може використовуватися як у зимову пору, так і у весняно-осінній період.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Залишки">1.0</param>
+<param name="Мінімальна кількість при замовленні">1.0</param>
+<param name="Максимальна кількість при замовленні">0.0</param>
+<param name="Вага в упаковці, кг">0,3</param>
+<param name="Висота в упаковці (см)">11</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Глибина в упаковці (см)">11</param>
+<param name="Кількість вантажних місць">1</param>
+<param name="Матеріал підкладки">Хутро / Вовна</param>
+<param name="Матеріал підошви">EVA (етиленвінілоцетат)</param>
+<param name="Розмір">43</param>
+<param name="Сarryover">N/D</param>
+<param name="Колір">Чорний</param>
+<param name="Ширина в упаковці (см)">11</param>
+</offer>
 
 
 
@@ -6706,7 +6760,7 @@
 <param name="Колір">Золотистий</param>
 <param name="Ширина в упаковці (см)">12</param>
 </offer>
-<offer id="IT00172" available="false" in_stock="false">
+<offer id="IT00172" available="false">
 <price>375</price>
 <currencyId>UAH</currencyId>
 <categoryId>1036</categoryId>
@@ -6895,7 +6949,7 @@
 
 
 
-<offer id="EA02138" available="false" in_stock="false">
+<offer id="EA02138" available="false">
 <price>1623</price>
 <currencyId>UAH</currencyId>
 <categoryId>1041</categoryId>
@@ -9008,7 +9062,7 @@
 
 
 
-<offer id="5108-025" available="false" in_stock="false">
+<offer id="5108-025" available="false">
 <price>196</price>
 <currencyId>UAH</currencyId>
 <categoryId>1311</categoryId>
@@ -10273,7 +10327,7 @@
 
 
 
-<offer id="EA04752" available="false" in_stock="false">
+<offer id="EA04752" available="false">
 <price>620</price>
 <currencyId>UAH</currencyId>
 <categoryId>1357</categoryId>
@@ -10380,7 +10434,7 @@
 
 
 
-<offer id="EA04918" available="false" in_stock="false">
+<offer id="EA04918" available="false">
 <price>608</price>
 <currencyId>UAH</currencyId>
 <categoryId>1239</categoryId>
@@ -10440,7 +10494,7 @@
 
 
 
-<offer id="EA04592" available="false" in_stock="false">
+<offer id="EA04592" available="false">
 <price>3645</price>
 <currencyId>UAH</currencyId>
 <categoryId>1188</categoryId>
