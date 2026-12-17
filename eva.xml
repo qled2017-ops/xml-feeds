@@ -6916,20 +6916,7 @@ _x000D_
 <param name="Гарантія">14 днів</param>
 <param name="Кількість вантажних місць">1</param>
 </offer>
-<offer id="OK03584" available="true">
-<price>918</price>
-<currencyId>UAH</currencyId>
-<categoryId>100942.0</categoryId>
-<picture>https://bonadi.com.ua/img/goods/dishes_collection/oneplate/988_127.jpg</picture>
-<vendor>BonaDi</vendor>
-<vendorCode>OK03584</vendorCode>
-<name_ua>Блюдо порцелянове рельєфна 36 см білий 988-127</name_ua>
-<description>Блюдо порцелянове рельєфна 36 см білий</description>
-<description_ua>Блюдо порцелянове рельєфна 36 см білий</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Гарантія">14 днів</param>
-<param name="Кількість вантажних місць">1</param>
-</offer>
+
 <offer id="OK03866" available="true">
 <price>1032</price>
 <currencyId>UAH</currencyId>
