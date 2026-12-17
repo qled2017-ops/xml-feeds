@@ -30645,23 +30645,7 @@ USB-кабель заряджання;
 <param name="Колір">Бежевий з білим</param>
 <param name="Ширина в упаковці (см)">30</param>
 </offer>
-<offer id="RE01763" available="true" in_stock="true">
-<price>268</price>
-<currencyId>UAH</currencyId>
-<categoryId>1173</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70248265-da0470b6dd772bb05b90ab59e3326d7e-1732101088779.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70248265-c1fad99014a193c16503180d31d1bbe7.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70248265-fe9a89ab9f34e73e4939db9350984ae9-1732101088369.jpg</picture>
-<vendor>Elisey</vendor>
-<vendorCode>RE01763</vendorCode>
-<name>Набір (3 шт) ялинкових скляних іграшок Куля 8 см (005NB)</name>
-<name_ua>Набір (3 шт) ялинкових скляних іграшок Куля 8 см (005NB)</name_ua>
-<name_ru>Набор (3 шт) елочных стеклянных игрушек Шар 8 см (005NB)</name_ru>
-<description>Скляні іграшки є невід'ємним атрибутом новорічних свят. Елегантні та естетичні кулі цієї колекції виготовлені зі скла, прикрашені додатковими матеріалами. Іграшки нададуть елегантності та вишуканості декору інтер'єру, а також подарують святковий настрій. Ялинкова іграшка «Куля» 8см ідеальний подарунок для ваших рідних і близьких.</description>
-<description_ua>Скляні іграшки є невід'ємним атрибутом новорічних свят. Елегантні та естетичні кулі цієї колекції виготовлені зі скла, прикрашені додатковими матеріалами. Іграшки нададуть елегантності та вишуканості декору інтер'єру, а також подарують святковий настрій. Ялинкова іграшка «Куля» 8см ідеальний подарунок для ваших рідних і близьких.</description_ua>
-<quantity_in_stock>3</quantity_in_stock>
-<param name="Гарантія">14 днів</param>
-</offer>
+
 <offer id="931-184-3" available="true" in_stock="true">
 <price>524</price>
 <currencyId>UAH</currencyId>
@@ -65156,37 +65140,7 @@ SL1.5 / SL2.0 / SL2.5 / SL3.0 / H1.5 / H2.0
 <param name="Країна-виробник товару">Китай</param>
 <param name="Колір">Чорний;Червоний</param>
 </offer>
-<offer id="OK03707" available="true" in_stock="true">
-<price>504</price>
-<currencyId>UAH</currencyId>
-<categoryId>1052</categoryId>
-<picture>https://protovar.com.ua/img/el_n4baaee62c97411ee8a17002590e9c1ad.webp</picture>
-<vendor>Elisey</vendor>
-<vendorCode>OK03707</vendorCode>
-<name>Чарка Сангріта 130 мл 6 шт. (9057-005)</name>
-<name_ua>Чарка Сангріта 130 мл 6 шт. (9057-005)</name_ua>
-<name_ru>Рюмка Сангрита 130 мл 6 шт. (9057-005)</name_ru>
-<description>Об'єм чарок - 130 мл, висота - 10 см. Чарки запаковані в крафтову коробку. В наборі 6 чарок. Вишукані чарки - це чудовий подарунок для людей, які цінують елегантність у сервіруванні. Цей набір чарок можна подарувати як для чоловіків, так і для жінок, які цінують якісні та стильні предмети в інтер'єрі. Будучи частиною інтер'єру, ці чарки додадуть шарму та естетики будь-якому заходу. Їх можна використовувати для подачі та насолоди улюбленими міцними напоями.</description>
-<description_ua>Об'єм чарок - 130 мл, висота - 10 см. Чарки запаковані в крафтову коробку. В наборі 6 чарок. Вишукані чарки - це чудовий подарунок для людей, які цінують елегантність у сервіруванні. Цей набір чарок можна подарувати як для чоловіків, так і для жінок, які цінують якісні та стильні предмети в інтер'єрі. Будучи частиною інтер'єру, ці чарки додадуть шарму та естетики будь-якому заходу. Їх можна використовувати для подачі та насолоди улюбленими міцними напоями.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">100.0</param>
-<param name="Мінімальна кількість при замовленні">1.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Висота">100 мм</param>
-<param name="Декорування">Однотонні моделі</param>
-<param name="Дизайн">Для неї;Для нього</param>
-<param name="Використання">Для домашнього використання</param>
-<param name="Кількість вантажних місць">1</param>
-<param name="Кількість в упаковці">6</param>
-<param name="Матеріал">Стекло</param>
-<param name="Призначення">Горілка</param>
-<param name="Об'єм, мл">130</param>
-<param name="Країна-виробник товару">Китай</param>
-<param name="Тип">Чарки</param>
-<param name="Тип поставки">Набір</param>
-<param name="Форма">Круглі</param>
-<param name="Колір">Прозрачный</param>
-</offer>
+
 <offer id="MN00000106" available="true" in_stock="true">
 <price>921</price>
 <currencyId>UAH</currencyId>
@@ -77167,34 +77121,7 @@ USB Type-C
 <param name="Колір">Мідний</param>
 <param name="Ширина в упаковці (см)">5</param>
 </offer>
-<offer id="NN000387" available="true" in_stock="true">
-<price>502</price>
-<currencyId>UAH</currencyId>
-<categoryId>1329</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i110685091-16bf6205e7449b39643c7384ff8bb9cb-1753169920044.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i110685091-582e31ec24e1ea1bdabac193ad8a295e-1753169919814.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i110685091-f1cca709cb7a86e2726c1b796520e0e2-1753169919901.jpg</picture>
-<vendor>Stenson</vendor>
-<vendorCode>NN000387</vendorCode>
-<name>Килимок-масажер для ніг USB акупунктурний EMS 32*14*0.3см R100148</name>
-<name_ua>Килимок-масажер для ніг USB акупунктурний EMS 32*14*0.3см R100148</name_ua>
-<name_ru>Коврик-массажер для ног USB акупунктурный EMS 32*14*0.3см R100148</name_ru>
-<description>Акупунктурний килимок-масажер для ніг з USB живленням — ефективний засіб для зняття втоми, покращення кровообігу та розслаблення стоп. Завдяки стимуляції біологічно активних точок, масаж сприяє загальному оздоровленню. Компактний, легкий, працює від USB — ідеально для використання вдома, в офісі чи у подорожі.</description>
-<description_ua>Акупунктурний килимок-масажер для ніг з USB живленням — ефективний засіб для зняття втоми, покращення кровообігу та розслаблення стоп. Завдяки стимуляції біологічно активних точок, масаж сприяє загальному оздоровленню. Компактний, легкий, працює від USB — ідеально для використання вдома, в офісі чи у подорожі.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">100.0</param>
-<param name="Мінімальна кількість при замовленні">1.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Вид масажера">Масажний килимок, матрац</param>
-<param name="Гарантія">14 днів</param>
-<param name="Матеріал;RU">Экокожа, пластик, металл</param>
-<param name="Матеріал">Екошкіра, пластик, метал</param>
-<param name="Обрешітка">N/D</param>
-<param name="Живлення">Мережа;Акумулятор</param>
-<param name="Розмір">32*14*0.3см</param>
-<param name="Країна-виробник товару">Китай</param>
-<param name="Колір">Чорний</param>
-</offer>
+
 <offer id="EE00524" available="true" in_stock="true">
 <price>1198</price>
 <currencyId>UAH</currencyId>
@@ -89342,35 +89269,7 @@ USB Type-C
 <param name="Тип">Боді-гольфи</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="Боді на замочку Every-Чорний" available="true" in_stock="true">
-<price>855</price>
-<currencyId>UAH</currencyId>
-<categoryId>1353</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127061023-6af0c48f92a1ac2b3854c3a6d21ac99e-1771594327025.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127061023-8e8daf89166b411846d4219ad43ed5c1-1771594328181.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i127061023-ac370507cce1909e50d0472f79c39554-1771594329413.jpg</picture>
-<vendor>Без бренду</vendor>
-<vendorCode>Боді на замочку Every-Чор</vendorCode>
-<name>Жіноче боді Every в рубчик на блискавці, з довгим рукавом Розмір 42–46 Чорне</name>
-<name_ua>Жіноче боді Every в рубчик на блискавці, з довгим рукавом Розмір 42–46 Чорне</name_ua>
-<name_ru>Женское боди Every в рубчик на молнии с длинным рукавом Размер 42–46 Черное</name_ru>
-<description>Боді Every — базова та універсальна модель у стильному рубчику. Завдяки приталеному крою красиво підкреслює силует і легко комбінується з джинсами, спідницями або костюмами. Модель має довгий рукав та акуратну блискавку спереду, що додає сучасного акценту та дозволяє регулювати глибину вирізу. М’яка еластична тканина приємна до тіла, добре тягнеться та комфортно сідає по фігурі. Ідеальний варіант для створення базових образів у будь-яку пору року.</description>
-<description_ua>Боді Every — базова та універсальна модель у стильному рубчику. Завдяки приталеному крою красиво підкреслює силует і легко комбінується з джинсами, спідницями або костюмами. Модель має довгий рукав та акуратну блискавку спереду, що додає сучасного акценту та дозволяє регулювати глибину вирізу. М’яка еластична тканина приємна до тіла, добре тягнеться та комфортно сідає по фігурі. Ідеальний варіант для створення базових образів у будь-яку пору року.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">100.0</param>
-<param name="Мінімальна кількість при замовленні">1.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Довжина рукава">З довгими рукавами</param>
-<param name="Застібка">Блискавка</param>
-<param name="Матеріал">Бавовна;Поліестер</param>
-<param name="Модель">В рубчик</param>
-<param name="Принт">Однотонний</param>
-<param name="Розмір">42-46</param>
-<param name="Сarryover">N/D</param>
-<param name="Країна-виробник товару">Китай</param>
-<param name="Тип">Боді-гольфи</param>
-<param name="Колір">Чорний</param>
-</offer>
+
 <offer id="Trusty Cane" available="true" in_stock="true">
 <price>974</price>
 <currencyId>UAH</currencyId>
@@ -92786,7 +92685,35 @@ USB Type-C
 <param name="Колір">Зеленый</param>
 <param name="Ширина в упаковці (см)">15</param>
 </offer>
-
+<offer id="OK03584" available="true" in_stock="true">
+<price>918</price>
+<currencyId>UAH</currencyId>
+<categoryId>1040</categoryId>
+<picture>https://bonadi.com.ua/img/goods/dishes_collection/oneplate/988_127.jpg</picture>
+<vendor>BonaDi</vendor>
+<vendorCode>OK03584</vendorCode>
+<name>Блюдо порцелянове рельєфна 36 см білий 988-127</name>
+<name_ua>Блюдо порцелянове рельєфна 36 см білий 988-127</name_ua>
+<name_ru>Блюдо фарфоровое рельефное 36 см белый 988-127</name_ru>
+<description>Блюдо порцелянове рельєфна 36 см білий&amp;nbsp;</description>
+<description_ua>Блюдо порцелянове рельєфна 36 см білий&amp;nbsp;</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Залишки">100.0</param>
+<param name="Мінімальна кількість при замовленні">1.0</param>
+<param name="Максимальна кількість при замовленні">0.0</param>
+<param name="Декорування">Однотонні моделі</param>
+<param name="Діаметр">Ø 36 см</param>
+<param name="Дизайн">Для неї;Для нього</param>
+<param name="Кількість вантажних місць">1</param>
+<param name="Кількість в упаковці">1</param>
+<param name="Матеріал">Фарфор (порцеляна)</param>
+<param name="Можна мити в посудомийній машині">Так</param>
+<param name="Основний колір">Білий</param>
+<param name="Країна-виробник товару">Китай</param>
+<param name="Тип">Блюдо</param>
+<param name="Тип поставки">Один предмет</param>
+<param name="Форма">Прямокутна</param>
+</offer>
 <offer id="RE02974" available="true" in_stock="true">
 <price>225</price>
 <currencyId>UAH</currencyId>
@@ -137356,30 +137283,7 @@ USB-кабель.</param>
 <param name="Тип підошви">Без підборів</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="UV-смехом605емблема-Чорний-39" available="true" in_stock="true">
-<price>492</price>
-<currencyId>UAH</currencyId>
-<categoryId>1035</categoryId>
-<picture>https://ukrvzuttia.com/image/cache/data-tovar-605-emblema-605-emblema-chernue-galoshi-750x750.jpg</picture>
-<picture>https://raw.githubusercontent.com/qled2017-ops/xml-feeds/refs/heads/main/images/ukrvzuttia/razmernaya-setka-galoshi-zhinocha.png</picture>
-<vendor>DreamStan</vendor>
-<vendorCode>UV-смехом605емблема-Чорни</vendorCode>
-<name>Жіночі галоші с мехом 605 емблема Чорний розмір 39</name>
-<name_ua>Жіночі галоші с мехом 605 емблема Чорний розмір 39</name_ua>
-<name_ru>Женские галоши с мехом 605 емблема Черный размер 39</name_ru>
-<description>Жіночі галоші с мехом 605 емблема — зручне та практичне взуття для дощової та слизької погоди. Еластичний матеріал не пропускає вологу, легка вага не обтяжує крок, рифлена підошва забезпечує надійне зчеплення з мокрою і слизькою поверхнею. Таке взуття незамінне в міжсезоння: його зручно вдягати поверх звичайного взуття або теплої шкарпетки, воно не сковує рухів і підходить на кожен день — для прогулянок, поїздок на дачу, роботи у дворі чи походу в магазин у негоду. Простий догляд: достатньо сполоснути водою та протерти насухо, галоші швидко сохнуть і не втрачають зовнішній вигляд навіть при частому використанні.</description>
-<description_ua>Жіночі галоші с мехом 605 емблема — зручне та практичне взуття для дощової та слизької погоди. Еластичний матеріал не пропускає вологу, легка вага не обтяжує крок, рифлена підошва забезпечує надійне зчеплення з мокрою і слизькою поверхнею. Таке взуття незамінне в міжсезоння: його зручно вдягати поверх звичайного взуття або теплої шкарпетки, воно не сковує рухів і підходить на кожен день — для прогулянок, поїздок на дачу, роботи у дворі чи походу в магазин у негоду. Простий догляд: достатньо сполоснути водою та протерти насухо, галоші швидко сохнуть і не втрачають зовнішній вигляд навіть при частому використанні.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">50.0</param>
-<param name="Мінімальна кількість при замовленні">1.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Гарантія">14 днів</param>
-<param name="Кількість вантажних місць">1</param>
-<param name="Матеріал підкладки">Штучне хутро</param>
-<param name="Розмір">39</param>
-<param name="Сезон">Зимовий;Демісезонний;Осінній;Весняний</param>
-<param name="Колір">Чорний</param>
-</offer>
+
 <offer id="UV-D-40-Шоколадний-37" available="true" in_stock="true">
 <price>575</price>
 <currencyId>UAH</currencyId>
