@@ -14860,7 +14860,20 @@ _x000D_
 
 
 
-
+<offer id="RI007697" available="true">
+<price>1096</price>
+<currencyId>UAH</currencyId>
+<categoryId>100943.0</categoryId>
+<picture>https://bonadi.com.ua/img/goods/dishes_collection/mugs/930_004.jpg</picture>
+<vendor>BonaDi</vendor>
+<vendorCode>RI007697</vendorCode>
+<name_ua>Кухоль порцеляновий 380 мл Premium Coffee 3 шт.  930-004</name_ua>
+<description>Кухоль порцеляновий 380 мл Premium Coffee 3 шт.</description>
+<description_ua>Кухоль порцеляновий 380 мл Premium Coffee 3 шт.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Гарантія">14 днів</param>
+<param name="Кількість вантажних місць">1</param>
+</offer>
 
 
 
