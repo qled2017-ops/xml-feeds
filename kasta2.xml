@@ -4907,7 +4907,19 @@
 
 
 
-
+<offer id="RE14475" available="true">
+<price>2050</price>
+<currencyId>UAH</currencyId>
+<categoryId>1030</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94383520-0846e34aee75b22ad058ae69997e3141-1733082505532.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94383520-f3b6f1043ec712bcf76057aefd9fd828-1733082505622.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE14475</vendorCode>
+<name_ua>Комплект зелених скляних склянок "Elise" 250 мл. 6 шт. 35776</name_ua>
+<name_ru>Комплект зеленых стеклянных стаканов "Elise" 250 мл. 6 шт. 35776</name_ru>
+<description_ua>Набір з 6 склянок для соку або води зеленого кольору.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 <offer id="OAN/202-20/SNT" available="true">
 <price>524</price>
