@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 18:16">
+<yml_catalog date="2026-12-18 13:43">
 <shop>
 <name>Prom feed</name>
 <company>Prom feed</company>
@@ -426,6 +426,7 @@
 <category id="1441">Шапки</category>
 <category id="1442">Абажури</category>
 <category id="1443">Скрині та сумки для інструментів</category>
+<category id="1444">Подарочные коробки</category>
 </categories>
 <offers>
 
@@ -1376,6 +1377,18 @@
 <param name="Країна-виробник товару">Китай</param>
 <param name="Трусики">Шорти</param>
 <param name="Колір">Красный</param>
+</offer>
+<offer id="95715Nwhite" available="false">
+<price>344</price>
+<currencyId>UAH</currencyId>
+<categoryId>1071</categoryId>
+<picture>https://protovar.com.ua/img/77186562.webp</picture>
+<vendor>INDENA</vendor>
+<vendorCode>95715Nwhite</vendorCode>
+<name>Жіночі трусы-шортики стрейчевые ТМ"indena" Арт.95715 M (44) Білий</name>
+<name_ua>Жіночі трусы-шортики стрейчевые ТМ"indena" Арт.95715 M (44) Білий</name_ua>
+<name_ru>Женские трусы-шортики стрейчевые ТМ«INDENA» Арт.95715 M (44) Белый</name_ru>
+<quantity_in_stock>0</quantity_in_stock>
 </offer>
 
 
@@ -2892,22 +2905,6 @@
 
 
 
-<offer id="RI000172" available="false">
-<price>584</price>
-<currencyId>UAH</currencyId>
-<categoryId>1089</categoryId>
-<picture>https://planeta-shop.com.ua/uploads/shop/products/origin/dd961482-72f0-11e9-a032-305a3a7701f3-00000000100.jpg</picture>
-<vendor>Без бренду</vendor>
-<vendorCode>RI000172</vendorCode>
-<name>Рукавичка для більярду SPOINT PREDATOR KS-0515 Червоний</name>
-<name_ua>Рукавичка для більярду SPOINT PREDATOR KS-0515 Червоний</name_ua>
-<name_ru>Перчатка для бильярда SPOINT PREDATOR KS-0515 Красный</name_ru>
-<description>Матеріал: нейлон, еластан. Розмір: безрозмірна. Фіксація: липучка. Колір: в асортименті, жовтий, жовто-фіолетовий, зелений-червоний, червоний, червоно-жовтогарячий. Призначення: для плавного ковзання кию без втрати точності. Стильна більярдна рукавичка KS-0515 від популярного бренду Predator у всьому світі. Забезпечує плавне ковзання кию по опорній руці в момент удару без необхідності використання крейди та тальку. Так, руки гравця залишаються чистими без шкоди точності. Рукавичка виготовлена з еластичного матеріалу на основі нейлону та еластану, тому вона підходить для спортсменів із різним розміром руки. При цьому вона облягає кисть як друга шкіра і не створює перешкод для плавного ковзання кию. Візуально вона являє собою трипалу рукавичку, яка закриває великий, вказівний та середній пальці, залишаючи безіменний та мізинець відкритими для забезпечення кращого упору. З боку долоні, ближче до ребра рукавичка оснащена протиковзкою накладкою, що запобігає прослизу опорної руки по сукні. Додаткову фіксацію на руці забезпечує застібка-липучка на манжеті. Купити рукавичку PREDATOR KS-0515 можна в інтернет-магазині «Планета Спорт» за доступною ціною, як оптом, так і в роздріб. Характеристики Вид Рукавички більярдні Комплектація 1 шт Країна виробник Китай</description>
-<description_ua>Матеріал: нейлон, еластан. Розмір: безрозмірна. Фіксація: липучка. Колір: в асортименті, жовтий, жовто-фіолетовий, зелений-червоний, червоний, червоно-жовтогарячий. Призначення: для плавного ковзання кию без втрати точності. Стильна більярдна рукавичка KS-0515 від популярного бренду Predator у всьому світі. Забезпечує плавне ковзання кию по опорній руці в момент удару без необхідності використання крейди та тальку. Так, руки гравця залишаються чистими без шкоди точності. Рукавичка виготовлена з еластичного матеріалу на основі нейлону та еластану, тому вона підходить для спортсменів із різним розміром руки. При цьому вона облягає кисть як друга шкіра і не створює перешкод для плавного ковзання кию. Візуально вона являє собою трипалу рукавичку, яка закриває великий, вказівний та середній пальці, залишаючи безіменний та мізинець відкритими для забезпечення кращого упору. З боку долоні, ближче до ребра рукавичка оснащена протиковзкою накладкою, що запобігає прослизу опорної руки по сукні. Додаткову фіксацію на руці забезпечує застібка-липучка на манжеті. Купити рукавичку PREDATOR KS-0515 можна в інтернет-магазині «Планета Спорт» за доступною ціною, як оптом, так і в роздріб. Характеристики Вид Рукавички більярдні Комплектація 1 шт Країна виробник Китай</description_ua>
-<quantity_in_stock>0</quantity_in_stock>
-<param name="Вид">Рукавичка</param>
-<param name="Колір">Червоний</param>
-</offer>
 
 
 
@@ -4156,7 +4153,6 @@
 
 
 
-
 <offer id="RI006860" available="false">
 <price>795</price>
 <currencyId>UAH</currencyId>
@@ -4407,7 +4403,6 @@
 <param name="Матеріал">Силікон</param>
 <param name="Колір">Червоний</param>
 </offer>
-
 
 
 
@@ -5171,7 +5166,20 @@
 
 
 
-
+<offer id="RI000684" available="false">
+<price>1794</price>
+<currencyId>UAH</currencyId>
+<categoryId>1114</categoryId>
+<picture>https://protovar.com.ua/img/81044544.webp</picture>
+<picture>https://protovar.com.ua/img/81044544_1.webp</picture>
+<picture>https://protovar.com.ua/img/81044544_2.webp</picture>
+<vendor>Без бренду</vendor>
+<vendorCode>RI000684</vendorCode>
+<name>Кофта спортивна на блискавці з капюшоном Lingo LD-6634 L Червоний</name>
+<name_ua>Кофта спортивна на блискавці з капюшоном Lingo LD-6634 L Червоний</name_ua>
+<name_ru>Кофта спортивная на молнии с капюшоном Lingo LD-6634 L Красный</name_ru>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -5751,7 +5759,6 @@
 
 
 
-
 <offer id="RI001272" available="false">
 <price>1857</price>
 <currencyId>UAH</currencyId>
@@ -5897,7 +5904,6 @@
 <param name="Країна-виробник товару">Китай</param>
 <param name="Колір">Черный</param>
 </offer>
-
 
 
 
@@ -6560,6 +6566,7 @@
 
 
 
+
 <offer id="OK04764" available="false">
 <price>344</price>
 <currencyId>UAH</currencyId>
@@ -6842,7 +6849,6 @@
 <param name="Колір">Кремовий</param>
 <param name="Ширина в упаковці (см)">20</param>
 </offer>
-
 
 
 
@@ -8084,6 +8090,7 @@
 
 
 
+
 <offer id="OK01191" available="false">
 <price>381</price>
 <currencyId>UAH</currencyId>
@@ -8190,7 +8197,20 @@
 
 
 
-
+<offer id="RI000679" available="false">
+<price>1468</price>
+<currencyId>UAH</currencyId>
+<categoryId>1114</categoryId>
+<picture>https://protovar.com.ua/img/81042693.webp</picture>
+<picture>https://protovar.com.ua/img/81042693_1.webp</picture>
+<picture>https://protovar.com.ua/img/81042693_2.webp</picture>
+<vendor>Без бренду</vendor>
+<vendorCode>RI000679</vendorCode>
+<name>Кофта спортивна на блискавці з капюшоном Lingo LD-6634 L Чорний</name>
+<name_ua>Кофта спортивна на блискавці з капюшоном Lingo LD-6634 L Чорний</name_ua>
+<name_ru>Кофта спортивная на молнии с капюшоном Lingo LD-6634 L Черный</name_ru>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -8454,6 +8474,20 @@
 
 
 
+<offer id="OK05834" available="false">
+<price>524</price>
+<currencyId>UAH</currencyId>
+<categoryId>1224</categoryId>
+<picture>https://protovar.com.ua/img/88053016.webp</picture>
+<picture>https://protovar.com.ua/img/88053016_1.webp</picture>
+<picture>https://protovar.com.ua/img/88053016_2.webp</picture>
+<vendor>Без бренда</vendor>
+<vendorCode>OK05834</vendorCode>
+<name>Чоловічий гаманець світло-коричневий NB832-2</name>
+<name_ua>Чоловічий гаманець світло-коричневий NB832-2</name_ua>
+<name_ru>Мужской кошелек светло-коричневый NB832-2</name_ru>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 <offer id="RI005077" available="false">
 <price>448</price>
@@ -8993,6 +9027,7 @@
 
 
 
+
 <offer id="SA000809" available="false">
 <price>974</price>
 <currencyId>UAH</currencyId>
@@ -9337,7 +9372,6 @@
 
 
 
-
 <offer id="SA000754" available="false">
 <price>448</price>
 <currencyId>UAH</currencyId>
@@ -9361,7 +9395,6 @@
 <param name="Тип корпусу балона">Безшовний</param>
 <param name="Тип з'єднання">Різьбове</param>
 </offer>
-
 
 
 
