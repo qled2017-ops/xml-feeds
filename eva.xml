@@ -9502,7 +9502,7 @@ _x000D_
 
 
 <offer id="RE01863" available="true">
-<price>675</price>
+<price>878</price>
 <currencyId>UAH</currencyId>
 <categoryId>112260.0</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70376323-4c482900983f1655b5cd1bf00a586d83.jpg</picture>
@@ -18919,7 +18919,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 <offer id="EA02106" available="true">
-<price>315</price>
+<price>410</price>
 <currencyId>UAH</currencyId>
 <categoryId>1075</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123335908-9b95a6649f981d524417ad32f3a5a0b6-1766520211390.jpg</picture>
@@ -20860,19 +20860,7 @@ _x000D_
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 
-<offer id="OK08834" available="true">
-<price>982</price>
-<currencyId>UAH</currencyId>
-<categoryId>1075</categoryId>
-<picture>https://elisey.ua/files/products/nef67bdef9db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
-<picture>https://elisey.ua/files/products/nef67bdf09db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
-<vendor>Elisey</vendor>
-<vendorCode>OK08834</vendorCode>
-<name_ua>Набір ялинкових іграшок Сніжна симфонія 52 шт (9125-018)</name_ua>
-<name_ru>Набор елочных игрушек Снежная симфония 52 шт (9125-018)</name_ru>
-<description_ua>Ширина та висота коробки - 24,8 см. Цей набір включає 52 різноманітні пластикові іграшки різних розмірів (від 3 до 6 см), що ідеально підходять для створення яскравої та гармонійної декорації ялинки. У наборі представлені кулі, зірки, серця та інші тематичні форми в різних кольорах, що додають святкової магії. Різноманітність форм і розмірів дозволяє створювати багатошарові композиції. Економія часу та коштів, адже всі необхідні прикраси в одному наборі. Такий набір допоможе створити неповторну святкову атмосферу, додаючи блиск і чарівність вашій ялинці.</description_ua>
-<quantity_in_stock>0</quantity_in_stock>
-</offer>
+
 
 
 
@@ -24316,7 +24304,18 @@ _x000D_
 </offer>
 
 
-
+<offer id="RE02950" available="true">
+<price>117</price>
+<currencyId>UAH</currencyId>
+<categoryId>1075</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i72032500-0726bb6ba49bb44b0a5cc7992bed7f4b.jpg</picture>
+<vendor>BonaDi</vendor>
+<vendorCode>RE02950</vendorCode>
+<name_ua>Декоративна керамічна підвіска Серце BonaDi Білий (720-152)</name_ua>
+<name_ru>Декоративная керамическая подвеска Сердце BonaDi Белый (720-152)</name_ru>
+<description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.&amp;nbsp;</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -24739,7 +24738,18 @@ _x000D_
 
 
 
-
+<offer id="RE13360" available="true">
+<price>246</price>
+<currencyId>UAH</currencyId>
+<categoryId>1075</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i93029342-2ddac2068a568d0501e284360a64f452-1730640918470.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE13360</vendorCode>
+<name_ua>Новорічна підвіска Flora Шишка 8 см. срібна 11902</name_ua>
+<name_ru>Новогодняя подвеска Flora Шишка 8 см. серебряная 11902</name_ru>
+<description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -28044,7 +28054,18 @@ _x000D_
 <description_ua>Чашка має гарний дизайн та високу якість. Зберігає температуру тривалий час. Легка у догляді, не вбирає запахи та колір. Стане чудовою ідеєю для подарунка. Матеріал: Порцеляна.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-
+<offer id="311-111-Black" available="true">
+<price>778</price>
+<currencyId>UAH</currencyId>
+<categoryId>1066</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i89768833-36bec2b148637723165ed9d633a7d980-1725709480167.jpg</picture>
+<vendor>BonaDi</vendor>
+<vendorCode>311-111-Black</vendorCode>
+<name_ua>Порцелянова чашка 510 мл Marble Face Чорна</name_ua>
+<name_ru>Фарфоровая чашка 510 мл Marble Face Черная</name_ru>
+<description_ua>Чашка має гарний дизайн та високу якість. Зберігає температуру тривалий час. Легка у догляді, не вбирає запахи та колір. Стане чудовою ідеєю для подарунка. Матеріал: Порцеляна.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -28119,7 +28140,18 @@ _x000D_
 
 
 
-
+<offer id="RE14679" available="true">
+<price>778</price>
+<currencyId>UAH</currencyId>
+<categoryId>1066</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94752724-d4f12b4dbc66f01def20a928e7b77ce7-1733668696952.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE14679</vendorCode>
+<name_ua>Чашка фарфорова Flora Marble Face 510 мл. 33320</name_ua>
+<name_ru>Чашка фарфоровая Flora Marble Face 510 мл. 33320</name_ru>
+<description_ua>Чашка фарфорова Marble Face відмінно підійде для вашої кухні, а також стане невеликим подарунком для дорогих Вам людей.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 <offer id="RE14691" available="true">
@@ -44896,7 +44928,18 @@ _x000D_
 
 
 
-
+<offer id="RI0031957" available="true">
+<price>464</price>
+<currencyId>UAH</currencyId>
+<categoryId>1075</categoryId>
+<picture>https://bonadi.com.ua/img/goods/ny_collection/glass_toys/115_323.jpg</picture>
+<vendor>BonaDi</vendor>
+<vendorCode>RI0031957</vendorCode>
+<name_ua>Ялинкова прикраса Цукерка з бісером 11см, колір - прозорий з білим 115-323</name_ua>
+<name_ru>Елочное украшение Конфета с бисером 11см, цвет - прозрачный с белым 115-323</name_ru>
+<description_ua>Ялинкова прикраса Цукерка з бісером 11см, колір - прозорий з білим — ялинкова прикраса для новорічного декору. Матеріал: скло Колір: прозорий Розміри: 6*6*11см</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -44987,7 +45030,18 @@ _x000D_
 
 
 
-
+<offer id="RI0032037" available="true">
+<price>468</price>
+<currencyId>UAH</currencyId>
+<categoryId>1075</categoryId>
+<picture>https://bonadi.com.ua/img/goods/ny_collection/glass_toys/115_192.jpg</picture>
+<vendor>BonaDi</vendor>
+<vendorCode>RI0032037</vendorCode>
+<name_ua>Ялинкова прикраса Цукерка з цукровим покриттям, 13см 115-192</name_ua>
+<name_ru>Елочное украшение Конфета с сахарным покрытием, 13см 115-192</name_ru>
+<description_ua>Ялинкова прикраса Цукерка з цукровим покриттям, 13см — ялинкова прикраса для новорічного декору. Матеріал: скло Колір: різнобарвний Розміри: 6*12.5см</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -50540,7 +50594,18 @@ _x000D_
 
 
 
-
+<offer id="RI0033327" available="true">
+<price>526</price>
+<currencyId>UAH</currencyId>
+<categoryId>1066</categoryId>
+<picture>https://bonadi.com.ua/img/goods/dishes_collection/mugs/380_435.jpg</picture>
+<vendor>BonaDi</vendor>
+<vendorCode>RI0033327</vendorCode>
+<name_ua>Кухоль порцеляновий Веселі коти 450мл 380-435</name_ua>
+<name_ru>Кружка фарфоровая Веселые коты 450мл 380-435</name_ru>
+<description_ua>Кухоль порцеляновий Веселі коти 450мл — посуд для сервірування столу. Матеріал — порцеляна. Колір — чорний. Розмір: 450мл. Підходить для щоденного використання та святкового сервірування, а також як подарунок. Рекомендуємо зберігати у сухому місці та обережно поводитися з виробом.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 

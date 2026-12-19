@@ -2547,7 +2547,18 @@
 
 
 
-
+<offer id="RE13360" available="true">
+<price>246</price>
+<currencyId>UAH</currencyId>
+<categoryId>1066</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i93029342-2ddac2068a568d0501e284360a64f452-1730640918470.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE13360</vendorCode>
+<name_ua>Новорічна підвіска Flora Шишка 8 см. срібна 11902</name_ua>
+<name_ru>Новогодняя подвеска Flora Шишка 8 см. серебряная 11902</name_ru>
+<description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -5252,7 +5263,18 @@
 
 
 
-
+<offer id="RE14679" available="true">
+<price>778</price>
+<currencyId>UAH</currencyId>
+<categoryId>1030</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94752724-d4f12b4dbc66f01def20a928e7b77ce7-1733668696952.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE14679</vendorCode>
+<name_ua>Чашка фарфорова Flora Marble Face 510 мл. 33320</name_ua>
+<name_ru>Чашка фарфоровая Flora Marble Face 510 мл. 33320</name_ru>
+<description_ua>Чашка фарфорова Marble Face відмінно підійде для вашої кухні, а також стане невеликим подарунком для дорогих Вам людей.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 <offer id="RE14691" available="true">
