@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 08:36">
+<yml_catalog date="2026-12-20 07:03">
   <offers>
     <offer id="AM0016591" available="true">
       <price>1175</price>
@@ -31219,7 +31219,7 @@
     <offer id="AS00091" available="true">
       <price>272</price>
     </offer>
-    <offer id="RO00118" available="true">
+    <offer id="RO00118" available="false">
       <price>413</price>
     </offer>
     <offer id="RO00119" available="false">
@@ -34362,7 +34362,7 @@
     <offer id="KS00606" available="false">
       <price>288</price>
     </offer>
-    <offer id="KS00607" available="true">
+    <offer id="KS00607" available="false">
       <price>288</price>
     </offer>
     <offer id="KS00608" available="true">
@@ -38890,7 +38890,7 @@
     <offer id="RO00414" available="false">
       <price>278</price>
     </offer>
-    <offer id="KS01287" available="true">
+    <offer id="KS01287" available="false">
       <price>294</price>
     </offer>
     <offer id="RO00415" available="false">
@@ -39046,7 +39046,7 @@
     <offer id="RO00442" available="false">
       <price>278</price>
     </offer>
-    <offer id="RO00443" available="true">
+    <offer id="RO00443" available="false">
       <price>278</price>
     </offer>
     <offer id="RO00444" available="true">
@@ -39090,7 +39090,7 @@
     <offer id="RO00454" available="false">
       <price>278</price>
     </offer>
-    <offer id="RO00455" available="true">
+    <offer id="RO00455" available="false">
       <price>278</price>
     </offer>
     <offer id="RO00456" available="true">
@@ -42370,7 +42370,7 @@
     <offer id="RS00870" available="true">
       <price>615</price>
     </offer>
-    <offer id="RO00729" available="true">
+    <offer id="RO00729" available="false">
       <price>612</price>
     </offer>
     <offer id="RS00871" available="true">
@@ -43228,7 +43228,7 @@
     <offer id="LI000252" available="true">
       <price>317</price>
     </offer>
-    <offer id="RS00998" available="true">
+    <offer id="RS00998" available="false">
       <price>615</price>
     </offer>
     <offer id="RS00999" available="true">
@@ -90414,7 +90414,7 @@
       <price>479</price>
       <price_old>750</price_old>
     </offer>
-    <offer id="FFG000019" available="true">
+    <offer id="FFG000019" available="false">
       <price>449</price>
       <price_old>600</price_old>
     </offer>
