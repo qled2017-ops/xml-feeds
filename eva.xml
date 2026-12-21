@@ -18719,20 +18719,7 @@ _x000D_
 
 
 
-<offer id="OK08844" available="true">
-<price>255</price>
-<currencyId>UAH</currencyId>
-<categoryId>1075</categoryId>
-<picture>https://elisey.ua/files/products/nef67bdde9db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
-<picture>https://elisey.ua/files/products/nef67bddf9db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
-<picture>https://elisey.ua/files/products/nef67bde09db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
-<vendor>Elisey</vendor>
-<vendorCode>OK08844</vendorCode>
-<name_ua>Набір ялинкових іграшок Подарунки 6 шт 8 см (9125-002)</name_ua>
-<name_ru>Набор елочных игрушек Подарки 6 шт 8 см (9125-002)</name_ru>
-<description_ua>Набір ялинкових іграшок "Подарунки" включає 6 стильних прикрас діаметром 8 см, виготовлених із пластику. У наборі представлено три види текстур у насиченому червоному кольорі: матові, блискучі та глянцеві подарунки. Цей набір чудово підійде для створення стильного та гармонійного декору, вносячи в інтер’єр атмосферу затишку та різдвяного тепла.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
-</offer>
+
 
 
 
@@ -20751,19 +20738,7 @@ _x000D_
 <description_ua>Ширина коробки - 40,3 см, висота - 30,3 см. Цей набір ялинкових куль включає 12 пластикових прикрас діаметром 10 см, які додадуть вашій ялинці яскравості та чарівності. Кулі виконані в різних кольорах та з різноманітними текстурами, що дозволяє створити стильний та унікальний декор для будь-якого інтер’єру. Різнокольорові кулі з блискучими, матовими та глянцевими поверхнями, створюють ефект сяйва та святкового настрою. Підходять не лише для ялинки, а й для інших декоративних елементів у домі. Набір ялинкових куль стане ідеальним доповненням до святкового декору, створюючи теплу та магічну атмосферу Різдва та Нового Року.</description_ua>
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
-<offer id="OK08831" available="true">
-<price>1468</price>
-<currencyId>UAH</currencyId>
-<categoryId>1075</categoryId>
-<picture>https://elisey.ua/files/products/nef67bdf59db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
-<picture>https://elisey.ua/files/products/nef67bdf69db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
-<vendor>Elisey</vendor>
-<vendorCode>OK08831</vendorCode>
-<name_ua>Набір ялинкових куль Казкова ніч 12 шт 10 см (9125-021)</name_ua>
-<name_ru>Набор елочных шаров Сказочная ночь 12 шт 10 см (9125-021)</name_ru>
-<description_ua>Ширина коробки - 40,3 см, висота - 30,3 см. Цей набір ялинкових куль включає 12 пластикових прикрас діаметром 10 см, які додадуть вашій ялинці яскравості та чарівності. Кулі виконані в різних кольорах та з різноманітними текстурами, що дозволяє створити стильний та унікальний декор для будь-якого інтер’єру. Різнокольорові кулі з блискучими, матовими та глянцевими поверхнями, створюють ефект сяйва та святкового настрою. Підходять не лише для ялинки, а й для інших декоративних елементів у домі. Набір ялинкових куль стане ідеальним доповненням до святкового декору, створюючи теплу та магічну атмосферу Різдва та Нового Року.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
-</offer>
+
 <offer id="OK08832" available="true">
 <price>1468</price>
 <currencyId>UAH</currencyId>
@@ -24512,7 +24487,18 @@ _x000D_
 
 
 
-
+<offer id="RE13235" available="true">
+<price>156</price>
+<currencyId>UAH</currencyId>
+<categoryId>1075</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i92865112-e343759c5f395f4a748cdc44923e7b31-1730377463858.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE13235</vendorCode>
+<name_ua>Новорічна підвіска Flora Серце шампань 13017</name_ua>
+<name_ru>Новогодняя подвеска Flora Сердце шампань 13017</name_ru>
+<description_ua>Підвісні ялинкові іграшки - це унікальний декор для незабутніх зимових свят. Виберіть те, що вам більше до смаку, поновіть свою власну колекцію прикрас для ялинки, додайте трендові новинки та прикрасьте ялинку так, як вам підказує ваш внутрішній дизайнер, створіть свій власний новорічний настрій.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -27809,18 +27795,7 @@ _x000D_
 
 
 
-<offer id="RE03641" available="true">
-<price>294</price>
-<currencyId>UAH</currencyId>
-<categoryId>1066</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i75609697-7df659d9fbee961fb139ade98562eacd.jpg</picture>
-<vendor>Flora</vendor>
-<vendorCode>RE03641</vendorCode>
-<name_ua>Чашка порцелянова Flora Love 0,38 л (32422)</name_ua>
-<name_ru>Чашка фарфоровая Flora Love 0,38 л (32422)</name_ru>
-<description_ua>Порцелянова чашка надовго збереже напої гарячими і дозволить повною мірою насолодитися їх насиченим смаком та ароматом.&amp;nbsp;</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
-</offer>
+
 
 <offer id="AO927-227/1" available="true">
 <price>748</price>
