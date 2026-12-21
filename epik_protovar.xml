@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20 23:55">
+<yml_catalog date="2026-12-21 07:52">
   <offers>
     <offer id="MR05014" available="false">
       <price>2835</price>
@@ -1461,7 +1461,7 @@
     <offer id="MH-0207" available="true">
       <price>524</price>
     </offer>
-    <offer id="ПП-ВО2-В" available="true">
+    <offer id="ПП-ВО2-В" available="false">
       <price>108</price>
     </offer>
     <offer id="R17391" available="false">
@@ -213903,7 +213903,7 @@
     <offer id="RI0001983" available="true">
       <price>1493</price>
     </offer>
-    <offer id="RI0001984" available="true">
+    <offer id="RI0001984" available="false">
       <price>1493</price>
     </offer>
     <offer id="RI0001985" available="true">
