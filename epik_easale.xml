@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 07:53">
+<yml_catalog date="2026-12-22 07:26">
   <offers>
     <offer id="AM0016591" available="true">
       <price>1175</price>
@@ -14935,7 +14935,7 @@
     <offer id="RI0002968" available="false">
       <price>1595</price>
     </offer>
-    <offer id="RI0002969" available="true">
+    <offer id="RI0002969" available="false">
       <price>1595</price>
     </offer>
     <offer id="RI0002970" available="false">
@@ -26578,7 +26578,7 @@
     <offer id="M004951" available="false">
       <price>324</price>
     </offer>
-    <offer id="M004952" available="true">
+    <offer id="M004952" available="false">
       <price>324</price>
     </offer>
     <offer id="M004953" available="false">
@@ -42481,7 +42481,7 @@
     <offer id="RO00755" available="true">
       <price>668</price>
     </offer>
-    <offer id="AS00301" available="true">
+    <offer id="AS00301" available="false">
       <price>1727</price>
     </offer>
     <offer id="RO00756" available="true">
@@ -48438,7 +48438,7 @@
     <offer id="LI000437" available="true">
       <price>293</price>
     </offer>
-    <offer id="LI000438" available="true">
+    <offer id="LI000438" available="false">
       <price>219</price>
     </offer>
     <offer id="LI000439" available="true">
@@ -49875,7 +49875,7 @@
     <offer id="AS00599" available="true">
       <price>365</price>
     </offer>
-    <offer id="AS00600" available="true">
+    <offer id="AS00600" available="false">
       <price>702</price>
     </offer>
     <offer id="AS00601" available="false">
@@ -76009,7 +76009,7 @@
     <offer id="LI005484" available="true">
       <price>1097</price>
     </offer>
-    <offer id="LI005485" available="true">
+    <offer id="LI005485" available="false">
       <price>702</price>
     </offer>
     <offer id="LI005486" available="true">
