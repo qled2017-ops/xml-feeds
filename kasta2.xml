@@ -1985,7 +1985,18 @@
 <quantity_in_stock>100</quantity_in_stock>
 </offer>
 
-
+<offer id="RE02122" available="true">
+<price>141</price>
+<currencyId>UAH</currencyId>
+<categoryId>1066</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i70791732-2fff55f6b57c70d1685fa953f5c89028.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE02122</vendorCode>
+<name_ua>Підвіска новорічна Flora Ключик Золотой (11347)</name_ua>
+<name_ru>Подвеска новогодняя Flora Ключик Золотой (11347)</name_ru>
+<description_ua>Новий рік — довгоочікуване зимове свято, оточене приємними клопотами та відчуттям казки. Кожна, навіть найнезначніша деталь є невід'ємною частиною майбутнього торжества. Порадуйте друзів, колег, рідних та близьких, подарувавши їм шматочок зимового чарівництва. Наповніть новорічний інтер'єр легкістю та чарівництвом! Новорічні кулі створять святковий настрій. Вони перетворять ялинку або стануть чудовим окремим декором.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 <offer id="RE02134" available="true">
 <price>158</price>
 <currencyId>UAH</currencyId>
