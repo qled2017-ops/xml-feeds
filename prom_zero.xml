@@ -3084,7 +3084,37 @@
 
 
 
-
+<offer id="V000128" available="false" in_stock="false">
+<price>344</price>
+<currencyId>UAH</currencyId>
+<categoryId>1033</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/37258/item/original/i97575363-1acc7cd38bf196f281b778a8ba2346eb-1737705458033.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/37258/item/original/i97575363-911febeee1a6ea6320a17863e14d6e4a-1737705458192.jpg</picture>
+<vendor>LUMINARC</vendor>
+<vendorCode>V000128</vendorCode>
+<name>Кружка/чашка 380 мл LUMINARC (L3238 NORDIC)</name>
+<name_ua>Кружка/чашка 380 мл LUMINARC (L3238 NORDIC)</name_ua>
+<description>стійкість до пошкоджень при щоденному використанні; виготовлено із загартованого скла - найгігієнічнішого матеріалу; витримує перепади температури до 130 °С, що дозволяє використовувати посуд у мікрохвильовій печі; можна використовувати в посудомийній машині</description>
+<description_ua>стійкість до пошкоджень при щоденному використанні; виготовлено із загартованого скла - найгігієнічнішого матеріалу; витримує перепади температури до 130 °С, що дозволяє використовувати посуд у мікрохвильовій печі; можна використовувати в посудомийній машині</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Залишки">100.0</param>
+<param name="Мінімальна кількість при замовленні">1.0</param>
+<param name="Максимальна кількість при замовленні">0.0</param>
+<param name="Вид">Чайна</param>
+<param name="Гарантія">14 днів</param>
+<param name="Використання">Для барів і ресторанів;Для домашнього використання;Для подарунків;Для кави</param>
+<param name="Кількість вантажних місць">1</param>
+<param name="Кількість в упаковці">1</param>
+<param name="Комплектація;RU">Кружка/чашка LUMINARC</param>
+<param name="Комплектація">Кружка/чашка LUMINARC</param>
+<param name="Матеріал">Ударостійке скло</param>
+<param name="Можна мити в посудомийній машині">Так</param>
+<param name="Об'єм, мл">380</param>
+<param name="Основний колір">Прозорий</param>
+<param name="Особливості">Ударостійкі;Термостійкі;Можна використовувати в мікрохвильовій печі</param>
+<param name="Країна-виробник товару">Китай</param>
+<param name="Тип поставки">Один предмет</param>
+</offer>
 <offer id="OK00442" available="false">
 <price>424</price>
 <currencyId>UAH</currencyId>
@@ -4224,7 +4254,43 @@
 </offer>
 
 
-
+<offer id="EA02132" available="false" in_stock="false">
+<price>298</price>
+<currencyId>UAH</currencyId>
+<categoryId>1173</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123798654-3d9cfd85314b3b975c2793aebaaf8940-1767622663779.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123798654-be57b7163131784ddb6cc6161ff963a5-1767622663884.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123798654-4393266f91dd1bd1db62b71c5bbafc27-1767622664054.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123798654-cd35df25c586da246b4aff3410602884-1767622664224.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123798654-2a45251b2684f9b154dcdc968453b73d-1767622664389.jpg</picture>
+<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123798654-cf70b73a1ae165977ed8c52394d5d4a6-1767622685326.jpg</picture>
+<vendor>Elisey</vendor>
+<vendorCode>EA02132</vendorCode>
+<name>Набір із 12 новорічних іграшок "Карамельки", 6 см (6017-127)</name>
+<name_ua>Набір із 12 новорічних іграшок "Карамельки", 6 см (6017-127)</name_ua>
+<name_ru>Набор из 12 новогодних игрушек "Карамельки", 6 см (6017-127)</name_ru>
+<description>Яскравий набір новорічних іграшок "Карамельки" — 12 декоративних прикрас діаметром 6 см. Ідеально підходять для прикрашання ялинки, святкового інтер’єру або подарункових композицій. Кожна іграшка виготовлена з безпечних матеріалів, має насичені кольори та приємний глянсовий блиск, що створює справжню святкову атмосферу.</description>
+<description_ua>Яскравий набір новорічних іграшок "Карамельки" — 12 декоративних прикрас діаметром 6 см. Ідеально підходять для прикрашання ялинки, святкового інтер’єру або подарункових композицій. Кожна іграшка виготовлена з безпечних матеріалів, має насичені кольори та приємний глянсовий блиск, що створює справжню святкову атмосферу.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Залишки">100.0</param>
+<param name="Мінімальна кількість при замовленні">1.0</param>
+<param name="Максимальна кількість при замовленні">0.0</param>
+<param name="Вага в упаковці, кг">0.2</param>
+<param name="Вид">Набір іграшок</param>
+<param name="Висота в упаковці (см)">11</param>
+<param name="Гарантія">14 днів</param>
+<param name="Глибина в упаковці (см)">11</param>
+<param name="Додаткові характеристики;RU">Высота, см: 6</param>
+<param name="Додаткові характеристики">Висота, см: 6</param>
+<param name="Кількість вантажних місць">1</param>
+<param name="Кількість одиниць">12</param>
+<param name="Кріплення">На нитці</param>
+<param name="Матеріал">Скло</param>
+<param name="Обрешітка">N/D</param>
+<param name="Країна-виробник товару">Китай</param>
+<param name="Колір">Рожевий</param>
+<param name="Ширина в упаковці (см)">12</param>
+</offer>
 
 
 
@@ -9241,7 +9307,31 @@
 
 
 
-
+<offer id="RE14741" available="false" in_stock="false">
+<price>480</price>
+<currencyId>UAH</currencyId>
+<categoryId>1359</categoryId>
+<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i94804883-41cd83622b9f39ec4a6db56ddb4c4d43-1733815621142.jpg</picture>
+<vendor>Flora</vendor>
+<vendorCode>RE14741</vendorCode>
+<name>Аромалампа керамічна Flora бежева 45641</name>
+<name_ua>Аромалампа керамічна Flora бежева 45641</name_ua>
+<name_ru>Аромалампа керамическая Flora бежевая 45641</name_ru>
+<description>Аромалампи керамічна є прекрасним інструментом для проведення ароматерапії і ароматизації приміщення.</description>
+<description_ua>Аромалампи керамічна є прекрасним інструментом для проведення ароматерапії і ароматизації приміщення.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Залишки">100.0</param>
+<param name="Мінімальна кількість при замовленні">1.0</param>
+<param name="Максимальна кількість при замовленні">0.0</param>
+<param name="Висота в упаковці (см)">9 см</param>
+<param name="Кількість в упаковці">1</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Наявність аромату">Без аромату</param>
+<param name="Країна-виробник товару">Китай</param>
+<param name="Тип">Ароматичні набори</param>
+<param name="Колір">Бежевий</param>
+<param name="Ширина в упаковці (см)">8.5 см</param>
+</offer>
 
 
 
