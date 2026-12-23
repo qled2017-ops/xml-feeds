@@ -18708,7 +18708,20 @@ _x000D_
 
 
 
-
+<offer id="OK08844" available="true">
+<price>255</price>
+<currencyId>UAH</currencyId>
+<categoryId>1075</categoryId>
+<picture>https://elisey.ua/files/products/nef67bdde9db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
+<picture>https://elisey.ua/files/products/nef67bddf9db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
+<picture>https://elisey.ua/files/products/nef67bde09db311ef8a24002590e9c1ad.540x540w.jpeg</picture>
+<vendor>Elisey</vendor>
+<vendorCode>OK08844</vendorCode>
+<name_ua>Набір ялинкових іграшок Подарунки 6 шт 8 см (9125-002)</name_ua>
+<name_ru>Набор елочных игрушек Подарки 6 шт 8 см (9125-002)</name_ru>
+<description_ua>Набір ялинкових іграшок "Подарунки" включає 6 стильних прикрас діаметром 8 см, виготовлених із пластику. У наборі представлено три види текстур у насиченому червоному кольорі: матові, блискучі та глянцеві подарунки. Цей набір чудово підійде для створення стильного та гармонійного декору, вносячи в інтер’єр атмосферу затишку та різдвяного тепла.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -19170,19 +19183,7 @@ _x000D_
 
 
 
-<offer id="EA02133" available="true">
-<price>975</price>
-<currencyId>UAH</currencyId>
-<categoryId>1078</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123815032-f6d2006735f406807550a55f1df152bd-1767630752872.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i123815032-943f2b0aa171125a8fa14703ebe05ac9-1767630785796.jpg</picture>
-<vendor>Elisey</vendor>
-<vendorCode>EA02133</vendorCode>
-<name_ua>Сніжна куля "Санта і сніговик" (6016-039)</name_ua>
-<name_ru>Снежный шар "Санта и снеговик" (6016-039)</name_ru>
-<description_ua>Сніжна куля «Санта і сніговик» — святковий декоративний аксесуар, який наповнить дім атмосферою Нового року та Різдва. Усередині кулі зображена класична зимова композиція з Сантою та сніговиком, а після струшування з’являється ефект чарівного снігопаду. Виріб чудово підходить для новорічного декору, оформлення інтер’єру, вітрин магазинів, а також стане приємним подарунком для дітей і дорослих. Сніжна куля виготовлена з якісних матеріалів, має акуратне виконання та яскравий святковий дизайн.</description_ua>
-<quantity_in_stock>0</quantity_in_stock>
-</offer>
+
 
 
 
