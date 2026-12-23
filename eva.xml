@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-22 18:36">
+<yml_catalog date="2026-12-23 08:28">
 <shop>
 <name>EVA feed</name>
 <company>EVA feed</company>
@@ -24154,18 +24154,7 @@ _x000D_
 </offer>
 
 
-<offer id="RE02950" available="true">
-<price>117</price>
-<currencyId>UAH</currencyId>
-<categoryId>1075</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i72032500-0726bb6ba49bb44b0a5cc7992bed7f4b.jpg</picture>
-<vendor>BonaDi</vendor>
-<vendorCode>RE02950</vendorCode>
-<name_ua>Декоративна керамічна підвіска Серце BonaDi Білий (720-152)</name_ua>
-<name_ru>Декоративная керамическая подвеска Сердце BonaDi Белый (720-152)</name_ru>
-<description_ua>Новорічний декор є невід'ємним атрибутом зимових свят. Елегантний та естетичний декор додасть елегантності та вишуканості інтер'єру, а також подарує святковий настрій.&amp;nbsp;</description_ua>
-<quantity_in_stock>0</quantity_in_stock>
-</offer>
+
 
 
 
