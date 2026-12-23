@@ -128562,39 +128562,7 @@ USB-кабель.</param>
 
 
 
-<offer id="RI005184" available="true" in_stock="true">
-<price>568</price>
-<currencyId>UAH</currencyId>
-<categoryId>1030</categoryId>
-<picture>https://bonadi.com.ua/img/goods/ny_collection/plasic_balls/47_003.jpg</picture>
-<vendor>BonaDi</vendor>
-<vendorCode>RI005184</vendorCode>
-<name>Набір ялинкових куль 3 см  25 шт. іриска 47-003</name>
-<name_ua>Набір ялинкових куль 3 см  25 шт. іриска 47-003</name_ua>
-<name_ru>Набор елочных шаров 3 см 25 шт. ириска  47-003</name_ru>
-<description>Набір ялинкових куль 3 см, 25шт; колір - іриска, 10 шт - глянець, 10 шт - глітер, 5 шт - матовий.&amp;nbsp;Пластик.</description>
-<description_ua>Набір ялинкових куль 3 см, 25шт; колір - іриска, 10 шт - глянець, 10 шт - глітер, 5 шт - матовий.&amp;nbsp;Пластик.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">100.0</param>
-<param name="Мінімальна кількість при замовленні">1.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Вага в упаковці, кг">0,2</param>
-<param name="Вид">Набір іграшок</param>
-<param name="Висота в упаковці (см)">10</param>
-<param name="Гарантія">14 днів</param>
-<param name="Глибина в упаковці (см)">15</param>
-<param name="Кількість вантажних місць">1</param>
-<param name="Кількість одиниць для перерахунку">1</param>
-<param name="Кількість в упаковці">25</param>
-<param name="Кріплення">На нитці</param>
-<param name="Матеріал">Тканина</param>
-<param name="Обрешітка">N/D</param>
-<param name="Розміри (ШхВ)">3 см</param>
-<param name="Країна-виробник товару">Китай</param>
-<param name="Тип">Кулі</param>
-<param name="Колір">ириска</param>
-<param name="Ширина в упаковці (см)">20</param>
-</offer>
+
 <offer id="RI005379" available="true" in_stock="true">
 <price>598</price>
 <currencyId>UAH</currencyId>
@@ -137474,34 +137442,7 @@ USB-кабель.</param>
 <param name="Колір">Коричневий</param>
 <param name="Ширина в упаковці (см)">39</param>
 </offer>
-<offer id="DZ0000515" available="true" in_stock="true">
-<price>374</price>
-<currencyId>UAH</currencyId>
-<categoryId>1030</categoryId>
-<picture>https://decorize.com.ua/image/catalog/FABRYKA_DECORIZE/12.2025/4168_8.jpeg</picture>
-<vendor>Decorize</vendor>
-<vendorCode>DZ0000515</vendorCode>
-<name>Підвіска коза новорічна з льодяником 4168-8</name>
-<name_ua>Підвіска коза новорічна з льодяником 4168-8</name_ua>
-<name_ru>Подвеска коза новогодняя с леденцом 4168-8</name_ru>
-<description>Підвіска коза новорічна з льодяником — ялинкова прикраса, яка додасть новорічному дереву затишку та індивідуальності. Висота — 11 см, матеріал — дерево, колір — різнобарвний. Виріб власного виробництва Decorize, виготовлений в Україні. Іграшка має акуратну проробку деталей і петельку для підвішування — її зручно повісити на гілку ялинки, гірлянду, вінок або віконну раму. Підходить для класичного, скандинавського та еко-декору, добре поєднується з іншими дерев'яними та текстильними прикрасами. Гарний варіант невеликого подарунка колегам, друзям чи дітям. Після свят зберігайте у сухому місці в коробці — прикраса прослужить багато сезонів.</description>
-<description_ua>Підвіска коза новорічна з льодяником — ялинкова прикраса, яка додасть новорічному дереву затишку та індивідуальності. Висота — 11 см, матеріал — дерево, колір — різнобарвний. Виріб власного виробництва Decorize, виготовлений в Україні. Іграшка має акуратну проробку деталей і петельку для підвішування — її зручно повісити на гілку ялинки, гірлянду, вінок або віконну раму. Підходить для класичного, скандинавського та еко-декору, добре поєднується з іншими дерев'яними та текстильними прикрасами. Гарний варіант невеликого подарунка колегам, друзям чи дітям. Після свят зберігайте у сухому місці в коробці — прикраса прослужить багато сезонів.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">100.0</param>
-<param name="Мінімальна кількість при замовленні">0.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Вид">Одна іграшка</param>
-<param name="Висота">11</param>
-<param name="Гарантія">14 днів</param>
-<param name="Кількість вантажних місць">1</param>
-<param name="Кількість в упаковці">1</param>
-<param name="Кріплення">На нитці</param>
-<param name="Матеріал">Дерево</param>
-<param name="Подія">Новий рік</param>
-<param name="Країна-виробник товару">Україна</param>
-<param name="Тип">Тварини</param>
-<param name="Колір">Різнобарвний</param>
-</offer>
+
 <offer id="DZ0000513" available="true" in_stock="true">
 <price>374</price>
 <currencyId>UAH</currencyId>
