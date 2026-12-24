@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23 18:18">
+<yml_catalog date="2026-12-24 08:20">
 <shop>
 <name>Prom feed</name>
 <company>Prom feed</company>
@@ -3387,6 +3387,7 @@
 
 
 
+
 <offer id="RZ01858" available="false">
 <price>148</price>
 <currencyId>UAH</currencyId>
@@ -5724,7 +5725,6 @@
 
 
 
-
 <offer id="OK00389" available="false">
 <price>898</price>
 <currencyId>UAH</currencyId>
@@ -5773,6 +5773,8 @@
 <param name="Країна-виробник товару">Китай</param>
 <param name="Колір">Черный</param>
 </offer>
+
+
 
 
 
@@ -7102,7 +7104,6 @@
 <param name="Колір">Серый</param>
 <param name="Ширина в упаковці (см)">20</param>
 </offer>
-
 
 
 
@@ -9170,7 +9171,6 @@
 
 
 
-
 <offer id="SA000754" available="false">
 <price>448</price>
 <currencyId>UAH</currencyId>
@@ -9194,6 +9194,7 @@
 <param name="Тип корпусу балона">Безшовний</param>
 <param name="Тип з'єднання">Різьбове</param>
 </offer>
+
 
 
 
@@ -9264,6 +9265,20 @@
 <param name="Тип">Тварини</param>
 <param name="Колір">Зелений</param>
 </offer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
