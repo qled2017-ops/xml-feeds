@@ -106613,51 +106613,7 @@ USB Type-C
 <param name="Колір">Сірий</param>
 <keywords>рюкзаки, рюкзак спортивний жіночий, купити рюкзаки, рюкзаки недорого, рюкзаки Україна, рюкзаки сірий</keywords>
 </offer>
-<offer id="MN000004895" available="true" in_stock="true">
-<price>878</price>
-<currencyId>UAH</currencyId>
-<categoryId>1184</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i134962508-e063b816696ae6f6241088cb0d603b97-1778998777456.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i134962508-5a28b9172f5a4e0418766eac94eac48a-1778998779727.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i134962508-cb97517dc1ff811baa2b36e6c0850a51-1778998782086.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i134962508-7bc8035422ee8459b810186b0caaa2e8-1778998784356.jpg</picture>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i134962508-8ca91eb5e41aff7c6ef7dd9d3fad925a-1778998787711.jpg</picture>
-<vendor>Без бренду</vendor>
-<vendorCode>MN000004895</vendorCode>
-<name>Сумка большая вместительная женская на плече черная (w6239-5)</name>
-<name_ua>Сумка велика містка жіноча на плече чорна (w6239-5)</name_ua>
-<name_ru>Сумка большая вместительная женская на плече черная (w6239-5)</name_ru>
-<description><![CDATA[<h3>Сумка большая вместительная женская на плече черная (w6239-5)</h3><h4>Преимущества</h4><ul><li>Матеріал: Нейлон</li><li>С довгими ручками</li><li>Колір: Чёрный</li></ul><h4>Описание</h4><p>Матеріал: нейлонова тканина Сумка велика, містка на плече Розміри: висота 21 см, ширина 35 см, ширина бічна 12.5 см Призначення: для жінок Наявність бокових кишень Колір: чорна</p><h4>Характеристики</h4><ul><li><b>Додатково:</b> Наявність бокових кишень</li><li><b>Застёжка:</b> Змійка</li><li><b>Для кого:</b> Для жінок</li><li><b>Кількість відділень:</b> 2</li></ul><p>Гарантия 14 дней. Отправляем Новой почтой и Укрпочтой.</p>]]></description>
-<description_ua><![CDATA[<h3>Сумка велика містка жіноча на плече чорна (w6239-5)</h3><h4>Переваги</h4><ul><li>Матеріал: Нейлон</li><li>З довгими ручками</li><li>Колір: Чорний</li></ul><h4>Опис</h4><p>Матеріал: нейлонова тканина Сумка велика, містка на плече Розміри: висота 21 см, ширина 35 см, ширина бічна 12.5 см Призначення: для жінок Наявність бокових кишень Колір: чорна</p><h4>Характеристики</h4><ul><li><b>Додатково:</b> Наявність бокових кишень</li><li><b>Застібка:</b> Змійка</li><li><b>Для кого:</b> Для жінок</li><li><b>Кількість відділень:</b> 2</li></ul><p>Гарантія 14 днів. Відправляємо Новою поштою та Укрпоштою.</p>]]></description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">100.0</param>
-<param name="Мінімальна кількість при замовленні">1.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Висота в упаковці (см)">21</param>
-<param name="Гарантія">14 днів</param>
-<param name="Додатково;RU">Наличие боковых карманов</param>
-<param name="Додатково">Наявність бокових кишень</param>
-<param name="Застібка">Змійка</param>
-<param name="Для кого">Для жінок</param>
-<param name="Кількість вантажних місць">1</param>
-<param name="Кількість одиниць">1</param>
-<param name="Кількість відділень">2</param>
-<param name="Матеріал">Нейлон</param>
-<param name="Модель сумки">Багет</param>
-<param name="Особливості">З довгими ручками</param>
-<param name="Принт">Без принта</param>
-<param name="Розмір">Середні (довга сторона від 25 см до 35 см)</param>
-<param name="Розміри;RU">высота 21 см, ширина 35 см, ширина боковая 12.5</param>
-<param name="Розміри">висота 21 см, ширина 35 см, ширина бічна 12.5</param>
-<param name="Сarryover">N/D</param>
-<param name="Стиль">Повсякденні;Міські</param>
-<param name="Країна реєстрації бренду">Китай</param>
-<param name="Країна-виробник товару">Китай</param>
-<param name="Форма">Прямокутна</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина в упаковці (см)">35</param>
-<keywords>сумки, сумка велика містка, купити сумки, сумки недорого, сумки Україна, сумки чорний</keywords>
-</offer>
+
 <offer id="AE001045" available="true" in_stock="true">
 <price>599</price>
 <currencyId>UAH</currencyId>
