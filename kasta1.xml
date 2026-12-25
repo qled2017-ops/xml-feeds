@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 18:30">
+<yml_catalog date="2026-12-25 08:44">
 <shop>
 <name>Kasta feed</name>
 <company>Kasta feed</company>
@@ -22452,6 +22452,18 @@ _x000D_
 
 
 
+<offer id="40564005-L" available="true">
+<price>1058</price>
+<currencyId>UAH</currencyId>
+<categoryId>1418</categoryId>
+<picture>https://militarist.ua/upload/iblock/3d3/jk4i6uxoj38f3zd3ozlfbwil4g896q79.jpg</picture>
+<vendor>M-Tac</vendor>
+<vendorCode>40564005-L</vendorCode>
+<name_ua>Шапка чоловіча M-Tac Watch Cap фліс Polartec Coyote (40564005-L) розмір L</name_ua>
+<name_ru>Шапка мужская M-Tac Watch Cap флис Polartec Coyote (40564005-L) размер L</name_ru>
+<description_ua>Шапка чоловіча M-Tac Watch Cap фліс Polartec Coyote — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: L.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -22532,6 +22544,18 @@ _x000D_
 
 
 
+<offer id="40023002-S" available="true">
+<price>854</price>
+<currencyId>UAH</currencyId>
+<categoryId>1418</categoryId>
+<picture>https://militarist.ua/upload/iblock/0ad/0add354e7777a1c973c0fb0d544858a4.jpg</picture>
+<vendor>M-Tac</vendor>
+<vendorCode>40023002-S</vendorCode>
+<name_ua>Шапка чоловіча M-Tac Watch Cap Premium фліс (250г/м2) Black (40023002-S) розмір S</name_ua>
+<name_ru>Шапка мужская M-Tac Watch Cap Premium флис (250г/м2) Black (40023002-S) размер S</name_ru>
+<description_ua>Шапка чоловіча M-Tac Watch Cap Premium фліс (250г/м2) Black — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: S. Матеріал: поліестер.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -22624,6 +22648,18 @@ _x000D_
 
 
 
+<offer id="40028002-S" available="true">
+<price>675</price>
+<currencyId>UAH</currencyId>
+<categoryId>1418</categoryId>
+<picture>https://militarist.ua/upload/iblock/09e/njc6mbqhssy6vrt34skz2qz5kuf51152.jpg</picture>
+<vendor>M-Tac</vendor>
+<vendorCode>40028002-S</vendorCode>
+<name_ua>Шапка чоловіча M-Tac Watch Cap Elite фліс (320г/м2) with Slimtex Black (40028002-S) розмір S</name_ua>
+<name_ru>Шапка мужская M-Tac Watch Cap Elite флис (320г/м2) with Slimtex Black (40028002-S) размер S</name_ru>
+<description_ua>Шапка чоловіча M-Tac Watch Cap Elite фліс (320г/м2) with Slimtex Black — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: S. Матеріал: поліестер + фліс.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
@@ -22666,10 +22702,18 @@ _x000D_
 
 
 
-
-
-
-
+<offer id="40544002-L/XL" available="true">
+<price>912</price>
+<currencyId>UAH</currencyId>
+<categoryId>1418</categoryId>
+<picture>https://militarist.ua/upload/iblock/511/5112f7ae1a524b4ef1a2fc1931b84b36.jpg</picture>
+<vendor>M-Tac</vendor>
+<vendorCode>40544002-L/XL</vendorCode>
+<name_ua>Шапка чоловіча M-Tac в'язана 100% акрил Black (40544002-L/XL) розмір L/XL</name_ua>
+<name_ru>Шапка мужская M-Tac в'язана 100% акрил Black (40544002-L/XL) размер L/XL</name_ru>
+<description_ua>Шапка чоловіча M-Tac в'язана 100% акрил Black — практична чоловіча шапка на кожен день, для прогулянок, походів та активного відпочинку. Розмір: L/XL. Матеріал: акрил.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
