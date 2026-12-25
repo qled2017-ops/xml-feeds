@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 14:13">
+<yml_catalog date="2026-12-25 07:40">
   <offers>
     <offer id="MR05014" available="false">
       <price>2835</price>
@@ -37378,13 +37378,13 @@
     <offer id="MR32652" available="false">
       <price>3383</price>
     </offer>
-    <offer id="MR32653" available="true">
+    <offer id="MR32653" available="false">
       <price>1592</price>
     </offer>
     <offer id="MR32654" available="false">
       <price>2388</price>
     </offer>
-    <offer id="MR32655" available="false">
+    <offer id="MR32655" available="true">
       <price>1659</price>
     </offer>
     <offer id="MR32656" available="false">
@@ -37444,7 +37444,7 @@
     <offer id="MR32677" available="false">
       <price>351</price>
     </offer>
-    <offer id="MR32678" available="true">
+    <offer id="MR32678" available="false">
       <price>3681</price>
     </offer>
     <offer id="MR32680" available="false">
@@ -48048,7 +48048,7 @@
     <offer id="MR40151" available="true">
       <price>2184</price>
     </offer>
-    <offer id="MR40153" available="false">
+    <offer id="MR40153" available="true">
       <price>2048</price>
     </offer>
     <offer id="MR40154" available="false">
@@ -120422,7 +120422,7 @@
     <offer id="MR63448" available="true">
       <price>1181</price>
     </offer>
-    <offer id="MR63449" available="false">
+    <offer id="MR63449" available="true">
       <price>2534</price>
     </offer>
     <offer id="MR63450" available="true">
@@ -218620,7 +218620,7 @@
     <offer id="AM0015313" available="true">
       <price>581</price>
     </offer>
-    <offer id="AM0015314" available="true">
+    <offer id="AM0015314" available="false">
       <price>690</price>
     </offer>
     <offer id="AM0015315" available="true">
@@ -219070,7 +219070,7 @@
     <offer id="RI0002327" available="true">
       <price>176</price>
     </offer>
-    <offer id="RI0002328" available="true">
+    <offer id="RI0002328" available="false">
       <price>176</price>
     </offer>
     <offer id="RI0002329" available="true">
