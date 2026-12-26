@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 11:15">
+<yml_catalog date="2026-12-26 08:07">
   <offers>
     <offer id="MR05014" available="false">
       <price>2835</price>
@@ -28798,7 +28798,7 @@
     <offer id="MR28611" available="false">
       <price>83160</price>
     </offer>
-    <offer id="MR28612" available="true">
+    <offer id="MR28612" available="false">
       <price>78749</price>
     </offer>
     <offer id="MR28613" available="false">
@@ -29164,7 +29164,7 @@
     <offer id="MR28755" available="true">
       <price>23624</price>
     </offer>
-    <offer id="MR28756" available="true">
+    <offer id="MR28756" available="false">
       <price>26999</price>
     </offer>
     <offer id="MR28757" available="true">
@@ -30230,7 +30230,7 @@
     <offer id="MR29234" available="false">
       <price>305</price>
     </offer>
-    <offer id="MR29235" available="true">
+    <offer id="MR29235" available="false">
       <price>498</price>
     </offer>
     <offer id="MR29236" available="false">
@@ -31121,7 +31121,7 @@
     <offer id="MR29626" available="false">
       <price>539</price>
     </offer>
-    <offer id="MR29628" available="true">
+    <offer id="MR29628" available="false">
       <price>561</price>
     </offer>
     <offer id="MR29629" available="true">
@@ -134819,10 +134819,10 @@
     <offer id="DR011112" available="false">
       <price>830</price>
     </offer>
-    <offer id="DR011114" available="true">
+    <offer id="DR011114" available="false">
       <price>1803</price>
     </offer>
-    <offer id="DR011115" available="true">
+    <offer id="DR011115" available="false">
       <price>1803</price>
     </offer>
     <offer id="DR011116" available="false">
@@ -205906,7 +205906,7 @@
     <offer id="AM0011457" available="true">
       <price>1017</price>
     </offer>
-    <offer id="OK007197" available="false">
+    <offer id="OK007197" available="true">
       <price>1502</price>
     </offer>
     <offer id="OK007198" available="false">
@@ -211959,7 +211959,7 @@
     <offer id="AM0013543" available="false">
       <price>2031</price>
     </offer>
-    <offer id="AM0013544" available="true">
+    <offer id="AM0013544" available="false">
       <price>2100</price>
     </offer>
     <offer id="AM0013545" available="false">
