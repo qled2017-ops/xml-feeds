@@ -45426,7 +45426,7 @@ SL1.5 / SL2.0 / SL2.5 / SL3.0 / H1.5 / H2.0
 <param name="Ширина в упаковці (см)">20</param>
 </offer>
 <offer id="KA000595" available="true" in_stock="true">
-<price>135</price>
+<price>299</price>
 <currencyId>UAH</currencyId>
 <categoryId>1145</categoryId>
 <picture>https://pricecreator.rozetka.com.ua/uploads/37258/item/original/i129900857-22b8e6ec9a6dc39296c75716494487de-1776426109871.jpg</picture>
@@ -146263,7 +146263,7 @@ USB-кабель.</param>
 <param name="Колір">Білий</param>
 <param name="Ширина в упаковці (см)">27</param>
 </offer>
-<offer id="MN000005525" available="true" in_stock="true">
+<offer id="MN000005525" available="false" in_stock="true">
 <price>390</price>
 <currencyId>UAH</currencyId>
 <categoryId>1224</categoryId>
@@ -146275,7 +146275,7 @@ USB-кабель.</param>
 <name_ru>Кошелек женский экокожа стильный светлый сиреневый (870-5)</name_ru>
 <description>Матеріал: екошкіра просунутий PU&amp;nbsp; Гаманець стильний, модний Розміри: висота 13.5 см, ширина 9 см, ширина бічна 2.5 см З відділеннями для карток&amp;nbsp; Призначення: для жінок Колір: світлий бузковий</description>
 <description_ua>Матеріал: екошкіра просунутий PU&amp;nbsp; Гаманець стильний, модний Розміри: висота 13.5 см, ширина 9 см, ширина бічна 2.5 см З відділеннями для карток&amp;nbsp; Призначення: для жінок Колір: світлий бузковий</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 <param name="Залишки">100.0</param>
 <param name="Висота в упаковці (см)">13.5</param>
 <param name="Гарантія">14 днів</param>
