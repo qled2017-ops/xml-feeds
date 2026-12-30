@@ -149751,7 +149751,7 @@ USB-кабель.</param>
 <param name="Колір">Коричневий</param>
 <param name="Ширина в упаковці (см)">15</param>
 </offer>
-<offer id="RI0036430" available="true" in_stock="true">
+<offer id="RI0036430" available="false" in_stock="true">
 <price>5384</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -149798,7 +149798,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036432" available="true" in_stock="true">
+<offer id="RI0036432" available="false" in_stock="true">
 <price>7923</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -149839,7 +149839,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036433" available="true" in_stock="true">
+<offer id="RI0036433" available="false" in_stock="true">
 <price>5112</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -149886,7 +149886,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036434" available="true" in_stock="true">
+<offer id="RI0036434" available="false" in_stock="true">
 <price>5112</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -149933,7 +149933,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036435" available="true" in_stock="true">
+<offer id="RI0036435" available="false" in_stock="true">
 <price>5112</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -149979,7 +149979,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036436" available="true" in_stock="true">
+<offer id="RI0036436" available="false" in_stock="true">
 <price>4218</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150026,7 +150026,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036437" available="true" in_stock="true">
+<offer id="RI0036437" available="false" in_stock="true">
 <price>3959</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150072,7 +150072,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036438" available="true" in_stock="true">
+<offer id="RI0036438" available="false" in_stock="true">
 <price>5604</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150118,7 +150118,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036439" available="true" in_stock="true">
+<offer id="RI0036439" available="false" in_stock="true">
 <price>5332</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150165,7 +150165,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036440" available="true" in_stock="true">
+<offer id="RI0036440" available="false" in_stock="true">
 <price>5332</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150212,7 +150212,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036441" available="true" in_stock="true">
+<offer id="RI0036441" available="false" in_stock="true">
 <price>5332</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150258,7 +150258,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036442" available="true" in_stock="true">
+<offer id="RI0036442" available="false" in_stock="true">
 <price>4438</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150303,7 +150303,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036443" available="true" in_stock="true">
+<offer id="RI0036443" available="false" in_stock="true">
 <price>4179</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150349,7 +150349,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036444" available="true" in_stock="true">
+<offer id="RI0036444" available="false" in_stock="true">
 <price>3630</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150394,7 +150394,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036445" available="true" in_stock="true">
+<offer id="RI0036445" available="false" in_stock="true">
 <price>3570</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150440,7 +150440,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036446" available="true" in_stock="true">
+<offer id="RI0036446" available="false" in_stock="true">
 <price>3267</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150487,7 +150487,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036447" available="true" in_stock="true">
+<offer id="RI0036447" available="false" in_stock="true">
 <price>5112</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150532,7 +150532,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036448" available="true" in_stock="true">
+<offer id="RI0036448" available="false" in_stock="true">
 <price>7269</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150573,7 +150573,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036449" available="true" in_stock="true">
+<offer id="RI0036449" available="false" in_stock="true">
 <price>7269</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150614,7 +150614,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036450" available="true" in_stock="true">
+<offer id="RI0036450" available="false" in_stock="true">
 <price>7808</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150654,7 +150654,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036451" available="true" in_stock="true">
+<offer id="RI0036451" available="false" in_stock="true">
 <price>7269</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150696,7 +150696,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036452" available="true" in_stock="true">
+<offer id="RI0036452" available="false" in_stock="true">
 <price>7269</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150738,7 +150738,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036454" available="true" in_stock="true">
+<offer id="RI0036454" available="false" in_stock="true">
 <price>6980</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150785,7 +150785,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036455" available="true" in_stock="true">
+<offer id="RI0036455" available="false" in_stock="true">
 <price>7923</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150825,7 +150825,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036456" available="true" in_stock="true">
+<offer id="RI0036456" available="false" in_stock="true">
 <price>7923</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150869,7 +150869,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036457" available="true" in_stock="true">
+<offer id="RI0036457" available="false" in_stock="true">
 <price>7923</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150909,7 +150909,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036458" available="true" in_stock="true">
+<offer id="RI0036458" available="false" in_stock="true">
 <price>8143</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150950,7 +150950,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036459" available="true" in_stock="true">
+<offer id="RI0036459" available="false" in_stock="true">
 <price>7202</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -150997,7 +150997,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036460" available="true" in_stock="true">
+<offer id="RI0036460" available="false" in_stock="true">
 <price>7202</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151043,7 +151043,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036461" available="true" in_stock="true">
+<offer id="RI0036461" available="false" in_stock="true">
 <price>7202</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151088,7 +151088,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036462" available="true" in_stock="true">
+<offer id="RI0036462" available="false" in_stock="true">
 <price>6309</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151134,7 +151134,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036463" available="true" in_stock="true">
+<offer id="RI0036463" available="false" in_stock="true">
 <price>6049</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151180,7 +151180,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036464" available="true" in_stock="true">
+<offer id="RI0036464" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151226,7 +151226,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036465" available="true" in_stock="true">
+<offer id="RI0036465" available="false" in_stock="true">
 <price>9108</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151267,7 +151267,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036466" available="true" in_stock="true">
+<offer id="RI0036466" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151311,7 +151311,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036467" available="true" in_stock="true">
+<offer id="RI0036467" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151356,7 +151356,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036468" available="true" in_stock="true">
+<offer id="RI0036468" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151403,7 +151403,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036469" available="true" in_stock="true">
+<offer id="RI0036469" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151448,7 +151448,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036470" available="true" in_stock="true">
+<offer id="RI0036470" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151492,7 +151492,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036471" available="true" in_stock="true">
+<offer id="RI0036471" available="false" in_stock="true">
 <price>9108</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151532,7 +151532,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036472" available="true" in_stock="true">
+<offer id="RI0036472" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151579,7 +151579,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036473" available="true" in_stock="true">
+<offer id="RI0036473" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151624,7 +151624,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036474" available="true" in_stock="true">
+<offer id="RI0036474" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151669,7 +151669,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036475" available="true" in_stock="true">
+<offer id="RI0036475" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151714,7 +151714,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036476" available="true" in_stock="true">
+<offer id="RI0036476" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151754,7 +151754,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036477" available="true" in_stock="true">
+<offer id="RI0036477" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151800,7 +151800,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036478" available="true" in_stock="true">
+<offer id="RI0036478" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151845,7 +151845,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036479" available="true" in_stock="true">
+<offer id="RI0036479" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151891,7 +151891,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036480" available="true" in_stock="true">
+<offer id="RI0036480" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151937,7 +151937,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036481" available="true" in_stock="true">
+<offer id="RI0036481" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -151982,7 +151982,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036482" available="true" in_stock="true">
+<offer id="RI0036482" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152022,7 +152022,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036483" available="true" in_stock="true">
+<offer id="RI0036483" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152065,7 +152065,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036484" available="true" in_stock="true">
+<offer id="RI0036484" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152111,7 +152111,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036485" available="true" in_stock="true">
+<offer id="RI0036485" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152157,7 +152157,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036486" available="true" in_stock="true">
+<offer id="RI0036486" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152201,7 +152201,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036487" available="true" in_stock="true">
+<offer id="RI0036487" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152247,7 +152247,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036488" available="true" in_stock="true">
+<offer id="RI0036488" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152293,7 +152293,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036489" available="true" in_stock="true">
+<offer id="RI0036489" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152339,7 +152339,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036490" available="true" in_stock="true">
+<offer id="RI0036490" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152385,7 +152385,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036491" available="true" in_stock="true">
+<offer id="RI0036491" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152479,7 +152479,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036493" available="true" in_stock="true">
+<offer id="RI0036493" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152525,7 +152525,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036494" available="true" in_stock="true">
+<offer id="RI0036494" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152571,7 +152571,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036495" available="true" in_stock="true">
+<offer id="RI0036495" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152618,7 +152618,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036496" available="true" in_stock="true">
+<offer id="RI0036496" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152664,7 +152664,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036497" available="true" in_stock="true">
+<offer id="RI0036497" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152710,7 +152710,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036498" available="true" in_stock="true">
+<offer id="RI0036498" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152755,7 +152755,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036499" available="true" in_stock="true">
+<offer id="RI0036499" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152800,7 +152800,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036500" available="true" in_stock="true">
+<offer id="RI0036500" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152845,7 +152845,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036501" available="true" in_stock="true">
+<offer id="RI0036501" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152891,7 +152891,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036502" available="true" in_stock="true">
+<offer id="RI0036502" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152937,7 +152937,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036503" available="true" in_stock="true">
+<offer id="RI0036503" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -152982,7 +152982,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036504" available="true" in_stock="true">
+<offer id="RI0036504" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153027,7 +153027,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036505" available="true" in_stock="true">
+<offer id="RI0036505" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153071,7 +153071,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036506" available="true" in_stock="true">
+<offer id="RI0036506" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153116,7 +153116,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036507" available="true" in_stock="true">
+<offer id="RI0036507" available="false" in_stock="true">
 <price>7236</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153160,7 +153160,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036508" available="true" in_stock="true">
+<offer id="RI0036508" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153206,7 +153206,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036509" available="true" in_stock="true">
+<offer id="RI0036509" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153251,7 +153251,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036510" available="true" in_stock="true">
+<offer id="RI0036510" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153296,7 +153296,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036511" available="true" in_stock="true">
+<offer id="RI0036511" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153341,7 +153341,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036512" available="true" in_stock="true">
+<offer id="RI0036512" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153386,7 +153386,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036513" available="true" in_stock="true">
+<offer id="RI0036513" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153431,7 +153431,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036514" available="true" in_stock="true">
+<offer id="RI0036514" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153476,7 +153476,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036515" available="true" in_stock="true">
+<offer id="RI0036515" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153521,7 +153521,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036516" available="true" in_stock="true">
+<offer id="RI0036516" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153566,7 +153566,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036517" available="true" in_stock="true">
+<offer id="RI0036517" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153611,7 +153611,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036518" available="true" in_stock="true">
+<offer id="RI0036518" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153655,7 +153655,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036519" available="true" in_stock="true">
+<offer id="RI0036519" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153701,7 +153701,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036520" available="true" in_stock="true">
+<offer id="RI0036520" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153745,7 +153745,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036521" available="true" in_stock="true">
+<offer id="RI0036521" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153791,7 +153791,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036522" available="true" in_stock="true">
+<offer id="RI0036522" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153837,7 +153837,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036523" available="true" in_stock="true">
+<offer id="RI0036523" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153883,7 +153883,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036524" available="true" in_stock="true">
+<offer id="RI0036524" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153929,7 +153929,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036525" available="true" in_stock="true">
+<offer id="RI0036525" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -153972,7 +153972,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036526" available="true" in_stock="true">
+<offer id="RI0036526" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154016,7 +154016,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036527" available="true" in_stock="true">
+<offer id="RI0036527" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154061,7 +154061,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036528" available="true" in_stock="true">
+<offer id="RI0036528" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154108,7 +154108,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036529" available="true" in_stock="true">
+<offer id="RI0036529" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154153,7 +154153,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036530" available="true" in_stock="true">
+<offer id="RI0036530" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154244,7 +154244,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036532" available="true" in_stock="true">
+<offer id="RI0036532" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154290,7 +154290,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036533" available="true" in_stock="true">
+<offer id="RI0036533" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154336,7 +154336,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036534" available="true" in_stock="true">
+<offer id="RI0036534" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154380,7 +154380,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036535" available="true" in_stock="true">
+<offer id="RI0036535" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154424,7 +154424,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036536" available="true" in_stock="true">
+<offer id="RI0036536" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154471,7 +154471,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036537" available="true" in_stock="true">
+<offer id="RI0036537" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154516,7 +154516,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036538" available="true" in_stock="true">
+<offer id="RI0036538" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154563,7 +154563,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036539" available="true" in_stock="true">
+<offer id="RI0036539" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154610,7 +154610,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036540" available="true" in_stock="true">
+<offer id="RI0036540" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154656,7 +154656,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036541" available="true" in_stock="true">
+<offer id="RI0036541" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154701,7 +154701,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036542" available="true" in_stock="true">
+<offer id="RI0036542" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154746,7 +154746,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036543" available="true" in_stock="true">
+<offer id="RI0036543" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154792,7 +154792,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036544" available="true" in_stock="true">
+<offer id="RI0036544" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154838,7 +154838,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036545" available="true" in_stock="true">
+<offer id="RI0036545" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154884,7 +154884,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036546" available="true" in_stock="true">
+<offer id="RI0036546" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -154930,7 +154930,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036547" available="true" in_stock="true">
+<offer id="RI0036547" available="false" in_stock="true">
 <price>9108</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155012,7 +155012,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036549" available="true" in_stock="true">
+<offer id="RI0036549" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155057,7 +155057,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036550" available="true" in_stock="true">
+<offer id="RI0036550" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155103,7 +155103,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036551" available="true" in_stock="true">
+<offer id="RI0036551" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155150,7 +155150,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036552" available="true" in_stock="true">
+<offer id="RI0036552" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155194,7 +155194,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036553" available="true" in_stock="true">
+<offer id="RI0036553" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155239,7 +155239,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036554" available="true" in_stock="true">
+<offer id="RI0036554" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155286,7 +155286,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036555" available="true" in_stock="true">
+<offer id="RI0036555" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155333,7 +155333,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036556" available="true" in_stock="true">
+<offer id="RI0036556" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155378,7 +155378,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036557" available="true" in_stock="true">
+<offer id="RI0036557" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155423,7 +155423,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036558" available="true" in_stock="true">
+<offer id="RI0036558" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155468,7 +155468,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036559" available="true" in_stock="true">
+<offer id="RI0036559" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155514,7 +155514,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036560" available="true" in_stock="true">
+<offer id="RI0036560" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155561,7 +155561,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036561" available="true" in_stock="true">
+<offer id="RI0036561" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155608,7 +155608,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036562" available="true" in_stock="true">
+<offer id="RI0036562" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155648,7 +155648,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036563" available="true" in_stock="true">
+<offer id="RI0036563" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155693,7 +155693,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036564" available="true" in_stock="true">
+<offer id="RI0036564" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155738,7 +155738,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036565" available="true" in_stock="true">
+<offer id="RI0036565" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155877,7 +155877,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036568" available="true" in_stock="true">
+<offer id="RI0036568" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155921,7 +155921,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036569" available="true" in_stock="true">
+<offer id="RI0036569" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -155965,7 +155965,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036570" available="true" in_stock="true">
+<offer id="RI0036570" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156010,7 +156010,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036571" available="true" in_stock="true">
+<offer id="RI0036571" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156056,7 +156056,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036572" available="true" in_stock="true">
+<offer id="RI0036572" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156103,7 +156103,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036573" available="true" in_stock="true">
+<offer id="RI0036573" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156149,7 +156149,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036574" available="true" in_stock="true">
+<offer id="RI0036574" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156196,7 +156196,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036575" available="true" in_stock="true">
+<offer id="RI0036575" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156240,7 +156240,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036576" available="true" in_stock="true">
+<offer id="RI0036576" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156285,7 +156285,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036577" available="true" in_stock="true">
+<offer id="RI0036577" available="false" in_stock="true">
 <price>7962</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156332,7 +156332,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036578" available="true" in_stock="true">
+<offer id="RI0036578" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156377,7 +156377,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036579" available="true" in_stock="true">
+<offer id="RI0036579" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156422,7 +156422,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036580" available="true" in_stock="true">
+<offer id="RI0036580" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156467,7 +156467,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036581" available="true" in_stock="true">
+<offer id="RI0036581" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156513,7 +156513,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036582" available="true" in_stock="true">
+<offer id="RI0036582" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156558,7 +156558,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036583" available="true" in_stock="true">
+<offer id="RI0036583" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156604,7 +156604,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036584" available="true" in_stock="true">
+<offer id="RI0036584" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156650,7 +156650,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036585" available="true" in_stock="true">
+<offer id="RI0036585" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156696,7 +156696,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036586" available="true" in_stock="true">
+<offer id="RI0036586" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156742,7 +156742,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036587" available="true" in_stock="true">
+<offer id="RI0036587" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156789,7 +156789,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036588" available="true" in_stock="true">
+<offer id="RI0036588" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156835,7 +156835,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036589" available="true" in_stock="true">
+<offer id="RI0036589" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156881,7 +156881,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036590" available="true" in_stock="true">
+<offer id="RI0036590" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156922,7 +156922,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036591" available="true" in_stock="true">
+<offer id="RI0036591" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -156967,7 +156967,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036592" available="true" in_stock="true">
+<offer id="RI0036592" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157013,7 +157013,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036593" available="true" in_stock="true">
+<offer id="RI0036593" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157104,7 +157104,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036595" available="true" in_stock="true">
+<offer id="RI0036595" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157150,7 +157150,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036596" available="true" in_stock="true">
+<offer id="RI0036596" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157243,7 +157243,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036598" available="true" in_stock="true">
+<offer id="RI0036598" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157288,7 +157288,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036599" available="true" in_stock="true">
+<offer id="RI0036599" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157333,7 +157333,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036600" available="true" in_stock="true">
+<offer id="RI0036600" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157378,7 +157378,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036601" available="true" in_stock="true">
+<offer id="RI0036601" available="false" in_stock="true">
 <price>7236</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157424,7 +157424,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036602" available="true" in_stock="true">
+<offer id="RI0036602" available="false" in_stock="true">
 <price>7236</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157471,7 +157471,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036603" available="true" in_stock="true">
+<offer id="RI0036603" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157517,7 +157517,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036604" available="true" in_stock="true">
+<offer id="RI0036604" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157558,7 +157558,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036605" available="true" in_stock="true">
+<offer id="RI0036605" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157604,7 +157604,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036606" available="true" in_stock="true">
+<offer id="RI0036606" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157650,7 +157650,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036607" available="true" in_stock="true">
+<offer id="RI0036607" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157695,7 +157695,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036608" available="true" in_stock="true">
+<offer id="RI0036608" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157742,7 +157742,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036609" available="true" in_stock="true">
+<offer id="RI0036609" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157786,7 +157786,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036610" available="true" in_stock="true">
+<offer id="RI0036610" available="false" in_stock="true">
 <price>7923</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157828,7 +157828,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036611" available="true" in_stock="true">
+<offer id="RI0036611" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157874,7 +157874,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036612" available="true" in_stock="true">
+<offer id="RI0036612" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157921,7 +157921,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036613" available="true" in_stock="true">
+<offer id="RI0036613" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -157962,7 +157962,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036614" available="true" in_stock="true">
+<offer id="RI0036614" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158007,7 +158007,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036615" available="true" in_stock="true">
+<offer id="RI0036615" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158053,7 +158053,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036616" available="true" in_stock="true">
+<offer id="RI0036616" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158098,7 +158098,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036617" available="true" in_stock="true">
+<offer id="RI0036617" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158143,7 +158143,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036618" available="true" in_stock="true">
+<offer id="RI0036618" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158187,7 +158187,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036619" available="true" in_stock="true">
+<offer id="RI0036619" available="false" in_stock="true">
 <price>7236</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158232,7 +158232,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036620" available="true" in_stock="true">
+<offer id="RI0036620" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158278,7 +158278,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036621" available="true" in_stock="true">
+<offer id="RI0036621" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158324,7 +158324,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036622" available="true" in_stock="true">
+<offer id="RI0036622" available="false" in_stock="true">
 <price>11581</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158371,7 +158371,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036623" available="true" in_stock="true">
+<offer id="RI0036623" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158416,7 +158416,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036624" available="true" in_stock="true">
+<offer id="RI0036624" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158460,7 +158460,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036625" available="true" in_stock="true">
+<offer id="RI0036625" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158507,7 +158507,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036626" available="true" in_stock="true">
+<offer id="RI0036626" available="false" in_stock="true">
 <price>7475</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158553,7 +158553,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036627" available="true" in_stock="true">
+<offer id="RI0036627" available="false" in_stock="true">
 <price>6475</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158600,7 +158600,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036628" available="true" in_stock="true">
+<offer id="RI0036628" available="false" in_stock="true">
 <price>6695</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158647,7 +158647,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036629" available="true" in_stock="true">
+<offer id="RI0036629" available="false" in_stock="true">
 <price>7019</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158694,7 +158694,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036630" available="true" in_stock="true">
+<offer id="RI0036630" available="false" in_stock="true">
 <price>7239</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158741,7 +158741,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036631" available="true" in_stock="true">
+<offer id="RI0036631" available="false" in_stock="true">
 <price>8565</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158786,7 +158786,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036632" available="true" in_stock="true">
+<offer id="RI0036632" available="false" in_stock="true">
 <price>9109</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158832,7 +158832,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036633" available="true" in_stock="true">
+<offer id="RI0036633" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158878,7 +158878,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036634" available="true" in_stock="true">
+<offer id="RI0036634" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158918,7 +158918,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036635" available="true" in_stock="true">
+<offer id="RI0036635" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -158962,7 +158962,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036636" available="true" in_stock="true">
+<offer id="RI0036636" available="false" in_stock="true">
 <price>7236</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159007,7 +159007,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036637" available="true" in_stock="true">
+<offer id="RI0036637" available="false" in_stock="true">
 <price>5816</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159044,7 +159044,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036638" available="true" in_stock="true">
+<offer id="RI0036638" available="false" in_stock="true">
 <price>3920</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159087,7 +159087,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036639" available="true" in_stock="true">
+<offer id="RI0036639" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159127,7 +159127,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036642" available="true" in_stock="true">
+<offer id="RI0036642" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159173,7 +159173,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036643" available="true" in_stock="true">
+<offer id="RI0036643" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159216,7 +159216,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036644" available="true" in_stock="true">
+<offer id="RI0036644" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159261,7 +159261,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036645" available="true" in_stock="true">
+<offer id="RI0036645" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159307,7 +159307,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036646" available="true" in_stock="true">
+<offer id="RI0036646" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159352,7 +159352,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036647" available="true" in_stock="true">
+<offer id="RI0036647" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159396,7 +159396,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036648" available="true" in_stock="true">
+<offer id="RI0036648" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159443,7 +159443,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036649" available="true" in_stock="true">
+<offer id="RI0036649" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159490,7 +159490,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036650" available="true" in_stock="true">
+<offer id="RI0036650" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159581,7 +159581,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036652" available="true" in_stock="true">
+<offer id="RI0036652" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159626,7 +159626,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036653" available="true" in_stock="true">
+<offer id="RI0036653" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159672,7 +159672,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036654" available="true" in_stock="true">
+<offer id="RI0036654" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159717,7 +159717,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036655" available="true" in_stock="true">
+<offer id="RI0036655" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159763,7 +159763,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036656" available="true" in_stock="true">
+<offer id="RI0036656" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159809,7 +159809,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036657" available="true" in_stock="true">
+<offer id="RI0036657" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159853,7 +159853,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036658" available="true" in_stock="true">
+<offer id="RI0036658" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159899,7 +159899,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036659" available="true" in_stock="true">
+<offer id="RI0036659" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159943,7 +159943,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036660" available="true" in_stock="true">
+<offer id="RI0036660" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -159987,7 +159987,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036661" available="true" in_stock="true">
+<offer id="RI0036661" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160031,7 +160031,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036662" available="true" in_stock="true">
+<offer id="RI0036662" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160075,7 +160075,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036663" available="true" in_stock="true">
+<offer id="RI0036663" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160119,7 +160119,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036664" available="true" in_stock="true">
+<offer id="RI0036664" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160165,7 +160165,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036665" available="true" in_stock="true">
+<offer id="RI0036665" available="false" in_stock="true">
 <price>4276</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160205,7 +160205,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036666" available="true" in_stock="true">
+<offer id="RI0036666" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160249,7 +160249,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036667" available="true" in_stock="true">
+<offer id="RI0036667" available="false" in_stock="true">
 <price>8360</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160294,7 +160294,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036668" available="true" in_stock="true">
+<offer id="RI0036668" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160339,7 +160339,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036669" available="true" in_stock="true">
+<offer id="RI0036669" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160385,7 +160385,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036670" available="true" in_stock="true">
+<offer id="RI0036670" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160431,7 +160431,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036671" available="true" in_stock="true">
+<offer id="RI0036671" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160475,7 +160475,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036672" available="true" in_stock="true">
+<offer id="RI0036672" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160521,7 +160521,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036673" available="true" in_stock="true">
+<offer id="RI0036673" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160564,7 +160564,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036674" available="true" in_stock="true">
+<offer id="RI0036674" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160608,7 +160608,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036675" available="true" in_stock="true">
+<offer id="RI0036675" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160652,7 +160652,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036676" available="true" in_stock="true">
+<offer id="RI0036676" available="false" in_stock="true">
 <price>16368</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160697,7 +160697,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036677" available="true" in_stock="true">
+<offer id="RI0036677" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160741,7 +160741,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036678" available="true" in_stock="true">
+<offer id="RI0036678" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160787,7 +160787,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036679" available="true" in_stock="true">
+<offer id="RI0036679" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160833,7 +160833,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036680" available="true" in_stock="true">
+<offer id="RI0036680" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160878,7 +160878,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036682" available="true" in_stock="true">
+<offer id="RI0036682" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160923,7 +160923,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036683" available="true" in_stock="true">
+<offer id="RI0036683" available="false" in_stock="true">
 <price>7923</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -160964,7 +160964,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036684" available="true" in_stock="true">
+<offer id="RI0036684" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161010,7 +161010,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036685" available="true" in_stock="true">
+<offer id="RI0036685" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161056,7 +161056,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036686" available="true" in_stock="true">
+<offer id="RI0036686" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161102,7 +161102,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036687" available="true" in_stock="true">
+<offer id="RI0036687" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161148,7 +161148,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036688" available="true" in_stock="true">
+<offer id="RI0036688" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161192,7 +161192,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036689" available="true" in_stock="true">
+<offer id="RI0036689" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161238,7 +161238,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036690" available="true" in_stock="true">
+<offer id="RI0036690" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161283,7 +161283,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036691" available="true" in_stock="true">
+<offer id="RI0036691" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161329,7 +161329,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036692" available="true" in_stock="true">
+<offer id="RI0036692" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161374,7 +161374,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036693" available="true" in_stock="true">
+<offer id="RI0036693" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161418,7 +161418,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036694" available="true" in_stock="true">
+<offer id="RI0036694" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161463,7 +161463,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036695" available="true" in_stock="true">
+<offer id="RI0036695" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161508,7 +161508,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036696" available="true" in_stock="true">
+<offer id="RI0036696" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161553,7 +161553,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036697" available="true" in_stock="true">
+<offer id="RI0036697" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161599,7 +161599,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036698" available="true" in_stock="true">
+<offer id="RI0036698" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161644,7 +161644,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036699" available="true" in_stock="true">
+<offer id="RI0036699" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161689,7 +161689,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036700" available="true" in_stock="true">
+<offer id="RI0036700" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161735,7 +161735,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036701" available="true" in_stock="true">
+<offer id="RI0036701" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161780,7 +161780,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036702" available="true" in_stock="true">
+<offer id="RI0036702" available="false" in_stock="true">
 <price>13728</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161825,7 +161825,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036703" available="true" in_stock="true">
+<offer id="RI0036703" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161871,7 +161871,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036704" available="true" in_stock="true">
+<offer id="RI0036704" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161915,7 +161915,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036705" available="true" in_stock="true">
+<offer id="RI0036705" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -161961,7 +161961,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036706" available="true" in_stock="true">
+<offer id="RI0036706" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162005,7 +162005,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036707" available="true" in_stock="true">
+<offer id="RI0036707" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162051,7 +162051,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036708" available="true" in_stock="true">
+<offer id="RI0036708" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162097,7 +162097,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036709" available="true" in_stock="true">
+<offer id="RI0036709" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162143,7 +162143,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036710" available="true" in_stock="true">
+<offer id="RI0036710" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162187,7 +162187,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036711" available="true" in_stock="true">
+<offer id="RI0036711" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162232,7 +162232,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Мармуровий</param>
 </offer>
-<offer id="RI0036712" available="true" in_stock="true">
+<offer id="RI0036712" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162278,7 +162278,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036713" available="true" in_stock="true">
+<offer id="RI0036713" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162323,7 +162323,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036714" available="true" in_stock="true">
+<offer id="RI0036714" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162370,7 +162370,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036715" available="true" in_stock="true">
+<offer id="RI0036715" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162415,7 +162415,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036716" available="true" in_stock="true">
+<offer id="RI0036716" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162460,7 +162460,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036717" available="true" in_stock="true">
+<offer id="RI0036717" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162505,7 +162505,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036718" available="true" in_stock="true">
+<offer id="RI0036718" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162550,7 +162550,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036719" available="true" in_stock="true">
+<offer id="RI0036719" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162595,7 +162595,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036720" available="true" in_stock="true">
+<offer id="RI0036720" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162640,7 +162640,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036721" available="true" in_stock="true">
+<offer id="RI0036721" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162686,7 +162686,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036722" available="true" in_stock="true">
+<offer id="RI0036722" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162732,7 +162732,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036723" available="true" in_stock="true">
+<offer id="RI0036723" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162779,7 +162779,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036724" available="true" in_stock="true">
+<offer id="RI0036724" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162826,7 +162826,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036725" available="true" in_stock="true">
+<offer id="RI0036725" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162871,7 +162871,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036726" available="true" in_stock="true">
+<offer id="RI0036726" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162917,7 +162917,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036727" available="true" in_stock="true">
+<offer id="RI0036727" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -162963,7 +162963,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036728" available="true" in_stock="true">
+<offer id="RI0036728" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163009,7 +163009,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036729" available="true" in_stock="true">
+<offer id="RI0036729" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163054,7 +163054,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036730" available="true" in_stock="true">
+<offer id="RI0036730" available="false" in_stock="true">
 <price>9658</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163101,7 +163101,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036731" available="true" in_stock="true">
+<offer id="RI0036731" available="false" in_stock="true">
 <price>5521</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163140,7 +163140,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036732" available="true" in_stock="true">
+<offer id="RI0036732" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163186,7 +163186,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036733" available="true" in_stock="true">
+<offer id="RI0036733" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163231,7 +163231,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036734" available="true" in_stock="true">
+<offer id="RI0036734" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163277,7 +163277,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036735" available="true" in_stock="true">
+<offer id="RI0036735" available="false" in_stock="true">
 <price>6366</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163320,7 +163320,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Електронний</param>
 <param name="Керування">Електронне</param>
 </offer>
-<offer id="RI0036736" available="true" in_stock="true">
+<offer id="RI0036736" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163366,7 +163366,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036737" available="true" in_stock="true">
+<offer id="RI0036737" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163412,7 +163412,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036738" available="true" in_stock="true">
+<offer id="RI0036738" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163458,7 +163458,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036739" available="true" in_stock="true">
+<offer id="RI0036739" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163504,7 +163504,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036740" available="true" in_stock="true">
+<offer id="RI0036740" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163551,7 +163551,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036741" available="true" in_stock="true">
+<offer id="RI0036741" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163597,7 +163597,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036742" available="true" in_stock="true">
+<offer id="RI0036742" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163643,7 +163643,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036743" available="true" in_stock="true">
+<offer id="RI0036743" available="false" in_stock="true">
 <price>7788</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163689,7 +163689,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036744" available="true" in_stock="true">
+<offer id="RI0036744" available="false" in_stock="true">
 <price>11411</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163728,7 +163728,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036745" available="true" in_stock="true">
+<offer id="RI0036745" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163773,7 +163773,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036746" available="true" in_stock="true">
+<offer id="RI0036746" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163820,7 +163820,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036747" available="true" in_stock="true">
+<offer id="RI0036747" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163867,7 +163867,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036748" available="true" in_stock="true">
+<offer id="RI0036748" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163913,7 +163913,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036749" available="true" in_stock="true">
+<offer id="RI0036749" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -163958,7 +163958,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036750" available="true" in_stock="true">
+<offer id="RI0036750" available="false" in_stock="true">
 <price>10525</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164004,7 +164004,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036751" available="true" in_stock="true">
+<offer id="RI0036751" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164048,7 +164048,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036752" available="true" in_stock="true">
+<offer id="RI0036752" available="false" in_stock="true">
 <price>7236</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164093,7 +164093,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036753" available="true" in_stock="true">
+<offer id="RI0036753" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164140,7 +164140,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036754" available="true" in_stock="true">
+<offer id="RI0036754" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164185,7 +164185,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036755" available="true" in_stock="true">
+<offer id="RI0036755" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164232,7 +164232,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Горіх</param>
 </offer>
-<offer id="RI0036756" available="true" in_stock="true">
+<offer id="RI0036756" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164277,7 +164277,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036757" available="true" in_stock="true">
+<offer id="RI0036757" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164322,7 +164322,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036758" available="true" in_stock="true">
+<offer id="RI0036758" available="false" in_stock="true">
 <price>11418</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164367,7 +164367,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036760" available="true" in_stock="true">
+<offer id="RI0036760" available="false" in_stock="true">
 <price>3630</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164394,7 +164394,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036761" available="true" in_stock="true">
+<offer id="RI0036761" available="false" in_stock="true">
 <price>7019</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164421,7 +164421,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036762" available="true" in_stock="true">
+<offer id="RI0036762" available="false" in_stock="true">
 <price>3570</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164448,7 +164448,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036763" available="true" in_stock="true">
+<offer id="RI0036763" available="false" in_stock="true">
 <price>3570</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164475,7 +164475,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036764" available="true" in_stock="true">
+<offer id="RI0036764" available="false" in_stock="true">
 <price>5604</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164502,7 +164502,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036765" available="true" in_stock="true">
+<offer id="RI0036765" available="false" in_stock="true">
 <price>5604</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164529,7 +164529,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036766" available="true" in_stock="true">
+<offer id="RI0036766" available="false" in_stock="true">
 <price>5332</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164556,7 +164556,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036767" available="true" in_stock="true">
+<offer id="RI0036767" available="false" in_stock="true">
 <price>5332</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164583,7 +164583,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036768" available="true" in_stock="true">
+<offer id="RI0036768" available="false" in_stock="true">
 <price>6695</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164610,7 +164610,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036769" available="true" in_stock="true">
+<offer id="RI0036769" available="false" in_stock="true">
 <price>6695</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164637,7 +164637,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036770" available="true" in_stock="true">
+<offer id="RI0036770" available="false" in_stock="true">
 <price>7239</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164664,7 +164664,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036771" available="true" in_stock="true">
+<offer id="RI0036771" available="false" in_stock="true">
 <price>7239</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164691,7 +164691,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036772" available="true" in_stock="true">
+<offer id="RI0036772" available="false" in_stock="true">
 <price>7412</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164732,7 +164732,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036773" available="true" in_stock="true">
+<offer id="RI0036773" available="false" in_stock="true">
 <price>7632</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164774,7 +164774,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036774" available="true" in_stock="true">
+<offer id="RI0036774" available="false" in_stock="true">
 <price>7412</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164815,7 +164815,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036775" available="true" in_stock="true">
+<offer id="RI0036775" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164862,7 +164862,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036776" available="true" in_stock="true">
+<offer id="RI0036776" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164908,7 +164908,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036777" available="true" in_stock="true">
+<offer id="RI0036777" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164953,7 +164953,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036778" available="true" in_stock="true">
+<offer id="RI0036778" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -164998,7 +164998,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036779" available="true" in_stock="true">
+<offer id="RI0036779" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165043,7 +165043,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036780" available="true" in_stock="true">
+<offer id="RI0036780" available="false" in_stock="true">
 <price>8566</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165084,7 +165084,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036781" available="true" in_stock="true">
+<offer id="RI0036781" available="false" in_stock="true">
 <price>3920</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165130,7 +165130,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036782" available="true" in_stock="true">
+<offer id="RI0036782" available="false" in_stock="true">
 <price>7923</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165170,7 +165170,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036783" available="true" in_stock="true">
+<offer id="RI0036783" available="false" in_stock="true">
 <price>7412</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165209,7 +165209,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036784" available="true" in_stock="true">
+<offer id="RI0036784" available="false" in_stock="true">
 <price>7962</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165255,7 +165255,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036785" available="true" in_stock="true">
+<offer id="RI0036785" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165302,7 +165302,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036786" available="true" in_stock="true">
+<offer id="RI0036786" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165348,7 +165348,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036787" available="true" in_stock="true">
+<offer id="RI0036787" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165392,7 +165392,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036788" available="true" in_stock="true">
+<offer id="RI0036788" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165436,7 +165436,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036789" available="true" in_stock="true">
+<offer id="RI0036789" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165482,7 +165482,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036790" available="true" in_stock="true">
+<offer id="RI0036790" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165526,7 +165526,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036791" available="true" in_stock="true">
+<offer id="RI0036791" available="false" in_stock="true">
 <price>8580</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165615,7 +165615,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036793" available="true" in_stock="true">
+<offer id="RI0036793" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165661,7 +165661,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036794" available="true" in_stock="true">
+<offer id="RI0036794" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165701,7 +165701,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036795" available="true" in_stock="true">
+<offer id="RI0036795" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165745,7 +165745,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036796" available="true" in_stock="true">
+<offer id="RI0036796" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165790,7 +165790,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036797" available="true" in_stock="true">
+<offer id="RI0036797" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165836,7 +165836,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036798" available="true" in_stock="true">
+<offer id="RI0036798" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165882,7 +165882,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036799" available="true" in_stock="true">
+<offer id="RI0036799" available="false" in_stock="true">
 <price>7238</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165928,7 +165928,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Кварцовий</param>
 </offer>
-<offer id="RI0036800" available="true" in_stock="true">
+<offer id="RI0036800" available="false" in_stock="true">
 <price>7941</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -165969,7 +165969,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036801" available="true" in_stock="true">
+<offer id="RI0036801" available="false" in_stock="true">
 <price>7123</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166008,7 +166008,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036802" available="true" in_stock="true">
+<offer id="RI0036802" available="false" in_stock="true">
 <price>14080</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166095,7 +166095,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036804" available="true" in_stock="true">
+<offer id="RI0036804" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166140,7 +166140,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036805" available="true" in_stock="true">
+<offer id="RI0036805" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166185,7 +166185,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036806" available="true" in_stock="true">
+<offer id="RI0036806" available="false" in_stock="true">
 <price>6337</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166269,7 +166269,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036808" available="true" in_stock="true">
+<offer id="RI0036808" available="false" in_stock="true">
 <price>6578</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166313,7 +166313,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036809" available="true" in_stock="true">
+<offer id="RI0036809" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166441,7 +166441,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036812" available="true" in_stock="true">
+<offer id="RI0036812" available="false" in_stock="true">
 <price>11933</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166482,7 +166482,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036813" available="true" in_stock="true">
+<offer id="RI0036813" available="false" in_stock="true">
 <price>8614</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166527,7 +166527,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036814" available="true" in_stock="true">
+<offer id="RI0036814" available="false" in_stock="true">
 <price>8070</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166572,7 +166572,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036815" available="true" in_stock="true">
+<offer id="RI0036815" available="false" in_stock="true">
 <price>22000</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166607,7 +166607,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036816" available="true" in_stock="true">
+<offer id="RI0036816" available="false" in_stock="true">
 <price>8448</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166647,7 +166647,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036817" available="true" in_stock="true">
+<offer id="RI0036817" available="false" in_stock="true">
 <price>8099</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166695,7 +166695,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036818" available="true" in_stock="true">
+<offer id="RI0036818" available="false" in_stock="true">
 <price>8059</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166740,7 +166740,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036819" available="true" in_stock="true">
+<offer id="RI0036819" available="false" in_stock="true">
 <price>6969</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166785,7 +166785,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Білий</param>
 </offer>
-<offer id="RI0036820" available="true" in_stock="true">
+<offer id="RI0036820" available="false" in_stock="true">
 <price>7412</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166825,7 +166825,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036821" available="true" in_stock="true">
+<offer id="RI0036821" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166871,7 +166871,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036822" available="true" in_stock="true">
+<offer id="RI0036822" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166918,7 +166918,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036823" available="true" in_stock="true">
+<offer id="RI0036823" available="false" in_stock="true">
 <price>10230</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -166965,7 +166965,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Графіт</param>
 </offer>
-<offer id="RI0036824" available="true" in_stock="true">
+<offer id="RI0036824" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167010,7 +167010,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036825" available="true" in_stock="true">
+<offer id="RI0036825" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167055,7 +167055,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036826" available="true" in_stock="true">
+<offer id="RI0036826" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167100,7 +167100,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036827" available="true" in_stock="true">
+<offer id="RI0036827" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167190,7 +167190,7 @@ USB-кабель.</param>
 <param name="Керування">Електронне</param>
 <param name="Колір">Чорний</param>
 </offer>
-<offer id="RI0036829" available="true" in_stock="true">
+<offer id="RI0036829" available="false" in_stock="true">
 <price>5816</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167228,7 +167228,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036830" available="true" in_stock="true">
+<offer id="RI0036830" available="false" in_stock="true">
 <price>7412</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167272,7 +167272,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036831" available="true" in_stock="true">
+<offer id="RI0036831" available="false" in_stock="true">
 <price>3529</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167316,7 +167316,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036832" available="true" in_stock="true">
+<offer id="RI0036832" available="false" in_stock="true">
 <price>3920</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167360,7 +167360,7 @@ USB-кабель.</param>
 <param name="Керування">Механічне</param>
 <param name="Колір">Бежевий</param>
 </offer>
-<offer id="RI0036833" available="true" in_stock="true">
+<offer id="RI0036833" available="false" in_stock="true">
 <price>5521</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167398,7 +167398,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036834" available="true" in_stock="true">
+<offer id="RI0036834" available="false" in_stock="true">
 <price>7269</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167438,7 +167438,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036835" available="true" in_stock="true">
+<offer id="RI0036835" available="false" in_stock="true">
 <price>9154</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167478,7 +167478,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036836" available="true" in_stock="true">
+<offer id="RI0036836" available="false" in_stock="true">
 <price>6993</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167559,7 +167559,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036838" available="true" in_stock="true">
+<offer id="RI0036838" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167604,7 +167604,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036839" available="true" in_stock="true">
+<offer id="RI0036839" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167649,7 +167649,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036840" available="true" in_stock="true">
+<offer id="RI0036840" available="false" in_stock="true">
 <price>12461</price>
 <currencyId>UAH</currencyId>
 <categoryId>1431</categoryId>
@@ -167694,7 +167694,7 @@ USB-кабель.</param>
 <param name="Тип термостата">Без терморегулятора</param>
 <param name="Керування">Механічне</param>
 </offer>
-<offer id="RI0036431" available="true" in_stock="true">
+<offer id="RI0036431" available="false" in_stock="true">
 <price>1266</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -167725,7 +167725,7 @@ USB-кабель.</param>
 <param name="Тип">Електронні</param>
 <param name="Тип встановлення">У розетку (Внутрішній)</param>
 </offer>
-<offer id="RI0036453" available="true" in_stock="true">
+<offer id="RI0036453" available="false" in_stock="true">
 <price>1375</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -167813,7 +167813,7 @@ USB-кабель.</param>
 <param name="Тип">Електронні</param>
 <param name="Тип встановлення">Накладний</param>
 </offer>
-<offer id="RI0036759" available="true" in_stock="true">
+<offer id="RI0036759" available="false" in_stock="true">
 <price>792</price>
 <currencyId>UAH</currencyId>
 <categoryId>1432</categoryId>
@@ -167842,7 +167842,7 @@ USB-кабель.</param>
 <param name="Розміри;RU">125 х 90 х 64 мм (Д х В х Ш)</param>
 <param name="Розміри">125 х 90 х 64 мм (Д х В х Ш)</param>
 </offer>
-<offer id="RI0036681" available="true" in_stock="true">
+<offer id="RI0036681" available="false" in_stock="true">
 <price>8203</price>
 <currencyId>UAH</currencyId>
 <categoryId>1433</categoryId>
