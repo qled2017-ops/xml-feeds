@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-29 07:49">
+<yml_catalog date="2026-12-30 07:40">
   <offers>
     <offer id="AM0016591" available="true">
       <price>1175</price>
@@ -34065,13 +34065,13 @@
     <offer id="KS00517" available="true">
       <price>368</price>
     </offer>
-    <offer id="KS00518" available="true">
+    <offer id="KS00518" available="false">
       <price>401</price>
     </offer>
     <offer id="LI000056" available="false">
       <price>1652</price>
     </offer>
-    <offer id="KS00519" available="true">
+    <offer id="KS00519" available="false">
       <price>401</price>
     </offer>
     <offer id="KS00521" available="true">
@@ -38854,7 +38854,7 @@
     <offer id="KS01281" available="true">
       <price>747</price>
     </offer>
-    <offer id="RO00408" available="true">
+    <offer id="RO00408" available="false">
       <price>278</price>
     </offer>
     <offer id="KS01282" available="false">
@@ -55561,7 +55561,7 @@
     <offer id="RO02337" available="true">
       <price>1539</price>
     </offer>
-    <offer id="RO02340" available="true">
+    <offer id="RO02340" available="false">
       <price>1314</price>
     </offer>
     <offer id="RO02341" available="true">
@@ -58177,7 +58177,7 @@
     <offer id="AS00927" available="true">
       <price>410</price>
     </offer>
-    <offer id="AS00928" available="true">
+    <offer id="AS00928" available="false">
       <price>536</price>
     </offer>
     <offer id="AS00929" available="true">
@@ -67234,7 +67234,7 @@
     <offer id="LI003383" available="false">
       <price>222</price>
     </offer>
-    <offer id="LI003384" available="true">
+    <offer id="LI003384" available="false">
       <price>108</price>
     </offer>
     <offer id="LI003385" available="true">
@@ -84762,7 +84762,7 @@
     <offer id="FFR00567" available="false">
       <price>494</price>
     </offer>
-    <offer id="FFR00569" available="true">
+    <offer id="FFR00569" available="false">
       <price>494</price>
     </offer>
     <offer id="FFR00462" available="true">
