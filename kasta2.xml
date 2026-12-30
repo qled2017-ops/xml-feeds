@@ -5139,7 +5139,18 @@
 
 
 
-
+<offer id="OO01310" available="true">
+<price>168</price>
+<currencyId>UAH</currencyId>
+<categoryId>1358</categoryId>
+<picture>https://www.floramax.com.ua/image/cache/webp/catalog/product/38264/polivalka-1-1-l-oranzhevaya-82134-2-660x660.webp</picture>
+<vendor>Flora</vendor>
+<vendorCode>OO01310</vendorCode>
+<name_ua>Поливалка 1.1 л помаранчева 82134</name_ua>
+<name_ru>Поливалка 1.1 л оранжевая 82134</name_ru>
+<description_ua>Поливалка призначена для зручного та ефективного поливу Ваших квітів, садової, дачної або земельної ділянки. Пластикове виконання забезпечує легкість та простоту використання.</description_ua>
+<quantity_in_stock>0</quantity_in_stock>
+</offer>
 
 
 
