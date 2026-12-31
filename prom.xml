@@ -83791,7 +83791,7 @@ USB Type-C
 <param name="Країна-виробник товару">Україна</param>
 <param name="Тип поставки">Один предмет</param>
 </offer>
-<offer id="RS04111" available="true" in_stock="true">
+<offer id="RS04111" available="false" in_stock="true">
 <price>750</price>
 <currencyId>UAH</currencyId>
 <categoryId>1033</categoryId>
@@ -83803,7 +83803,7 @@ USB Type-C
 <name_ru>Кружки 4 шт фарфоровые Happy Rabbit 450мл 311-123</name_ru>
 <description>Кухоль порцеляновий Happy Rabbit, 4 дизайни, 450мл</description>
 <description_ua>Кухоль порцеляновий Happy Rabbit, 4 дизайни, 450мл</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 <param name="Залишки">100.0</param>
 <param name="Мінімальна кількість при замовленні">1.0</param>
 <param name="Максимальна кількість при замовленні">0.0</param>

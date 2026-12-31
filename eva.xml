@@ -6677,20 +6677,7 @@ _x000D_
 
 
 
-<offer id="RS04111" available="true">
-<price>1125</price>
-<currencyId>UAH</currencyId>
-<categoryId>100943.0</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i125371418-0e3a2d422cd892305f5a8a08c1935957-1769448617335.jpg</picture>
-<vendor>Без бренду</vendor>
-<vendorCode>RS04111</vendorCode>
-<name_ua>Кухлі 4 шт порцелянові Happy Rabbit 450мл 311-123</name_ua>
-<description>Кухоль порцеляновий Happy Rabbit, 4 дизайни, 450мл</description>
-<description_ua>Кухоль порцеляновий Happy Rabbit, 4 дизайни, 450мл</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Гарантія">14 днів</param>
-<param name="Кількість вантажних місць">1</param>
-</offer>
+
 
 
 
