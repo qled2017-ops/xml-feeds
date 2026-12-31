@@ -84081,36 +84081,7 @@ USB Type-C
 <param name="Тип поставки">Один предмет</param>
 <keywords>чашки, чашки elisey, кружка elisey hello, купити чашки, чашки недорого, чашки Україна</keywords>
 </offer>
-<offer id="RS04111" available="true" in_stock="true">
-<price>1125</price>
-<currencyId>UAH</currencyId>
-<categoryId>1033</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/42936/item/original/i125371418-0e3a2d422cd892305f5a8a08c1935957-1769448617335.jpg</picture>
-<vendor>Без бренду</vendor>
-<vendorCode>RS04111</vendorCode>
-<name>Кружки 4 шт фарфоровые Happy Rabbit 450мл 311-123</name>
-<name_ua>Кухлі 4 шт порцелянові Happy Rabbit 450мл 311-123</name_ua>
-<name_ru>Кружки 4 шт фарфоровые Happy Rabbit 450мл 311-123</name_ru>
-<description><![CDATA[<h3>Кружки 4 шт фарфоровые Happy Rabbit 450мл 311-123</h3><h4>Преимущества</h4><ul><li>Матеріал: Фарфор (порцеляна)</li><li>Швидка доставка по Україні</li><li>Гарантія 14 днів</li></ul><h4>Описание</h4><p>Кухоль порцеляновий Happy Rabbit, 4 дизайни, 450мл</p><h4>Характеристики</h4><ul><li><b>Вид:</b> Кухоль</li><li><b>Материал:</b> Фарфор (порцеляна)</li><li><b>Об&#x27;єм, мл:</b> 450</li></ul><p>Гарантия 14 дней. Отправляем Новой почтой и Укрпочтой.</p>]]></description>
-<description_ua><![CDATA[<h3>Кухлі 4 шт порцелянові Happy Rabbit 450мл 311-123</h3><h4>Переваги</h4><ul><li>Матеріал: Фарфор (порцеляна)</li><li>Швидка доставка по Україні</li><li>Гарантія 14 днів</li></ul><h4>Опис</h4><p>Кухоль порцеляновий Happy Rabbit, 4 дизайни, 450мл</p><h4>Характеристики</h4><ul><li><b>Вид:</b> Кухоль</li><li><b>Матеріал:</b> Фарфор (порцеляна)</li><li><b>Об&#x27;єм, мл:</b> 450</li></ul><p>Гарантія 14 днів. Відправляємо Новою поштою та Укрпоштою.</p>]]></description_ua>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Залишки">100.0</param>
-<param name="Мінімальна кількість при замовленні">1.0</param>
-<param name="Максимальна кількість при замовленні">0.0</param>
-<param name="Вага в упаковці, кг">0.6</param>
-<param name="Вид">Кухоль</param>
-<param name="Висота в упаковці (см)">15</param>
-<param name="Гарантія">12 місяців</param>
-<param name="Глибина в упаковці (см)">16</param>
-<param name="Кількість вантажних місць">1</param>
-<param name="Кількість в упаковці">4</param>
-<param name="Матеріал">Фарфор (порцеляна)</param>
-<param name="Об'єм, мл">450</param>
-<param name="Основний колір">Білий</param>
-<param name="Тип поставки">Набір</param>
-<param name="Ширина в упаковці (см)">20</param>
-<keywords>чашки, кухлі 4 шт, купити чашки, чашки недорого, чашки Україна</keywords>
-</offer>
+
 <offer id="MN000003306" available="true" in_stock="true">
 <price>1971</price>
 <currencyId>UAH</currencyId>
