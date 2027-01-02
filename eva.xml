@@ -49463,18 +49463,7 @@ _x000D_
 <description_ua>Чашка керамічна синього кольору відмінно підійде для вашої кухні, а також стане невеликим подарунком для дорогих Вам людей.</description_ua>
 <quantity_in_stock>0</quantity_in_stock>
 </offer>
-<offer id="31560-1" available="true">
-<price>374</price>
-<currencyId>UAH</currencyId>
-<categoryId>1066</categoryId>
-<picture>https://pricecreator.rozetka.com.ua/uploads/26682/item/original/i128253602-f47454d1d3644127f42070181a8b9afc-1772665823524.jpg</picture>
-<vendor>Flora</vendor>
-<vendorCode>31560-1</vendorCode>
-<name_ua>Чашка порцелянова Геометрія 0,37 л. 31560 (577-543)</name_ua>
-<name_ru>Чашка фарфоровая Геометрия 0,37 л. 31560 (577-543)</name_ru>
-<description_ua>Чашка порцелянова Геометрія, 370 мл.</description_ua>
-<quantity_in_stock>100</quantity_in_stock>
-</offer>
+
 <offer id="9179-002" available="true">
 <price>598</price>
 <currencyId>UAH</currencyId>

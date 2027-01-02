@@ -106146,7 +106146,7 @@ USB Type-C
 <param name="Колір">Beige</param>
 <param name="Ширина в упаковці (см)">20</param>
 </offer>
-<offer id="31560-1" available="true">
+<offer id="31560-1" available="false">
 <price>249</price>
 <currencyId>UAH</currencyId>
 <categoryId>1033</categoryId>
@@ -106158,7 +106158,7 @@ USB Type-C
 <name_ru>Чашка фарфоровая Геометрия 0,37 л. 31560 (577-543)</name_ru>
 <description>Чашка порцелянова Геометрія, 370 мл.</description>
 <description_ua>Чашка порцелянова Геометрія, 370 мл.</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 <param name="Залишки">100</param>
 <param name="Вага в упаковці, кг">0,3</param>
 <param name="Вид">Чайна</param>
