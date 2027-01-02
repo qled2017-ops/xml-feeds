@@ -28334,7 +28334,7 @@ LED-підсвічування</param>
 <quantity_in_stock>2</quantity_in_stock>
 <param name="Гарантія">14 днів</param>
 </offer>
-<offer id="IT03141" available="true">
+<offer id="IT03141" available="false">
 <price>600</price>
 <currencyId>UAH</currencyId>
 <categoryId>1218</categoryId>
@@ -28347,7 +28347,7 @@ LED-підсвічування</param>
 <name_ru>Набор (4 шт) металлическое колесо с тормозами (болт 10 мм)</name_ru>
 <description>Основні Виробник Україна ТД Призначення Для широкого спектру товарів Матеріал Метал Колір Сірий Габаритні розміри Висота — 100 мм Ширина колеса — 15 мм Діаметр колеса — 50 мм Болт діаметром — 10 мм Довжина болта - 30 мм&amp;nbsp;</description>
 <description_ua>Основні Виробник Україна ТД Призначення Для широкого спектру товарів Матеріал Метал Колір Сірий Габаритні розміри Висота — 100 мм Ширина колеса — 15 мм Діаметр колеса — 50 мм Болт діаметром — 10 мм Довжина болта - 30 мм&amp;nbsp;</description_ua>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 <param name="Залишки">100.0</param>
 <param name="Вага в упаковці, кг">0,3</param>
 <param name="Висота в упаковці (см)">10</param>
